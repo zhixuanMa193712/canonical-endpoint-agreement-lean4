@@ -1,0 +1,2758 @@
+{
+  "accounting": {
+    "complete_rows": 932,
+    "incomplete_rows": 2,
+    "rows": 934
+  },
+  "branches_differing_from_measure": 0,
+  "cells": [
+    {
+      "by_arm": {
+        "middle": [
+          9,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          0,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          2,
+          1609
+        ],
+        "bfs+panel": [
+          5,
+          305
+        ],
+        "panel+panel": [
+          2,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "strict",
+      "failing_pairs": 9,
+      "failing_pairs_with_idle": 18,
+      "failure_kinds": {
+        "idle": 40,
+        "success_differs": 18
+      },
+      "group": "programs",
+      "share": 0.0033582089552238806,
+      "states_compared": 603,
+      "states_failing": 2,
+      "wilson_95": [
+        0.001767789300353588,
+        0.006370343728670963
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          12,
+          997
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          3,
+          1630
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          7,
+          1599
+        ],
+        "bfs+panel": [
+          1,
+          303
+        ],
+        "panel+panel": [
+          7,
+          760
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2662,
+      "comparison": "strict",
+      "failing_pairs": 15,
+      "failing_pairs_with_idle": 20,
+      "failure_kinds": {
+        "idle": 5,
+        "result_differs": 15
+      },
+      "group": "model",
+      "share": 0.005634861006761833,
+      "states_compared": 601,
+      "states_failing": 5,
+      "wilson_95": [
+        0.0034178142458755785,
+        0.009276661154647599
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          983
+        ],
+        "other": [
+          0,
+          25
+        ],
+        "start": [
+          0,
+          1500
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          1503
+        ],
+        "bfs+panel": [
+          0,
+          273
+        ],
+        "panel+panel": [
+          0,
+          732
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2508,
+      "comparison": "strict",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 0,
+      "failure_kinds": {},
+      "group": "names",
+      "share": 0.0,
+      "states_compared": 571,
+      "states_failing": 0,
+      "wilson_95": [
+        1.0842021724855044e-19,
+        0.0015293396831254167
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          21,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          3,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          9,
+          1609
+        ],
+        "bfs+panel": [
+          6,
+          305
+        ],
+        "panel+panel": [
+          9,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "strict",
+      "failing_pairs": 24,
+      "failing_pairs_with_idle": 36,
+      "failure_kinds": {
+        "idle": 45,
+        "result_differs": 15,
+        "success_differs": 18
+      },
+      "group": "any",
+      "share": 0.008955223880597015,
+      "states_compared": 603,
+      "states_failing": 7,
+      "wilson_95": [
+        0.006025292614533913,
+        0.013290847931068122
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          9,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          0,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          2,
+          1609
+        ],
+        "bfs+panel": [
+          5,
+          305
+        ],
+        "panel+panel": [
+          2,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "text",
+      "failing_pairs": 9,
+      "failing_pairs_with_idle": 18,
+      "failure_kinds": {
+        "idle": 40,
+        "success_differs": 18
+      },
+      "group": "programs",
+      "share": 0.0033582089552238806,
+      "states_compared": 603,
+      "states_failing": 2,
+      "wilson_95": [
+        0.001767789300353588,
+        0.006370343728670963
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          997
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          0,
+          1630
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          1599
+        ],
+        "bfs+panel": [
+          0,
+          303
+        ],
+        "panel+panel": [
+          0,
+          760
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2662,
+      "comparison": "text",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 5,
+      "failure_kinds": {
+        "idle": 5
+      },
+      "group": "model",
+      "share": 0.0,
+      "states_compared": 601,
+      "states_failing": 0,
+      "wilson_95": [
+        0.0,
+        0.001440992977276862
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          983
+        ],
+        "other": [
+          0,
+          25
+        ],
+        "start": [
+          0,
+          1500
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          1503
+        ],
+        "bfs+panel": [
+          0,
+          273
+        ],
+        "panel+panel": [
+          0,
+          732
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2508,
+      "comparison": "text",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 0,
+      "failure_kinds": {},
+      "group": "names",
+      "share": 0.0,
+      "states_compared": 571,
+      "states_failing": 0,
+      "wilson_95": [
+        1.0842021724855044e-19,
+        0.0015293396831254167
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          9,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          0,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          2,
+          1609
+        ],
+        "bfs+panel": [
+          5,
+          305
+        ],
+        "panel+panel": [
+          2,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "text",
+      "failing_pairs": 9,
+      "failing_pairs_with_idle": 21,
+      "failure_kinds": {
+        "idle": 45,
+        "success_differs": 18
+      },
+      "group": "any",
+      "share": 0.0033582089552238806,
+      "states_compared": 603,
+      "states_failing": 2,
+      "wilson_95": [
+        0.001767789300353588,
+        0.006370343728670963
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          0,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          1609
+        ],
+        "bfs+panel": [
+          0,
+          305
+        ],
+        "panel+panel": [
+          0,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "struct",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 18,
+      "failure_kinds": {
+        "idle": 58
+      },
+      "group": "programs",
+      "share": 0.0,
+      "states_compared": 603,
+      "states_failing": 0,
+      "wilson_95": [
+        1.0842021724855044e-19,
+        0.0014313285190780604
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          12,
+          997
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          3,
+          1630
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          7,
+          1599
+        ],
+        "bfs+panel": [
+          1,
+          303
+        ],
+        "panel+panel": [
+          7,
+          760
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2662,
+      "comparison": "struct",
+      "failing_pairs": 15,
+      "failing_pairs_with_idle": 20,
+      "failure_kinds": {
+        "idle": 5,
+        "result_differs": 15
+      },
+      "group": "model",
+      "share": 0.005634861006761833,
+      "states_compared": 601,
+      "states_failing": 5,
+      "wilson_95": [
+        0.0034178142458755785,
+        0.009276661154647599
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          983
+        ],
+        "other": [
+          0,
+          25
+        ],
+        "start": [
+          0,
+          1500
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          1503
+        ],
+        "bfs+panel": [
+          0,
+          273
+        ],
+        "panel+panel": [
+          0,
+          732
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2508,
+      "comparison": "struct",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 0,
+      "failure_kinds": {},
+      "group": "names",
+      "share": 0.0,
+      "states_compared": 571,
+      "states_failing": 0,
+      "wilson_95": [
+        1.0842021724855044e-19,
+        0.0015293396831254167
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          12,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          3,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          7,
+          1609
+        ],
+        "bfs+panel": [
+          1,
+          305
+        ],
+        "panel+panel": [
+          7,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "struct",
+      "failing_pairs": 15,
+      "failing_pairs_with_idle": 36,
+      "failure_kinds": {
+        "idle": 63,
+        "result_differs": 15
+      },
+      "group": "any",
+      "share": 0.005597014925373134,
+      "states_compared": 603,
+      "states_failing": 5,
+      "wilson_95": [
+        0.0033948396101872555,
+        0.009214496425468288
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          9,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          0,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          2,
+          1609
+        ],
+        "bfs+panel": [
+          5,
+          305
+        ],
+        "panel+panel": [
+          2,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "text69",
+      "failing_pairs": 9,
+      "failing_pairs_with_idle": 18,
+      "failure_kinds": {
+        "idle": 40,
+        "success_differs": 18
+      },
+      "group": "programs",
+      "share": 0.0033582089552238806,
+      "states_compared": 603,
+      "states_failing": 2,
+      "wilson_95": [
+        0.001767789300353588,
+        0.006370343728670963
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          13,
+          997
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          17,
+          1630
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          14,
+          1599
+        ],
+        "bfs+panel": [
+          3,
+          303
+        ],
+        "panel+panel": [
+          13,
+          760
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2662,
+      "comparison": "text69",
+      "failing_pairs": 30,
+      "failing_pairs_with_idle": 35,
+      "failure_kinds": {
+        "idle": 5,
+        "result_differs": 30
+      },
+      "group": "model",
+      "share": 0.011269722013523666,
+      "states_compared": 601,
+      "states_failing": 9,
+      "wilson_95": [
+        0.007905496100295152,
+        0.01604246172347434
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          983
+        ],
+        "other": [
+          0,
+          25
+        ],
+        "start": [
+          0,
+          1500
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          1503
+        ],
+        "bfs+panel": [
+          0,
+          273
+        ],
+        "panel+panel": [
+          0,
+          732
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2508,
+      "comparison": "text69",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 0,
+      "failure_kinds": {},
+      "group": "names",
+      "share": 0.0,
+      "states_compared": 571,
+      "states_failing": 0,
+      "wilson_95": [
+        1.0842021724855044e-19,
+        0.0015293396831254167
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          22,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          17,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          16,
+          1609
+        ],
+        "bfs+panel": [
+          8,
+          305
+        ],
+        "panel+panel": [
+          15,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "text69",
+      "failing_pairs": 39,
+      "failing_pairs_with_idle": 51,
+      "failure_kinds": {
+        "idle": 45,
+        "result_differs": 30,
+        "success_differs": 18
+      },
+      "group": "any",
+      "share": 0.014552238805970149,
+      "states_compared": 603,
+      "states_failing": 11,
+      "wilson_95": [
+        0.010663546860174613,
+        0.019830601202004902
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          9,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          0,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          2,
+          1609
+        ],
+        "bfs+panel": [
+          5,
+          305
+        ],
+        "panel+panel": [
+          2,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "named",
+      "failing_pairs": 9,
+      "failing_pairs_with_idle": 18,
+      "failure_kinds": {
+        "idle": 40,
+        "success_differs": 18
+      },
+      "group": "programs",
+      "share": 0.0033582089552238806,
+      "states_compared": 603,
+      "states_failing": 2,
+      "wilson_95": [
+        0.001767789300353588,
+        0.006370343728670963
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          12,
+          997
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          3,
+          1630
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          7,
+          1599
+        ],
+        "bfs+panel": [
+          1,
+          303
+        ],
+        "panel+panel": [
+          7,
+          760
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2662,
+      "comparison": "named",
+      "failing_pairs": 15,
+      "failing_pairs_with_idle": 20,
+      "failure_kinds": {
+        "idle": 5,
+        "result_differs": 15
+      },
+      "group": "model",
+      "share": 0.005634861006761833,
+      "states_compared": 601,
+      "states_failing": 5,
+      "wilson_95": [
+        0.0034178142458755785,
+        0.009276661154647599
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          983
+        ],
+        "other": [
+          0,
+          25
+        ],
+        "start": [
+          0,
+          1500
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          1503
+        ],
+        "bfs+panel": [
+          0,
+          273
+        ],
+        "panel+panel": [
+          0,
+          732
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2508,
+      "comparison": "named",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 0,
+      "failure_kinds": {},
+      "group": "names",
+      "share": 0.0,
+      "states_compared": 571,
+      "states_failing": 0,
+      "wilson_95": [
+        1.0842021724855044e-19,
+        0.0015293396831254167
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          21,
+          1009
+        ],
+        "other": [
+          0,
+          35
+        ],
+        "start": [
+          3,
+          1636
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          9,
+          1609
+        ],
+        "bfs+panel": [
+          6,
+          305
+        ],
+        "panel+panel": [
+          9,
+          766
+        ]
+      },
+      "class": "strict",
+      "compared_pairs": 2680,
+      "comparison": "named",
+      "failing_pairs": 24,
+      "failing_pairs_with_idle": 36,
+      "failure_kinds": {
+        "idle": 45,
+        "result_differs": 15,
+        "success_differs": 18
+      },
+      "group": "any",
+      "share": 0.008955223880597015,
+      "states_compared": 603,
+      "states_failing": 7,
+      "wilson_95": [
+        0.006025292614533913,
+        0.013290847931068122
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          4,
+          111
+        ],
+        "start": [
+          7,
+          90
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          3,
+          103
+        ],
+        "bfs+panel": [
+          0,
+          59
+        ],
+        "panel+panel": [
+          8,
+          39
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 201,
+      "comparison": "text",
+      "failing_pairs": 11,
+      "failing_pairs_with_idle": 90,
+      "failure_kinds": {
+        "idle": 180,
+        "result_differs": 18,
+        "success_differs": 10
+      },
+      "group": "programs",
+      "share": 0.05472636815920398,
+      "states_compared": 78,
+      "states_failing": 6,
+      "wilson_95": [
+        0.030829803737275736,
+        0.09532365645319371
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          1,
+          109
+        ],
+        "start": [
+          3,
+          90
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          4,
+          103
+        ],
+        "bfs+panel": [
+          0,
+          59
+        ],
+        "panel+panel": [
+          0,
+          37
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 199,
+      "comparison": "text",
+      "failing_pairs": 4,
+      "failing_pairs_with_idle": 9,
+      "failure_kinds": {
+        "idle": 9,
+        "result_differs": 10,
+        "success_differs": 11
+      },
+      "group": "model",
+      "share": 0.020100502512562814,
+      "states_compared": 77,
+      "states_failing": 4,
+      "wilson_95": [
+        0.007843781102347624,
+        0.05053412097713616
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          2,
+          106
+        ],
+        "start": [
+          1,
+          84
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          3,
+          97
+        ],
+        "bfs+panel": [
+          0,
+          55
+        ],
+        "panel+panel": [
+          0,
+          38
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 190,
+      "comparison": "text",
+      "failing_pairs": 3,
+      "failing_pairs_with_idle": 3,
+      "failure_kinds": {
+        "result_differs": 6,
+        "success_differs": 1
+      },
+      "group": "names",
+      "share": 0.015789473684210527,
+      "states_compared": 71,
+      "states_failing": 3,
+      "wilson_95": [
+        0.005384126064186423,
+        0.045386534044173595
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          5,
+          111
+        ],
+        "start": [
+          8,
+          90
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          5,
+          103
+        ],
+        "bfs+panel": [
+          0,
+          59
+        ],
+        "panel+panel": [
+          8,
+          39
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 201,
+      "comparison": "text",
+      "failing_pairs": 13,
+      "failing_pairs_with_idle": 96,
+      "failure_kinds": {
+        "idle": 189,
+        "result_differs": 34,
+        "success_differs": 22
+      },
+      "group": "any",
+      "share": 0.06467661691542288,
+      "states_compared": 78,
+      "states_failing": 8,
+      "wilson_95": [
+        0.0381834549253749,
+        0.10749730224407847
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          4,
+          111
+        ],
+        "start": [
+          7,
+          90
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          3,
+          103
+        ],
+        "bfs+panel": [
+          0,
+          59
+        ],
+        "panel+panel": [
+          8,
+          39
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 201,
+      "comparison": "text69",
+      "failing_pairs": 11,
+      "failing_pairs_with_idle": 90,
+      "failure_kinds": {
+        "idle": 180,
+        "result_differs": 18,
+        "success_differs": 10
+      },
+      "group": "programs",
+      "share": 0.05472636815920398,
+      "states_compared": 78,
+      "states_failing": 6,
+      "wilson_95": [
+        0.030829803737275736,
+        0.09532365645319371
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          1,
+          109
+        ],
+        "start": [
+          3,
+          90
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          4,
+          103
+        ],
+        "bfs+panel": [
+          0,
+          59
+        ],
+        "panel+panel": [
+          0,
+          37
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 199,
+      "comparison": "text69",
+      "failing_pairs": 4,
+      "failing_pairs_with_idle": 9,
+      "failure_kinds": {
+        "idle": 9,
+        "result_differs": 10,
+        "success_differs": 11
+      },
+      "group": "model",
+      "share": 0.020100502512562814,
+      "states_compared": 77,
+      "states_failing": 4,
+      "wilson_95": [
+        0.007843781102347624,
+        0.05053412097713616
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          2,
+          106
+        ],
+        "start": [
+          1,
+          84
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          3,
+          97
+        ],
+        "bfs+panel": [
+          0,
+          55
+        ],
+        "panel+panel": [
+          0,
+          38
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 190,
+      "comparison": "text69",
+      "failing_pairs": 3,
+      "failing_pairs_with_idle": 3,
+      "failure_kinds": {
+        "result_differs": 6,
+        "success_differs": 1
+      },
+      "group": "names",
+      "share": 0.015789473684210527,
+      "states_compared": 71,
+      "states_failing": 3,
+      "wilson_95": [
+        0.005384126064186423,
+        0.045386534044173595
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          5,
+          111
+        ],
+        "start": [
+          8,
+          90
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          5,
+          103
+        ],
+        "bfs+panel": [
+          0,
+          59
+        ],
+        "panel+panel": [
+          8,
+          39
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 201,
+      "comparison": "text69",
+      "failing_pairs": 13,
+      "failing_pairs_with_idle": 96,
+      "failure_kinds": {
+        "idle": 189,
+        "result_differs": 34,
+        "success_differs": 22
+      },
+      "group": "any",
+      "share": 0.06467661691542288,
+      "states_compared": 78,
+      "states_failing": 8,
+      "wilson_95": [
+        0.0381834549253749,
+        0.10749730224407847
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          3,
+          52
+        ],
+        "start": [
+          4,
+          38
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          32
+        ],
+        "bfs+panel": [
+          0,
+          30
+        ],
+        "panel+panel": [
+          7,
+          28
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 90,
+      "comparison": "named",
+      "failing_pairs": 7,
+      "failing_pairs_with_idle": 57,
+      "failure_kinds": {
+        "idle": 113,
+        "result_differs": 8,
+        "success_differs": 6
+      },
+      "group": "programs",
+      "share": 0.07777777777777778,
+      "states_compared": 39,
+      "states_failing": 2,
+      "wilson_95": [
+        0.038184815317289005,
+        0.15193860182592028
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          50
+        ],
+        "start": [
+          0,
+          38
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          32
+        ],
+        "bfs+panel": [
+          0,
+          30
+        ],
+        "panel+panel": [
+          0,
+          26
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 88,
+      "comparison": "named",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 1,
+      "failure_kinds": {
+        "idle": 1
+      },
+      "group": "model",
+      "share": 0.0,
+      "states_compared": 38,
+      "states_failing": 0,
+      "wilson_95": [
+        0.0,
+        0.0418270666648922
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          48
+        ],
+        "start": [
+          0,
+          37
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          31
+        ],
+        "bfs+panel": [
+          0,
+          27
+        ],
+        "panel+panel": [
+          0,
+          27
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 85,
+      "comparison": "named",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 0,
+      "failure_kinds": {},
+      "group": "names",
+      "share": 0.0,
+      "states_compared": 37,
+      "states_failing": 0,
+      "wilson_95": [
+        0.0,
+        0.04323948381405149
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          3,
+          52
+        ],
+        "start": [
+          4,
+          38
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          32
+        ],
+        "bfs+panel": [
+          0,
+          30
+        ],
+        "panel+panel": [
+          7,
+          28
+        ]
+      },
+      "class": "text_only",
+      "compared_pairs": 90,
+      "comparison": "named",
+      "failing_pairs": 7,
+      "failing_pairs_with_idle": 57,
+      "failure_kinds": {
+        "idle": 114,
+        "result_differs": 8,
+        "success_differs": 6
+      },
+      "group": "any",
+      "share": 0.07777777777777778,
+      "states_compared": 39,
+      "states_failing": 2,
+      "wilson_95": [
+        0.038184815317289005,
+        0.15193860182592028
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          1,
+          312
+        ],
+        "other": [
+          0,
+          13
+        ],
+        "start": [
+          0,
+          792
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          1,
+          944
+        ],
+        "bfs+panel": [
+          0,
+          69
+        ],
+        "panel+panel": [
+          0,
+          104
+        ]
+      },
+      "class": "struct_only",
+      "compared_pairs": 1117,
+      "comparison": "struct",
+      "failing_pairs": 1,
+      "failing_pairs_with_idle": 3,
+      "failure_kinds": {
+        "idle": 8,
+        "success_differs": 1
+      },
+      "group": "programs",
+      "share": 0.0008952551477170994,
+      "states_compared": 339,
+      "states_failing": 1,
+      "wilson_95": [
+        0.0001580520009229476,
+        0.005053620689022232
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          93,
+          312
+        ],
+        "other": [
+          5,
+          13
+        ],
+        "start": [
+          184,
+          792
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          268,
+          944
+        ],
+        "bfs+panel": [
+          14,
+          69
+        ],
+        "panel+panel": [
+          0,
+          104
+        ]
+      },
+      "class": "struct_only",
+      "compared_pairs": 1117,
+      "comparison": "struct",
+      "failing_pairs": 282,
+      "failing_pairs_with_idle": 302,
+      "failure_kinds": {
+        "idle": 55,
+        "result_differs": 28,
+        "success_differs": 786
+      },
+      "group": "model",
+      "share": 0.25246195165622204,
+      "states_compared": 339,
+      "states_failing": 164,
+      "wilson_95": [
+        0.22786360059730978,
+        0.2787570765305285
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          283,
+          308
+        ],
+        "other": [
+          13,
+          13
+        ],
+        "start": [
+          670,
+          765
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          802,
+          913
+        ],
+        "bfs+panel": [
+          60,
+          69
+        ],
+        "panel+panel": [
+          104,
+          104
+        ]
+      },
+      "class": "struct_only",
+      "compared_pairs": 1086,
+      "comparison": "struct",
+      "failing_pairs": 966,
+      "failing_pairs_with_idle": 966,
+      "failure_kinds": {
+        "result_differs": 95,
+        "success_differs": 3916
+      },
+      "group": "names",
+      "share": 0.8895027624309392,
+      "states_compared": 332,
+      "states_failing": 302,
+      "wilson_95": [
+        0.869466308243411,
+        0.9067933882040408
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          283,
+          312
+        ],
+        "other": [
+          13,
+          13
+        ],
+        "start": [
+          670,
+          792
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          802,
+          944
+        ],
+        "bfs+panel": [
+          60,
+          69
+        ],
+        "panel+panel": [
+          104,
+          104
+        ]
+      },
+      "class": "struct_only",
+      "compared_pairs": 1117,
+      "comparison": "struct",
+      "failing_pairs": 966,
+      "failing_pairs_with_idle": 966,
+      "failure_kinds": {
+        "idle": 63,
+        "result_differs": 123,
+        "success_differs": 4703
+      },
+      "group": "any",
+      "share": 0.864816472694718,
+      "states_compared": 339,
+      "states_failing": 302,
+      "wilson_95": [
+        0.8435100851961075,
+        0.8836221899229011
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          14
+        ],
+        "start": [
+          1,
+          17
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          1,
+          26
+        ],
+        "bfs+panel": [
+          0,
+          5
+        ]
+      },
+      "class": "struct_only",
+      "compared_pairs": 31,
+      "comparison": "named",
+      "failing_pairs": 1,
+      "failing_pairs_with_idle": 1,
+      "failure_kinds": {
+        "result_differs": 2
+      },
+      "group": "programs",
+      "share": 0.03225806451612903,
+      "states_compared": 16,
+      "states_failing": 1,
+      "wilson_95": [
+        0.005717221525416816,
+        0.16194105164724906
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          14
+        ],
+        "start": [
+          0,
+          17
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          26
+        ],
+        "bfs+panel": [
+          0,
+          5
+        ]
+      },
+      "class": "struct_only",
+      "compared_pairs": 31,
+      "comparison": "named",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 0,
+      "failure_kinds": {},
+      "group": "model",
+      "share": 0.0,
+      "states_compared": 16,
+      "states_failing": 0,
+      "wilson_95": [
+        0.0,
+        0.11025539546043596
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          14
+        ],
+        "start": [
+          0,
+          16
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          0,
+          25
+        ],
+        "bfs+panel": [
+          0,
+          5
+        ]
+      },
+      "class": "struct_only",
+      "compared_pairs": 30,
+      "comparison": "named",
+      "failing_pairs": 0,
+      "failing_pairs_with_idle": 0,
+      "failure_kinds": {},
+      "group": "names",
+      "share": 0.0,
+      "states_compared": 15,
+      "states_failing": 0,
+      "wilson_95": [
+        0.0,
+        0.11351339317396876
+      ]
+    },
+    {
+      "by_arm": {
+        "middle": [
+          0,
+          14
+        ],
+        "start": [
+          1,
+          17
+        ]
+      },
+      "by_sources": {
+        "bfs+bfs": [
+          1,
+          26
+        ],
+        "bfs+panel": [
+          0,
+          5
+        ]
+      },
+      "class": "struct_only",
+      "compared_pairs": 31,
+      "comparison": "named",
+      "failing_pairs": 1,
+      "failing_pairs_with_idle": 1,
+      "failure_kinds": {
+        "result_differs": 2
+      },
+      "group": "any",
+      "share": 0.03225806451612903,
+      "states_compared": 16,
+      "states_failing": 1,
+      "wilson_95": [
+        0.005717221525416816,
+        0.16194105164724906
+      ]
+    }
+  ],
+  "confirmation": {
+    "by_cell": {
+      "named|strict|model": [
+        15,
+        15
+      ],
+      "named|strict|programs": [
+        18,
+        18
+      ],
+      "named|struct_only|programs": [
+        2,
+        2
+      ],
+      "named|text_only|programs": [
+        14,
+        14
+      ],
+      "strict|strict|model": [
+        15,
+        15
+      ],
+      "strict|strict|programs": [
+        18,
+        18
+      ],
+      "struct|strict|model": [
+        15,
+        15
+      ],
+      "struct|struct_only|model": [
+        42,
+        42
+      ],
+      "struct|struct_only|names": [
+        42,
+        42
+      ],
+      "struct|struct_only|programs": [
+        1,
+        1
+      ],
+      "text69|strict|model": [
+        30,
+        30
+      ],
+      "text69|strict|programs": [
+        18,
+        18
+      ],
+      "text69|text_only|model": [
+        20,
+        20
+      ],
+      "text69|text_only|names": [
+        6,
+        6
+      ],
+      "text69|text_only|programs": [
+        27,
+        27
+      ],
+      "text|strict|programs": [
+        18,
+        18
+      ],
+      "text|text_only|model": [
+        21,
+        21
+      ],
+      "text|text_only|names": [
+        6,
+        6
+      ],
+      "text|text_only|programs": [
+        26,
+        26
+      ]
+    },
+    "confirmed": 354,
+    "isolated_missing": 0,
+    "selected": 354,
+    "strict_failures_confirmed": 33,
+    "strict_failures_selected": 33
+  },
+  "design_record_sha256": "e5b0bfedd8df906d4dc937870bd18be1edc928fa790ec1126a0c6f088b6f0855",
+  "examples": {
+    "named|result_differs|model": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "simp_all",
+        "next_ok": true,
+        "result": "base rest : ℕ\nh1 : 32 ∣ base + rest\nh2 : 32 ∣ rest\nh3 : ¬base % 32 = 0\nh4 : 32 ∣ base % 32 := Decidable.byContradiction fun a => _proof_1 base rest h1 h2 a\n⊢ False",
+        "state": "base rest : ℕ\nh1 : 32 ∣ base + rest\nh2 : 32 ∣ rest\nh3 : ¬base % 32 = 0\n⊢ False"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "aesop?",
+        "next_ok": true,
+        "result": "base rest : ℕ\nh1 : 32 ∣ base + rest\nh2 : 32 ∣ rest\nh3 : ¬base % 32 = 0\nh4 : 32 ∣ base % 32 := Decidable.byContradiction fun a => _proof_2 base rest h1 h2 a\n⊢ False",
+        "state": "base rest : ℕ\nh1 : 32 ∣ base + rest\nh2 : 32 ∣ rest\nh3 : ¬base % 32 = 0\n⊢ False"
+      },
+      "class": "strict",
+      "comparison": "named",
+      "group": "model",
+      "kind": "result_differs",
+      "pair_id": "2362b21ef78203a97882",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "have h4: 32 ∣ base % 32 := by omega",
+      "theorem": "mod32_contra"
+    },
+    "named|result_differs|programs": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "norm_num",
+        "next_ok": true,
+        "result": "a b : ℕ → ℝ\nhab' : Summable fun n => ↑n * (‖a n‖ + ‖b n‖)\n⊢ TendstoUniformly\n    (fun N x => ∑ x_1 ∈ Finset.range N, (-(↑x_1 * a x_1 * sin (↑x_1 * x)) + ↑x_1 * b x_1 * cos (↑x_1 * x)))\n    (fourierDeriv a b) Filter.atTop",
+        "state": "a b : ℕ → ℝ\nhab' : Summable fun n => ↑n * (‖a n‖ + ‖b n‖)\n⊢ TendstoUniformly\n    (fun N x => ∑ x_1 ∈ Finset.range N, (-(↑x_1 * a x_1 * sin (↑x_1 * x)) + ↑x_1 * b x_1 * cos (↑x_1 * x)))\n    (fourierDeriv a b) Filter.atTop"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "ring",
+        "next_ok": true,
+        "result": "a b : ℕ → ℝ\nhab' : Summable fun n => ↑n * (‖a n‖ + ‖b n‖)\n⊢ TendstoUniformly\n    (fun N x => ∑ x_1 ∈ Finset.range N, (-(↑x_1 * a x_1 * sin (x * ↑x_1)) + ↑x_1 * b x_1 * cos (x * ↑x_1)))\n    (fourierDeriv a b) Filter.atTop",
+        "state": "a b : ℕ → ℝ\nhab' : Summable fun n => ↑n * (‖a n‖ + ‖b n‖)\n⊢ TendstoUniformly\n    (fun N x => ∑ x_1 ∈ Finset.range N, (-(↑x_1 * a x_1 * sin (↑x_1 * x)) + ↑x_1 * b x_1 * cos (↑x_1 * x)))\n    (fourierDeriv a b) Filter.atTop"
+      },
+      "class": "text_only",
+      "comparison": "named",
+      "group": "programs",
+      "kind": "result_differs",
+      "pair_id": "115e975903b7bf1fc697",
+      "slug": "mirajcs/IsoperimetricInequality",
+      "tactic": "ring",
+      "theorem": "fourierDeriv_uniformConvergence"
+    },
+    "named|success_differs|programs": {
+      "a": {
+        "error": "tactic 'aesop' failed, made no progress\nInitial goal:\n  α : Type u_1\n  inst✝² : Fintype α\n  inst✝¹ : DecidableEq α\n  G : SimpleGraph α\n  inst✝ : DecidableRel G.Adj\n  hG : G.Connected\n  hAcyclic : G.IsAcyclic\n  he : G.ecc G.center ≤ G.radius.toNat\n  hr : G.radius.toNat < Fintype.card α\n  ⊢ G.ecc G.center ≤ Fintype.card α + 1",
+        "first_error": null,
+        "member_tactic": "norm_num",
+        "next_ok": false,
+        "result": null,
+        "state": "α : Type u_1\ninst✝² : Fintype α\ninst✝¹ : DecidableEq α\nG : SimpleGraph α\ninst✝ : DecidableRel G.Adj\nhG : G.Connected\nhAcyclic : G.IsAcyclic\nhe : G.ecc G.center ≤ G.radius.toNat := ecc_center_le_radius_toNat hG\nhr : G.radius.toNat < Fintype.card α := radius_toNat_lt_card hG\n⊢ G.ecc G.center ≤ Fintype.card α + 1"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "rw [zero_add]",
+        "next_ok": true,
+        "result": "α : Type u_1\ninst : Fintype α\ninst_1 : DecidableEq α\nG : SimpleGraph α\ninst_2 : DecidableRel G.Adj\nhG : G.Connected\nhAcyclic : G.IsAcyclic\nhe : G.ecc G.center ≤ G.radius.toNat := ecc_center_le_radius_toNat hG\nhr : G.radius.toNat < Fintype.card α := radius_toNat_lt_card hG\n⊢ G.ecc G.center ≤ Fintype.card α + 1",
+        "state": "α : Type u_1\ninst✝² : Fintype α\ninst✝¹ : DecidableEq α\nG : SimpleGraph α\ninst✝ : DecidableRel G.Adj\nhG : G.Connected\nhAcyclic : G.IsAcyclic\nhe : G.ecc G.center ≤ G.radius.toNat := ecc_center_le_radius_toNat hG\nhr : G.radius.toNat < Fintype.card α := radius_toNat_lt_card hG\n⊢ G.ecc G.center ≤ Fintype.card α + 1"
+      },
+      "class": "strict",
+      "comparison": "named",
+      "group": "programs",
+      "kind": "success_differs",
+      "pair_id": "399401d6155371ea5aea",
+      "slug": "beowulf127/wowii144-lean",
+      "tactic": "aesop",
+      "theorem": "WrittenOnTheWallII.GraphConjecture144.conjecture144_of_isAcyclic"
+    },
+    "strict|result_differs|model": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "simp_all",
+        "next_ok": true,
+        "result": "base rest : ℕ\nh1 : 32 ∣ base + rest\nh2 : 32 ∣ rest\nh3 : ¬base % 32 = 0\nh4 : 32 ∣ base % 32 := Decidable.byContradiction fun a => _proof_1 base rest h1 h2 a\n⊢ False",
+        "state": "base rest : ℕ\nh1 : 32 ∣ base + rest\nh2 : 32 ∣ rest\nh3 : ¬base % 32 = 0\n⊢ False"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "aesop?",
+        "next_ok": true,
+        "result": "base rest : ℕ\nh1 : 32 ∣ base + rest\nh2 : 32 ∣ rest\nh3 : ¬base % 32 = 0\nh4 : 32 ∣ base % 32 := Decidable.byContradiction fun a => _proof_2 base rest h1 h2 a\n⊢ False",
+        "state": "base rest : ℕ\nh1 : 32 ∣ base + rest\nh2 : 32 ∣ rest\nh3 : ¬base % 32 = 0\n⊢ False"
+      },
+      "class": "strict",
+      "comparison": "strict",
+      "group": "model",
+      "kind": "result_differs",
+      "pair_id": "2362b21ef78203a97882",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "have h4: 32 ∣ base % 32 := by omega",
+      "theorem": "mod32_contra"
+    },
+    "strict|success_differs|programs": {
+      "a": {
+        "error": "tactic 'aesop' failed, made no progress\nInitial goal:\n  α : Type u_1\n  inst✝² : Fintype α\n  inst✝¹ : DecidableEq α\n  G : SimpleGraph α\n  inst✝ : DecidableRel G.Adj\n  hG : G.Connected\n  hAcyclic : G.IsAcyclic\n  he : G.ecc G.center ≤ G.radius.toNat\n  hr : G.radius.toNat < Fintype.card α\n  ⊢ G.ecc G.center ≤ Fintype.card α + 1",
+        "first_error": null,
+        "member_tactic": "norm_num",
+        "next_ok": false,
+        "result": null,
+        "state": "α : Type u_1\ninst✝² : Fintype α\ninst✝¹ : DecidableEq α\nG : SimpleGraph α\ninst✝ : DecidableRel G.Adj\nhG : G.Connected\nhAcyclic : G.IsAcyclic\nhe : G.ecc G.center ≤ G.radius.toNat := ecc_center_le_radius_toNat hG\nhr : G.radius.toNat < Fintype.card α := radius_toNat_lt_card hG\n⊢ G.ecc G.center ≤ Fintype.card α + 1"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "rw [zero_add]",
+        "next_ok": true,
+        "result": "α : Type u_1\ninst : Fintype α\ninst_1 : DecidableEq α\nG : SimpleGraph α\ninst_2 : DecidableRel G.Adj\nhG : G.Connected\nhAcyclic : G.IsAcyclic\nhe : G.ecc G.center ≤ G.radius.toNat := ecc_center_le_radius_toNat hG\nhr : G.radius.toNat < Fintype.card α := radius_toNat_lt_card hG\n⊢ G.ecc G.center ≤ Fintype.card α + 1",
+        "state": "α : Type u_1\ninst✝² : Fintype α\ninst✝¹ : DecidableEq α\nG : SimpleGraph α\ninst✝ : DecidableRel G.Adj\nhG : G.Connected\nhAcyclic : G.IsAcyclic\nhe : G.ecc G.center ≤ G.radius.toNat := ecc_center_le_radius_toNat hG\nhr : G.radius.toNat < Fintype.card α := radius_toNat_lt_card hG\n⊢ G.ecc G.center ≤ Fintype.card α + 1"
+      },
+      "class": "strict",
+      "comparison": "strict",
+      "group": "programs",
+      "kind": "success_differs",
+      "pair_id": "399401d6155371ea5aea",
+      "slug": "beowulf127/wowii144-lean",
+      "tactic": "aesop",
+      "theorem": "WrittenOnTheWallII.GraphConjecture144.conjecture144_of_isAcyclic"
+    },
+    "struct|result_differs|model": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "intro x h'",
+        "next_ok": true,
+        "result": "case nil\nx : OmegaJson\nh : (OmegaJson.arr []).WF\nh' : x ∈ []\n⊢ x.WF\n\ncase cons\nx head✝ : OmegaJson\ntail✝ : List OmegaJson\ntail_ih✝ : (OmegaJson.arr tail✝).WF → x ∈ tail✝ → x.WF\nh : (OmegaJson.arr (head✝ :: tail✝)).WF\nh' : x ∈ head✝ :: tail✝\n⊢ x.WF",
+        "state": "xs : List OmegaJson\nh : (OmegaJson.arr xs).WF\nx : OmegaJson\nh' : x ∈ xs\n⊢ x.WF"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "intro x xs",
+        "next_ok": true,
+        "result": "case head\nxs : List OmegaJson\nx : OmegaJson\nas✝ : List OmegaJson\nh : (OmegaJson.arr (x :: as✝)).WF\n⊢ x.WF\n\ncase tail\nxs : List OmegaJson\nx b✝ : OmegaJson\nas✝ : List OmegaJson\na✝ : List.Mem x as✝\na_ih✝ : (OmegaJson.arr as✝).WF → x.WF\nh : (OmegaJson.arr (b✝ :: as✝)).WF\n⊢ x.WF",
+        "state": "xs✝ : List OmegaJson\nh : (OmegaJson.arr xs✝).WF\nx : OmegaJson\nxs : x ∈ xs✝\n⊢ x.WF"
+      },
+      "class": "struct_only",
+      "comparison": "struct",
+      "group": "model",
+      "kind": "result_differs",
+      "pair_id": "0dc6afcec5a7787163b3",
+      "slug": "repowazdogz-droid/omega-lean-proof",
+      "tactic": "induction xs",
+      "theorem": "OmegaJCS.arr_wf_all"
+    },
+    "struct|result_differs|names": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "intro e hq hpq",
+        "next_ok": true,
+        "result": "σ : Type u\np q : pred σ\ne : exec σ\nhpq : p e → q e\n⊢ p e ∧ q e",
+        "state": "σ : Type u\np q : pred σ\ne : exec σ\nhq : p e\nhpq : p e → q e\n⊢ p e ∧ q e"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "intros s hp hq",
+        "next_ok": true,
+        "result": "σ : Type u\np q : pred σ\ns : exec σ\nhp : p s\n⊢ p s ∧ q s",
+        "state": "σ : Type u\np q : pred σ\ns : exec σ\nhp : p s\nhq : p s → q s\n⊢ p s ∧ q s"
+      },
+      "class": "struct_only",
+      "comparison": "struct",
+      "group": "names",
+      "kind": "result_differs",
+      "pair_id": "2df5eedb7a4cb8f2f142",
+      "slug": "rupakm/leslie",
+      "tactic": "clear hq",
+      "theorem": "TLA.modus_ponens_with_premise"
+    },
+    "struct|success_differs|model": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "obtain ⟨n, rfl⟩ := hn",
+        "next_ok": true,
+        "result": "case zero\n\n⊢ k (2 * 0 + 1) ≥ 1\n\ncase succ\nn✝ : ℕ\n⊢ k (2 * (n✝ + 1) + 1) ≥ 1",
+        "state": "n : ℕ\n⊢ k (2 * n + 1) ≥ 1"
+      },
+      "b": {
+        "error": "Unknown identifier `n`",
+        "first_error": null,
+        "member_tactic": "obtain ⟨p, ⟨hpo, hp⟩⟩ := hn",
+        "next_ok": false,
+        "result": null,
+        "state": "p : ℕ\n⊢ k (2 * p + 1) ≥ 1"
+      },
+      "class": "struct_only",
+      "comparison": "struct",
+      "group": "model",
+      "kind": "success_differs",
+      "pair_id": "45d9c423190b0e05304a",
+      "slug": "MaskoMys/Collatz-Binary-Topology",
+      "tactic": "cases n",
+      "theorem": "HammingCollatz.k_pos_of_odd"
+    },
+    "struct|success_differs|names": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "aesop",
+        "next_ok": true,
+        "result": "case h\n\n⊢ False",
+        "state": "case h\na : IsUSF B11\n⊢ False"
+      },
+      "b": {
+        "error": "Unknown identifier `a`",
+        "first_error": null,
+        "member_tactic": "by_contra h1",
+        "next_ok": false,
+        "result": null,
+        "state": "h1 : IsUSF B11\n⊢ False"
+      },
+      "class": "struct_only",
+      "comparison": "struct",
+      "group": "names",
+      "kind": "success_differs",
+      "pair_id": "ebe45bc0bdfe11ef5f38",
+      "slug": "mkwatson/unique-sums-notes",
+      "tactic": "clear a",
+      "theorem": "Dcyc.B11_not_USF_unordered"
+    },
+    "struct|success_differs|programs": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "have := List.mem_of_mem_erase hyT",
+        "next_ok": true,
+        "result": "no goals",
+        "state": "α : Type u_1\ninst✝¹ : Fintype α\ninst✝ : DecidableEq α\nG : SimpleGraph α\na : α\nw : G.Walk a a\nhw : w.IsCycle\nhwLength : w.length = G.girth\nS : Finset α\nhS : (induce (↑S) G).IsTree\nhdisjoint : Disjoint ↑S {x | x ∈ w.support}\nhcard : S.card + 3 ≤ G.girth\nhContact : (cycleContactIndices hw S).Nonempty\nA : Finset (Fin w.length) := cycleContactIndices hw S\nhAle : A.card ≤ 2 := cycleContactIndices_card_le_two hw hwLength hS hdisjoint hcard\nkeep delete : Fin w.length\nhkeepA : keep ∈ A\nhkeepDelete : keep ≠ delete\nhremain : A \\ {delete} = {keep}\nu : α\nhuS : u ∈ S\nhkeepu : G.Adj ((cycleEmbedding hw) keep) u\nT : Finset α := w.support.toFinset.erase ((cycleEmbedding hw) delete)\nhTdata : have S := w.support.toFinset.erase ((cycleEmbedding hw) delete);\nS.card + 1 = G.girth ∧ (induce (↑S) G).IsTree :=\n  shortest_cycle_erase_index_isTree hw hwLength delete\nhTcard : T.card + 1 = G.girth :=\n  Eq.mpr\n    (id\n      (congrArg (fun x => x = G.girth)\n        (Eq.trans\n          (congrArg (fun x => x + 1)\n            (Finset.card_erase_of_mem\n              (of_eq_true (Eq.trans List.mem_toFinset._simp_1 (Walk.getVert_mem_support._simp_1 w ↑delete)))))\n          (Nat.sub_add_cancel\n            (of_eq_true\n              (Eq.trans Finset.one_le_card._simp_1\n                (Eq.trans (List.toFinset_nonempty_iff._simp_1 w.support)\n                  (Eq.trans (congrArg Not (Walk.support_ne_nil._simp_1 w)) not_false_eq_true))))))))\n    (Eq.mp\n      (congrArg (fun x => x = G.girth)\n        (Eq.trans\n          (congrArg (fun x => x + 1)\n            (Finset.card_erase_of_mem\n              (of_eq_true (Eq.trans List.mem_toFinset._simp_1 (Walk.getVert_mem_support._simp_1 w ↑delete)))))\n          (Nat.sub_add_cancel\n            (of_eq_true\n              (Eq.trans Finset.one_le_card._simp_1\n                (Eq.trans (List.toFinset_nonempty_iff._simp_1 w.support)\n                  (Eq.trans (congrArg Not (Walk.support_ne_nil._simp_1 w)) not_false_eq_true)))))))\n      hTdata.left)\nhTtree : (induce (↑T) G).IsTree := id hTdata.right\nhkeepT : (cycleEmbedding hw) keep ∈ T :=\n  Finset.mem_erase.mpr\n    ⟨Function.Injective.ne (Function.Embedding.injective (cycleEmbedding hw)) hkeepDelete,\n      List.mem_toFinset.mpr (Walk.getVert_mem_support w ↑keep)⟩\nx : α\nhxS : x ∈ S\ny : α\nhyT : y ∈ T\nhxy : G.Adj x y\nthis : y ∈ w.support.dedup := List.mem_of_mem_erase hyT\n⊢ y ∈ w.support"
+      },
+      "b": {
+        "error": "Tactic `assumption` failed\n\nα : Type u_1\ninst✝¹ : Fintype α\ninst✝ : DecidableEq α\nG : SimpleGraph α\na : α\nw : G.Walk a a\nhw : w.IsCycle\nhwLength : w.length = G.girth\nS : Finset α\nhS : (SimpleGraph.induce (↑S) G).IsTree\nhdisjoint : Disjoint ↑S {x | x ∈ w.support}\nhcard : S.card + 3 ≤ G.girth\nhContact : (WrittenOnTheWallII.GraphConjecture144.cycleContactIndices hw S).Nonempty\nA : Finset (Fin w.length) := WrittenOnTheWallII.GraphConjecture144.cycleContactIndices hw S\nhAle : A.card ≤ 2\nkeep delete : Fin w.length\nhkeepA : keep ∈ A\nhkeepDelete : keep ≠ delete\nhremain : A \\ {delete} = {keep}\nu : α\nhu",
+        "first_error": null,
+        "member_tactic": "have hyT' := List.mem_of_mem_erase hyT",
+        "next_ok": false,
+        "result": null,
+        "state": "α : Type u_1\ninst✝¹ : Fintype α\ninst✝ : DecidableEq α\nG : SimpleGraph α\na : α\nw : G.Walk a a\nhw : w.IsCycle\nhwLength : w.length = G.girth\nS : Finset α\nhS : (induce (↑S) G).IsTree\nhdisjoint : Disjoint ↑S {x | x ∈ w.support}\nhcard : S.card + 3 ≤ G.girth\nhContact : (cycleContactIndices hw S).Nonempty\nA : Finset (Fin w.length) := cycleContactIndices hw S\nhAle : A.card ≤ 2 := cycleContactIndices_card_le_two hw hwLength hS hdisjoint hcard\nkeep delete : Fin w.length\nhkeepA : keep ∈ A\nhkeepDelete : keep ≠ delete\nhremain : A \\ {delete} = {keep}\nu : α\nhuS : u ∈ S\nhkeepu : G.Adj ((cycleEmbedding hw) keep) u\nT : Finset α := w.support.toFinset.erase ((cycleEmbedding hw) delete)\nhTdata : have S := w.support.toFinset.erase ((cycleEmbedding hw) delete);\nS.card + 1 = G.girth ∧ (induce (↑S) G).IsTree :=\n  shortest_cycle_erase_index_isTree hw hwLength delete\nhTcard : T.card + 1 = G.girth :=\n  Eq.mpr\n    (id\n      (congrArg (fun x => x = G.girth)\n        (Eq.trans\n          (congrArg (fun x => x + 1)\n            (Finset.card_erase_of_mem\n              (of_eq_true (Eq.trans List.mem_toFinset._simp_1 (Walk.getVert_mem_support._simp_1 w ↑delete)))))\n          (Nat.sub_add_cancel\n            (of_eq_true\n              (Eq.trans Finset.one_le_card._simp_1\n                (Eq.trans (List.toFinset_nonempty_iff._simp_1 w.support)\n                  (Eq.trans (congrArg Not (Walk.support_ne_nil._simp_1 w)) not_false_eq_true))))))))\n    (Eq.mp\n      (congrArg (fun x => x = G.girth)\n        (Eq.trans\n          (congrArg (fun x => x + 1)\n            (Finset.card_erase_of_mem\n              (of_eq_true (Eq.trans List.mem_toFinset._simp_1 (Walk.getVert_mem_support._simp_1 w ↑delete)))))\n          (Nat.sub_add_cancel\n            (of_eq_true\n              (Eq.trans Finset.one_le_card._simp_1\n                (Eq.trans (List.toFinset_nonempty_iff._simp_1 w.support)\n                  (Eq.trans (congrArg Not (Walk.support_ne_nil._simp_1 w)) not_false_eq_true)))))))\n      hTdata.left)\nhTtree : (induce (↑T) G).IsTree := id hTdata.right\nhkeepT : (cycleEmbedding hw) keep ∈ T :=\n  Finset.mem_erase.mpr\n    ⟨Function.Injective.ne (Function.Embedding.injective (cycleEmbedding hw)) hkeepDelete,\n      List.mem_toFinset.mpr (Walk.getVert_mem_support w ↑keep)⟩\nx : α\nhxS : x ∈ S\ny : α\nhyT : y ∈ T\nhxy : G.Adj x y\nhyT' : y ∈ w.support.dedup := List.mem_of_mem_erase hyT\n⊢ y ∈ w.support"
+      },
+      "class": "struct_only",
+      "comparison": "struct",
+      "group": "programs",
+      "kind": "success_differs",
+      "pair_id": "e90c9566d9f5360c8288",
+      "slug": "beowulf127/wowii144-lean",
+      "tactic": "simpa",
+      "theorem": "WrittenOnTheWallII.GraphConjecture144.exists_short_tree_union_cycle_minus_one"
+    },
+    "text69|result_differs|model": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "rw [← Fin.sum_univ_eq_sum_range]",
+        "next_ok": true,
+        "result": "n : ℕ\nα x : ℝ\nhα : 0 < α\nhx : x ∈ Icc 0 1\nthis : ∀ (R : Type ?u.41172) [inst : CommRing R] (n : ℕ), ∑ ν ∈ Finset.range (n + 1), bernsteinPolynomial R n ν = 1 :=\n  bernsteinPolynomial.sum\n⊢ ∑ i, bezierWeight n (↑i) α x = 1",
+        "state": "n : ℕ\nα x : ℝ\nhα : 0 < α\nhx : x ∈ Icc 0 1\n⊢ ∑ i, bezierWeight n (↑i) α x = 1"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "simp only [ge_iff_le, zero_le_one, Finset.sum_range]",
+        "next_ok": true,
+        "result": "n : ℕ\nα x : ℝ\nhα : 0 < α\nhx : x ∈ Icc 0 1\nthis : ∀ (R : Type ?u.40742) [inst : CommRing R] (n : ℕ), ∑ ν ∈ Finset.range (n + 1), bernsteinPolynomial R n ν = 1 :=\n  bernsteinPolynomial.sum\n⊢ ∑ i, bezierWeight n (↑i) α x = 1",
+        "state": "n : ℕ\nα x : ℝ\nhα : 0 < α\nhx : x ∈ Icc 0 1\n⊢ ∑ i, bezierWeight n (↑i) α x = 1"
+      },
+      "class": "strict",
+      "comparison": "text69",
+      "group": "model",
+      "kind": "result_differs",
+      "pair_id": "200b208f59fee5b563f4",
+      "slug": "KitaKen1/bezier-bernstein-voronovskaja-lean",
+      "tactic": "have := bernsteinPolynomial.sum",
+      "theorem": "IndependentVoronovskaja.sum_bezierWeight"
+    },
+    "text69|result_differs|names": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "have h₁ := ih.1",
+        "next_ok": true,
+        "result": "case succ\n\n⊢ ∀ (k : ℕ),\n    35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) →\n      35256392432 ≤ lucasSeq a₀ a₁ k → 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)",
+        "state": "case succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "let h₁ := ih.1",
+        "next_ok": true,
+        "result": "case succ\n\n⊢ ∀ (k : ℕ) (ih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)),\n    let h₁ := ⋯;\n    35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)",
+        "state": "case succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)"
+      },
+      "class": "text_only",
+      "comparison": "text69",
+      "group": "names",
+      "kind": "result_differs",
+      "pair_id": "61fd06cd605841f3d2d4",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "revert k",
+      "theorem": "Erdos276.growth_aux"
+    },
+    "text69|result_differs|programs": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20)",
+        "next_ok": true,
+        "result": "case h\n\n⊢ 0 < 1 ∧ ∀ (W : Finset CanonWord), ∑ x ∈ W, ↑x.mult ^ (-19 / 20) ≤ 1",
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20 : ℝ)",
+        "next_ok": true,
+        "result": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ x ∈ W, ↑x.mult ^ (-19 / 20) ≤ 20 ^ (19 / 20)",
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "class": "text_only",
+      "comparison": "text69",
+      "group": "programs",
+      "kind": "result_differs",
+      "pair_id": "33ee4765ed5586e16626",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "ring",
+      "theorem": "canonical_dirichlet_bound"
+    },
+    "text69|success_differs|model": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20)",
+        "next_ok": true,
+        "result": "case h\n\n⊢ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 1",
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "b": {
+        "error": "`simp` made no progress",
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20 : ℝ)",
+        "next_ok": false,
+        "result": null,
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "class": "text_only",
+      "comparison": "text69",
+      "group": "model",
+      "kind": "success_differs",
+      "pair_id": "33ee4765ed5586e16626",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "simp",
+      "theorem": "canonical_dirichlet_bound"
+    },
+    "text69|success_differs|names": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "have h₁ := ih.1",
+        "next_ok": true,
+        "result": "case succ\nk : ℕ\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k :=\n  failed to pretty print expression (use 'set_option pp.rawOnError true' for raw representation)\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)",
+        "state": "case succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)"
+      },
+      "b": {
+        "error": "Tactic `clear` failed: variable 'h₁' depends on 'ih'\n\ncase succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ k ∧ 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ (k + 1 + 1)",
+        "first_error": null,
+        "member_tactic": "let h₁ := ih.1",
+        "next_ok": false,
+        "result": null,
+        "state": "case succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)"
+      },
+      "class": "text_only",
+      "comparison": "text69",
+      "group": "names",
+      "kind": "success_differs",
+      "pair_id": "61fd06cd605841f3d2d4",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "clear ih",
+      "theorem": "Erdos276.growth_aux"
+    },
+    "text|result_differs|model": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20)",
+        "next_ok": true,
+        "result": "case h\n\n⊢ ∀ (W : Finset CanonWord), ∑ x ∈ W, ↑x.mult ^ (-(19 / 20)) ≤ 1",
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20 : ℝ)",
+        "next_ok": true,
+        "result": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ x ∈ W, ↑x.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)",
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "class": "text_only",
+      "comparison": "text",
+      "group": "model",
+      "kind": "result_differs",
+      "pair_id": "33ee4765ed5586e16626",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "norm_num",
+      "theorem": "canonical_dirichlet_bound"
+    },
+    "text|result_differs|names": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "have h₁ := ih.1",
+        "next_ok": true,
+        "result": "case succ\n\n⊢ ∀ (k : ℕ),\n    35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) →\n      35256392432 ≤ lucasSeq a₀ a₁ k → 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)",
+        "state": "case succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "let h₁ := ih.1",
+        "next_ok": true,
+        "result": "case succ\n\n⊢ ∀ (k : ℕ) (ih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)),\n    let h₁ := ⋯;\n    35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)",
+        "state": "case succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)"
+      },
+      "class": "text_only",
+      "comparison": "text",
+      "group": "names",
+      "kind": "result_differs",
+      "pair_id": "61fd06cd605841f3d2d4",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "revert k",
+      "theorem": "Erdos276.growth_aux"
+    },
+    "text|result_differs|programs": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20)",
+        "next_ok": true,
+        "result": "case h\n\n⊢ 0 < 1 ∧ ∀ (W : Finset CanonWord), ∑ x ∈ W, ↑x.mult ^ (-19 / 20) ≤ 1",
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "b": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20 : ℝ)",
+        "next_ok": true,
+        "result": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ x ∈ W, ↑x.mult ^ (-19 / 20) ≤ 20 ^ (19 / 20)",
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "class": "text_only",
+      "comparison": "text",
+      "group": "programs",
+      "kind": "result_differs",
+      "pair_id": "33ee4765ed5586e16626",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "ring",
+      "theorem": "canonical_dirichlet_bound"
+    },
+    "text|success_differs|model": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20)",
+        "next_ok": true,
+        "result": "case h\n\n⊢ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 1",
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "b": {
+        "error": "`simp` made no progress",
+        "first_error": null,
+        "member_tactic": "use 20 ^ (19 / 20 : ℝ)",
+        "next_ok": false,
+        "result": null,
+        "state": "case h\n\n⊢ 0 < 20 ^ (19 / 20) ∧ ∀ (W : Finset CanonWord), ∑ w ∈ W, ↑w.mult ^ (-(19 / 20)) ≤ 20 ^ (19 / 20)"
+      },
+      "class": "text_only",
+      "comparison": "text",
+      "group": "model",
+      "kind": "success_differs",
+      "pair_id": "33ee4765ed5586e16626",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "simp",
+      "theorem": "canonical_dirichlet_bound"
+    },
+    "text|success_differs|names": {
+      "a": {
+        "error": null,
+        "first_error": null,
+        "member_tactic": "have h₁ := ih.1",
+        "next_ok": true,
+        "result": "case succ\nk : ℕ\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k :=\n  failed to pretty print expression (use 'set_option pp.rawOnError true' for raw representation)\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)",
+        "state": "case succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)"
+      },
+      "b": {
+        "error": "Tactic `clear` failed: variable 'h₁' depends on 'ih'\n\ncase succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ k ∧ 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq Erdos276.a₀ Erdos276.a₁ (k + 1 + 1)",
+        "first_error": null,
+        "member_tactic": "let h₁ := ih.1",
+        "next_ok": false,
+        "result": null,
+        "state": "case succ\nk : ℕ\nih : 35256392432 ≤ lucasSeq a₀ a₁ k ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1)\nh₁ : 35256392432 ≤ lucasSeq a₀ a₁ k := ih.left\n⊢ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1) ∧ 35256392432 ≤ lucasSeq a₀ a₁ (k + 1 + 1)"
+      },
+      "class": "text_only",
+      "comparison": "text",
+      "group": "names",
+      "kind": "success_differs",
+      "pair_id": "61fd06cd605841f3d2d4",
+      "slug": "AxiomMath/erdos-public",
+      "tactic": "clear ih",
+      "theorem": "Erdos276.growth_aux"
+    }
+  },
+  "failure_heads": {
+    "named": [
+      [
+        "have",
+        15
+      ],
+      [
+        "aesop",
+        13
+      ],
+      [
+        "aesop?",
+        13
+      ],
+      [
+        "ring",
+        4
+      ],
+      [
+        "ring_nf",
+        4
+      ]
+    ],
+    "strict": [
+      [
+        "have",
+        15
+      ],
+      [
+        "aesop",
+        9
+      ],
+      [
+        "aesop?",
+        9
+      ]
+    ],
+    "struct": [
+      [
+        "revert",
+        2589
+      ],
+      [
+        "clear",
+        1439
+      ],
+      [
+        "simp",
+        181
+      ],
+      [
+        "have",
+        150
+      ],
+      [
+        "rw",
+        61
+      ],
+      [
+        "obtain",
+        49
+      ],
+      [
+        "cases",
+        46
+      ],
+      [
+        "apply",
+        30
+      ],
+      [
+        "exact",
+        28
+      ],
+      [
+        "rcases",
+        25
+      ],
+      [
+        "cases'",
+        25
+      ],
+      [
+        "refine",
+        20
+      ],
+      [
+        "all_goals",
+        20
+      ],
+      [
+        "let",
+        18
+      ],
+      [
+        "contrapose!",
+        13
+      ],
+      [
+        "unfold",
+        13
+      ],
+      [
+        "by_cases",
+        12
+      ],
+      [
+        "induction",
+        12
+      ],
+      [
+        "push_neg",
+        9
+      ],
+      [
+        "·",
+        8
+      ]
+    ],
+    "text": [
+      [
+        "aesop",
+        15
+      ],
+      [
+        "aesop?",
+        15
+      ],
+      [
+        "revert",
+        9
+      ],
+      [
+        "ring",
+        6
+      ],
+      [
+        "ring_nf",
+        6
+      ],
+      [
+        "refine",
+        4
+      ],
+      [
+        "interval_cases",
+        4
+      ],
+      [
+        "simp",
+        3
+      ],
+      [
+        "simp_all",
+        2
+      ],
+      [
+        "norm_num",
+        2
+      ],
+      [
+        "constructor",
+        2
+      ],
+      [
+        "norm_cast",
+        2
+      ],
+      [
+        "have",
+        1
+      ],
+      [
+        "clear",
+        1
+      ],
+      [
+        "repeat'",
+        1
+      ],
+      [
+        "refine'",
+        1
+      ]
+    ],
+    "text69": [
+      [
+        "have",
+        17
+      ],
+      [
+        "aesop",
+        15
+      ],
+      [
+        "aesop?",
+        15
+      ],
+      [
+        "convert",
+        13
+      ],
+      [
+        "revert",
+        9
+      ],
+      [
+        "ring",
+        6
+      ],
+      [
+        "ring_nf",
+        6
+      ],
+      [
+        "refine",
+        4
+      ],
+      [
+        "interval_cases",
+        4
+      ],
+      [
+        "simp",
+        3
+      ],
+      [
+        "simp_all",
+        2
+      ],
+      [
+        "norm_num",
+        2
+      ],
+      [
+        "constructor",
+        2
+      ],
+      [
+        "norm_cast",
+        2
+      ],
+      [
+        "clear",
+        1
+      ],
+      [
+        "repeat'",
+        1
+      ],
+      [
+        "refine'",
+        1
+      ],
+      [
+        "replace",
+        1
+      ]
+    ]
+  },
+  "files": {
+    "confirmation.jsonl": "4b5c7628b9a96a40bc2147b688253ea9d8b531aacbaf48c7a5fb0914da369b4c",
+    "failures.jsonl": "fa9fa7997fd11daeb354c05858d3045b1e5f8f4f4599514793e6cc09ea6aafaa",
+    "pairs.jsonl": "080bb859e302163575dac5e43438193380dada56d2d8802322846f5cc9e4b72a"
+  },
+  "members": 5029,
+  "next_step": "Run the follow-ups, then the independent audit and the export.",
+  "pair_level": {
+    "with_idle": {
+      "estimate": 0.007985750272974462,
+      "failing_pairs": 36,
+      "interval_95": [
+        0.001929013580938659,
+        0.01709186025200207
+      ],
+      "pairs": 2680
+    },
+    "without_idle": {
+      "estimate": 0.004262989808405768,
+      "failing_pairs": 24,
+      "interval_95": [
+        0.0004652605459057072,
+        0.00967930579136012
+      ],
+      "pairs": 2680
+    }
+  },
+  "pairs": 4006,
+  "pairs_all": {
+    "strict": 5381,
+    "struct_only": 15130,
+    "text_only": 372
+  },
+  "pairs_by_class": {
+    "strict": 2680,
+    "struct_only": 1117,
+    "text_only": 201
+  },
+  "pairs_complete": 3998,
+  "pairs_incomplete": [
+    "3b009803ddbe8ee84ea7",
+    "3ce79b9a14040dc3f0d3",
+    "0265c0e44764c892f361",
+    "b82b938c55f41978cf6a",
+    "5e3c49f4020888d169d8",
+    "524a3a99d6f9c16034d0",
+    "7bf3bd719ffff672c423",
+    "6eca633a744ab3865847"
+  ],
+  "primary": {
+    "by_arm": {
+      "middle": [
+        6,
+        235
+      ],
+      "other": [
+        0,
+        8
+      ],
+      "start": [
+        1,
+        360
+      ]
+    },
+    "decision": "fail",
+    "fail_share_max": 0.01,
+    "failing_repositories": 6,
+    "failing_state_ids": [
+      "middle:MaskoMys__Collatz-Binary-Topology:0127d3109d19e2320429",
+      "middle:MaskoMys__Collatz-Binary-Topology:d7dd01929ee853804e7c",
+      "middle:Pjotr5__IndependentTransversals:41f9b5241ee074ae3d47",
+      "middle:Robertboy18__aint26-lean-solutions:e6dd31afdcf78650e7a2",
+      "middle:beowulf127__wowii144-lean:7474dfd74cb397bf5a3d",
+      "middle:primateria__erdos608:b0a646a9db21786423d3",
+      "start:AxiomMath__erdos-public:8391da4e46228a6ef162"
+    ],
+    "failing_states": 7,
+    "failing_states_with_idle": 13,
+    "information_min_states": 300,
+    "information_sufficient": true,
+    "repositories": 31,
+    "share": 0.011608623548922056,
+    "states": 603,
+    "strict_pairs_compared": 2680,
+    "strict_pairs_incomplete": 4,
+    "upper_one_sided_95": 0.021274142133107604,
+    "upper_with_idle": 0.0336352427114118
+  },
+  "protocol_version": "experiment73-strict-key-new-states-v1",
+  "record_sha256": "5f65ddcbd85664692193ed3ed8eb20902adf86ee312580d49317da7b296aa9a7",
+  "roots": 717,
+  "roots_evaluable": 713,
+  "roots_with_strict_pairs": 603,
+  "run_summary_sha256": "e22c1faa72b2f35eedbffbc8ed30889e357a464dfc49d006f199b9fab7a03a32",
+  "stage": "formal",
+  "version": 1
+}

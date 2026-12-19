@@ -1,0 +1,72 @@
+[
+  {
+    "archive": "experiment65_strict_reexecution_fix1_results.zip",
+    "sha256": "25daf258722e2a6b73dd91aa33ae3577fca28d79e0636e641073d3863a3addf8",
+    "bytes": 16108774,
+    "verified_members": 12211,
+    "archived_audit": true
+  },
+  {
+    "archive": "experiment66_intermediate_roots_fix1_results.zip",
+    "sha256": "479ccd00d59613f3a7379a5e9e375e2035313ab0c033d4e154abfcd9401c7f63",
+    "bytes": 264960879,
+    "verified_members": 13053,
+    "archived_audit": false
+  },
+  {
+    "archive": "experiment67_model_candidates_results.zip",
+    "sha256": "fc117474145ff99c2a47f5f603a879cc43691c2a55356f3379d4b16ece563550",
+    "bytes": 170684234,
+    "verified_members": 153066,
+    "archived_audit": true
+  },
+  {
+    "archive": "experiment69_key_continuation_fix1_results.zip",
+    "sha256": "f64ec3c65045fdd343061c4e7b748f9240d6d21dbbfdb13239a64da08da7d54d",
+    "bytes": 207847592,
+    "verified_members": 214914,
+    "archived_audit": true
+  },
+  {
+    "archive": "experiment71_fixed_list_search_results.zip",
+    "sha256": "dac1f65eb22c5d0aabc3cc68d02a5d0d7577f802cea3d1e2f6b0c4242deb303c",
+    "bytes": 13072001,
+    "verified_members": 2867,
+    "archived_audit": true
+  },
+  {
+    "archive": "experiment72_reprover_best_first_r4_fix1_results.zip",
+    "sha256": "31f035cfdd45f904c1086afe12e5a8cd4629b7770f1ac2e58d61cc29fd163381",
+    "bytes": 109388491,
+    "verified_members": 15735,
+    "archived_audit": true
+  },
+  {
+    "archive": "experiment73_strict_key_new_states_results.zip",
+    "sha256": "0284a3fac572c7d9aa283a4913920041607e00f48c9559970c0305b8e06ad6c9",
+    "bytes": 311882629,
+    "verified_members": 171153,
+    "archived_audit": true
+  },
+  {
+    "archive": "experiment74_reprover_beam_candidates_fix1_results.zip",
+    "sha256": "15c366647df6e378c44ecdd8bcb6d65ed5cabdeffc69b4e85a1853a0e8c2b5c2",
+    "bytes": 95821726,
+    "verified_members": 67399,
+    "archived_audit": true
+  },
+  {
+    "archive": "experiment68_search_policies_results.zip",
+    "sha256": "5377c290ebe174ccea0738776c179e0a2b34c54e66f9583a8b0fc5f34fbc0f98",
+    "bytes": 10475915,
+    "verified_members": 2795,
+    "archived_audit": true
+  },
+  {
+    "archive": "experiment70_structure_key_search_results.zip",
+    "sha256": "a64c85a25d7b9a9902553efa0789dc6e8ca42a414f1ef089d447672f0101c1ec",
+    "bytes": 11453180,
+    "verified_members": 2292,
+    "archived_audit": true
+  }
+]

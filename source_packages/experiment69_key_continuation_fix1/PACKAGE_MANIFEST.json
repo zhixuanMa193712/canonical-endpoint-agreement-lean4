@@ -1,0 +1,112 @@
+{
+  "package": "experiment69_key_continuation_fix1",
+  "protocol_version": "experiment69-key-continuation-fix1",
+  "revision": "1",
+  "files": [
+    {
+      "path": "Experiment69ContinuationWorker.lean",
+      "bytes": 54354,
+      "sha256": "2be565b10fdfd06b9c217c848354726bcc33d18ee6a1bea961c66b62eb0453cc"
+    },
+    {
+      "path": "README_SERVER.md",
+      "bytes": 7764,
+      "sha256": "05a6b3a65ef143e4e3d2d00e6a9e34fd0e3319c5267ff7a91fd991d79c2ff4bc"
+    },
+    {
+      "path": "analyze_exp69.py",
+      "bytes": 20684,
+      "sha256": "e4786790b1c04faa7f09242a10def65b45c99de1653994948e2003ac4b10238b"
+    },
+    {
+      "path": "audit_exp69.py",
+      "bytes": 8389,
+      "sha256": "8ff65ffbe7eebc4c71a0724eae8c8eb9f255e984b12cc6ca9353cfa367e759da"
+    },
+    {
+      "path": "build_exp69_frame.py",
+      "bytes": 14043,
+      "sha256": "2c9fa8e4039044b7120a50f09630d2f677747de809a20873617fef43601c2a4e"
+    },
+    {
+      "path": "confirm_exp69.py",
+      "bytes": 4678,
+      "sha256": "c993e434caff68b48bb2a97d0f97e29ff657502570cf21834ac9b8f7df3e9368"
+    },
+    {
+      "path": "experiment69_protocol.py",
+      "bytes": 16265,
+      "sha256": "b908c84a05d9ffb7077a2aaf30e28a5e60496b04ee51d4aca1a9d20c87aad549"
+    },
+    {
+      "path": "experiment69_runner.py",
+      "bytes": 6468,
+      "sha256": "008a763b7816e0010ae11837bc8479ca6a05e479df6d9a854c9a0ed2a8a5cc82"
+    },
+    {
+      "path": "experiment69_worker.py",
+      "bytes": 10013,
+      "sha256": "2e350a1cbc014927a3ba51befc4c0bb4bae6944e40a0643262366515ea7d1674"
+    },
+    {
+      "path": "export_exp69.py",
+      "bytes": 3271,
+      "sha256": "d8d4ba9a3b11d5c188f7f8d21b89e3d8cba6c322f7f01423202b129bab470cf8"
+    },
+    {
+      "path": "freeze_exp69.py",
+      "bytes": 15298,
+      "sha256": "c9f6139c6d284065414ea447bda193160179ab55543871b6d2dceb49c35df71b"
+    },
+    {
+      "path": "generate_exp69.py",
+      "bytes": 10090,
+      "sha256": "335f399fe0ea1e184db30647466f312d020fe6d6c2807aaf4febcd95ae0f8fcb"
+    },
+    {
+      "path": "replay_exp69.py",
+      "bytes": 8078,
+      "sha256": "ea6c5fdf2b034e84307fb13b6f038f3b53d64325afe2642ad1e049f3bd1870bb"
+    },
+    {
+      "path": "run_exp69.py",
+      "bytes": 2762,
+      "sha256": "2a2bc952cdfea221c708c43273b9706be2c17f83e7e74ae24f2add2d95183069"
+    },
+    {
+      "path": "run_exp69_server_safe.sh",
+      "bytes": 1510,
+      "sha256": "2aaef71411ce83b4e027fadfd7fe49d8418e1a1c15e6fc59c1ab869a3433e814"
+    },
+    {
+      "path": "tests/ContinuationCases.lean",
+      "bytes": 1098,
+      "sha256": "3032cba72c4a496b0b6e626848d44afeafb212166aae353689a9de96a4beca7c"
+    },
+    {
+      "path": "tests/continuation_cases_expected.json",
+      "bytes": 77146,
+      "sha256": "5d6e7dd4ed9daeb0866110d361ad9ae83ee542569060c555a3da4028985be250"
+    },
+    {
+      "path": "tests/lean-toolchain",
+      "bytes": 25,
+      "sha256": "d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb"
+    },
+    {
+      "path": "tests/pipeline_test.py",
+      "bytes": 12069,
+      "sha256": "9043c425c08f146abff0e07a29ea89d3dc95d8fe66e6602abcc51fbe4b08e708"
+    },
+    {
+      "path": "tests/run_continuation_cases.py",
+      "bytes": 6427,
+      "sha256": "3d697ae7268e7e0d68d03d3e5b80988b2a96fb4d38643b76a7b4c911a23ba46a"
+    },
+    {
+      "path": "tests/test_exp69_static.py",
+      "bytes": 4033,
+      "sha256": "9cde7543f065bacebd2d53d20b11ac9261d12b7e181c9d75c1464613528621fb"
+    }
+  ]
+}

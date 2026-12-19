@@ -1,0 +1,6601 @@
+{
+ "archived_summaries_sha256": {
+  "archived_summary_exp67.json": "f8208e83df8ff7a4859f1caa9151718633cb5fd379d55fa8504c7c2d8026ae32",
+  "archived_summary_exp74_fix1.json": "e05c2488f5daa5020d099476cbbd7c05cb70a819617e08b238eb3dec43030207"
+ },
+ "archives_sha256": {
+  "exp65": "25daf258722e2a6b73dd91aa33ae3577fca28d79e0636e641073d3863a3addf8",
+  "exp66": "479ccd00d59613f3a7379a5e9e375e2035313ab0c033d4e154abfcd9401c7f63",
+  "exp67": "fc117474145ff99c2a47f5f603a879cc43691c2a55356f3379d4b16ece563550",
+  "exp74": "15c366647df6e378c44ecdd8bcb6d65ed5cabdeffc69b4e85a1853a0e8c2b5c2"
+ },
+ "date": "2026-12-02",
+ "grouping": {
+  "broader_extra": {
+   "cases": "cases",
+   "cases'": "cases",
+   "intro": "intro",
+   "intros": "intro",
+   "obtain": "cases",
+   "push_cast": "simplifier",
+   "rcases": "cases",
+   "rintro": "intro"
+  },
+  "mapping": {
+   "aesop": "simplifier",
+   "aesop?": "simplifier",
+   "apply?": "search",
+   "decide": "decide",
+   "dsimp": "simplifier",
+   "erw": "rewriting",
+   "exact?": "search",
+   "field_simp": "simplifier",
+   "native_decide": "decide",
+   "norm_num": "simplifier",
+   "norm_num1": "simplifier",
+   "nth_rewrite": "rewriting",
+   "nth_rw": "rewriting",
+   "rewrite": "rewriting",
+   "ring": "ring",
+   "ring1": "ring",
+   "ring_nf": "ring",
+   "rw": "rewriting",
+   "rwa": "rewriting",
+   "simp": "simplifier",
+   "simp?": "simplifier",
+   "simp_all": "simplifier",
+   "simp_all?": "simplifier",
+   "simp_arith": "simplifier",
+   "simp_rw": "simplifier",
+   "simpa": "simplifier",
+   "simpa?": "simplifier",
+   "solve_by_elim": "search"
+  },
+  "source": "IMPLEMENTATION_GROUP_EXTENDED of the frozen Exp67 and Exp74 protocols"
+ },
+ "intervals": {
+  "bfs_sampling|both": {
+   "middle|R": [
+    0.49922003284072247,
+    0.7340245775729647
+   ],
+   "middle|R_E": [
+    0.06409970238095238,
+    0.2484375
+   ],
+   "start|R": [
+    0.6539000062437562,
+    0.8157595876345877
+   ],
+   "start|R_E": [
+    0.05544767732267732,
+    0.14969015359640359
+   ]
+  },
+  "bfs_sampling|text": {
+   "middle|R": [
+    0.5437192118226601,
+    0.7731040564373898
+   ],
+   "middle|R_E": [
+    0.0948015873015873,
+    0.28494623655913975
+   ],
+   "start|R": [
+    0.6710181745337995,
+    0.8301326711482961
+   ],
+   "start|R_E": [
+    0.06816143925518925,
+    0.1701021201021201
+   ]
+  },
+  "reprover_beam64|both": {
+   "middle|R": [
+    0.5565104166666667,
+    0.7390500992063492
+   ],
+   "middle|R_E": [
+    0.16405122655122656,
+    0.3466630591630592
+   ],
+   "start|R": [
+    0.7306080638111888,
+    0.8576843295593296
+   ],
+   "start|R_E": [
+    0.15242010593573094,
+    0.2819191659035409
+   ]
+  },
+  "reprover_beam64|text": {
+   "middle|R": [
+    0.5532304612949774,
+    0.7345858134920635
+   ],
+   "middle|R_E": [
+    0.18674467893217894,
+    0.369109623015873
+   ],
+   "start|R": [
+    0.754652639027639,
+    0.8741897425491175
+   ],
+   "start|R_E": [
+    0.16525206564269063,
+    0.29510090603840605
+   ]
+  },
+  "reprover_sampling|both": {
+   "middle|R": [
+    0.25299823633156965,
+    0.5501587301587302
+   ],
+   "middle|R_E": [
+    0.03804347826086957,
+    0.23007246376811594
+   ],
+   "start|R": [
+    0.5578983516483517,
+    0.7526830808080808
+   ],
+   "start|R_E": [
+    0.04032258064516129,
+    0.17043010752688173
+   ]
+  },
+  "reprover_sampling|text": {
+   "middle|R": [
+    0.27789115646258505,
+    0.5769230769230769
+   ],
+   "middle|R_E": [
+    0.058222222222222224,
+    0.27708333333333335
+   ],
+   "start|R": [
+    0.5750372023809524,
+    0.7659113455988455
+   ],
+   "start|R_E": [
+    0.05033482142857143,
+    0.1868198110133594
+   ]
+  }
+ },
+ "permutations": 1000,
+ "post_hoc": true,
+ "replicates": 10000,
+ "reproduced_archived_values": 3984,
+ "results": {
+  "case_series": {
+   "prespecified": {
+    "both": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 50,
+       "D_cross": 23,
+       "R_E_project_mean": 0.1258741258741259,
+       "R_pooled": 0.46,
+       "R_project_mean": 0.46188811188811185,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5555253623188405,
+       "keep_first_per_group": {
+        "D": 4,
+        "rate_project_mean": 0.04257246376811594
+       },
+       "keep_first_per_name": {
+        "D": 13,
+        "D_cross": 5,
+        "rate_project_mean": 0.1443840579710145
+       },
+       "observed_cross_pair_share": 0.2967741935483871,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.1032258064516129,
+        "B": 0.47096774193548385,
+        "C": 0.12903225806451613,
+        "D": 0.25161290322580643,
+        "E": 0.04516129032258064
+       },
+       "pair_share_state_weighted": {
+        "A": 0.13613053613053613,
+        "B": 0.3953969641469641,
+        "C": 0.1339528527028527,
+        "D": 0.2741341991341991,
+        "E": 0.06038544788544789
+       },
+       "pairs": {
+        "A": 16,
+        "B": 73,
+        "C": 20,
+        "D": 39,
+        "E": 7
+       },
+       "pairs_total": 155,
+       "states": 90,
+       "states_with_E": 6,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         23
+        ],
+        [
+         "intro",
+         "intros",
+         4
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "intro",
+         "rintro",
+         3
+        ],
+        [
+         "intro",
+         "refine",
+         2
+        ],
+        [
+         "by_contra",
+         "intro",
+         2
+        ],
+        [
+         "have",
+         "haveI",
+         2
+        ],
+        [
+         "by_contra!",
+         "intro",
+         1
+        ],
+        [
+         "rw",
+         "split_ifs",
+         1
+        ],
+        [
+         "push_neg",
+         "simp",
+         1
+        ],
+        [
+         "rw",
+         "unfold",
+         1
+        ],
+        [
+         "dsimp",
+         "unfold",
+         1
+        ],
+        [
+         "rw",
+         "simp_rw",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 54,
+       "D_cross": 41,
+       "R_E_project_mean": 0.05416666666666667,
+       "R_pooled": 0.7592592592592593,
+       "R_project_mean": 0.7536764705882353,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5898386034255599,
+       "keep_first_per_group": {
+        "D": 21,
+        "rate_project_mean": 0.22990777338603424
+       },
+       "keep_first_per_name": {
+        "D": 25,
+        "D_cross": 22,
+        "rate_project_mean": 0.2733860342555995
+       },
+       "observed_cross_pair_share": 0.4306930693069307,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.07425742574257425,
+        "B": 0.40594059405940597,
+        "C": 0.0891089108910891,
+        "D": 0.4158415841584158,
+        "E": 0.01485148514851485
+       },
+       "pair_share_state_weighted": {
+        "A": 0.09129551820728292,
+        "B": 0.30302423747276686,
+        "C": 0.06665382819794585,
+        "D": 0.5267578976034859,
+        "E": 0.012268518518518517
+       },
+       "pairs": {
+        "A": 15,
+        "B": 82,
+        "C": 18,
+        "D": 84,
+        "E": 3
+       },
+       "pairs_total": 202,
+       "states": 92,
+       "states_with_E": 3,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         13
+        ],
+        [
+         "ext",
+         "ext1",
+         13
+        ],
+        [
+         "simp",
+         "unfold",
+         11
+        ],
+        [
+         "intro",
+         "intros",
+         9
+        ],
+        [
+         "rw",
+         "unfold",
+         9
+        ],
+        [
+         "obtain",
+         "rcases",
+         7
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "intro",
+         "rintro",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "delta",
+         "unfold",
+         2
+        ],
+        [
+         "rw",
+         "simp_rw",
+         2
+        ],
+        [
+         "delta",
+         "dsimp",
+         1
+        ],
+        [
+         "delta",
+         "simp",
+         1
+        ],
+        [
+         "by_contra",
+         "intro",
+         1
+        ],
+        [
+         "conv_lhs",
+         "unfold",
+         1
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 76,
+       "D_cross": 42,
+       "R_E_project_mean": 0.15270897832817337,
+       "R_pooled": 0.5526315789473685,
+       "R_project_mean": 0.5571594427244582,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8447463768115941,
+       "keep_first_per_group": {
+        "D": 17,
+        "rate_project_mean": 0.19202898550724637
+       },
+       "keep_first_per_name": {
+        "D": 36,
+        "D_cross": 20,
+        "rate_project_mean": 0.4019021739130435
+       },
+       "observed_cross_pair_share": 0.2057877813504823,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.12379421221864952,
+        "B": 0.5787781350482315,
+        "C": 0.09163987138263666,
+        "D": 0.17363344051446947,
+        "E": 0.03215434083601286
+       },
+       "pair_share_state_weighted": {
+        "A": 0.1536284313575689,
+        "B": 0.3987530716472327,
+        "C": 0.1143895331868361,
+        "D": 0.27619365877652163,
+        "E": 0.05703530503184057
+       },
+       "pairs": {
+        "A": 77,
+        "B": 360,
+        "C": 57,
+        "D": 108,
+        "E": 20
+       },
+       "pairs_total": 622,
+       "states": 90,
+       "states_with_E": 11,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         56
+        ],
+        [
+         "intro",
+         "rintro",
+         15
+        ],
+        [
+         "rw",
+         "simp_rw",
+         8
+        ],
+        [
+         "push_cast",
+         "simp",
+         7
+        ],
+        [
+         "intro",
+         "intros",
+         7
+        ],
+        [
+         "ext",
+         "ext1",
+         7
+        ],
+        [
+         "conv_lhs",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "rw",
+         "unfold",
+         4
+        ],
+        [
+         "obtain",
+         "rcases",
+         2
+        ],
+        [
+         "ext",
+         "funext",
+         2
+        ],
+        [
+         "norm_cast",
+         "simp",
+         2
+        ],
+        [
+         "constructor",
+         "fconstructor",
+         2
+        ],
+        [
+         "intro",
+         "introv",
+         1
+        ],
+        [
+         "simp",
+         "unfold",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 79,
+       "D_cross": 62,
+       "R_E_project_mean": 0.26550751879699247,
+       "R_pooled": 0.7848101265822784,
+       "R_project_mean": 0.7839598997493734,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8599720026350461,
+       "keep_first_per_group": {
+        "D": 41,
+        "rate_project_mean": 0.44845191040843213
+       },
+       "keep_first_per_name": {
+        "D": 50,
+        "D_cross": 47,
+        "rate_project_mean": 0.5449604743083004
+       },
+       "observed_cross_pair_share": 0.4662698412698413,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.1746031746031746,
+        "B": 0.28174603174603174,
+        "C": 0.07738095238095238,
+        "D": 0.40476190476190477,
+        "E": 0.061507936507936505
+       },
+       "pair_share_state_weighted": {
+        "A": 0.1624379967297924,
+        "B": 0.2921211667098443,
+        "C": 0.08785581843050884,
+        "D": 0.38648938498230845,
+        "E": 0.07109563314754602
+       },
+       "pairs": {
+        "A": 88,
+        "B": 142,
+        "C": 39,
+        "D": 204,
+        "E": 31
+       },
+       "pairs_total": 504,
+       "states": 92,
+       "states_with_E": 21,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         70
+        ],
+        [
+         "simp",
+         "unfold",
+         37
+        ],
+        [
+         "rw",
+         "unfold",
+         23
+        ],
+        [
+         "rw",
+         "simp_rw",
+         20
+        ],
+        [
+         "ext",
+         "ext1",
+         16
+        ],
+        [
+         "obtain",
+         "rcases",
+         11
+        ],
+        [
+         "intro",
+         "rintro",
+         9
+        ],
+        [
+         "delta",
+         "unfold",
+         6
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "intro",
+         "intros",
+         6
+        ],
+        [
+         "ext",
+         "funext",
+         5
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         4
+        ],
+        [
+         "norm_cast",
+         "simp",
+         4
+        ],
+        [
+         "conv_lhs",
+         "rw",
+         3
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 38,
+       "D_cross": 13,
+       "R_E_project_mean": 0.07045454545454546,
+       "R_pooled": 0.34210526315789475,
+       "R_project_mean": 0.3379419191919192,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.42155797101449277,
+       "keep_first_per_group": {
+        "D": 1,
+        "rate_project_mean": 0.010869565217391304
+       },
+       "keep_first_per_name": {
+        "D": 2,
+        "D_cross": 1,
+        "rate_project_mean": 0.021739130434782608
+       },
+       "observed_cross_pair_share": 0.13855421686746988,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.0963855421686747,
+        "B": 0.6445783132530121,
+        "C": 0.12048192771084337,
+        "D": 0.10240963855421686,
+        "E": 0.03614457831325301
+       },
+       "pair_share_state_weighted": {
+        "A": 0.15990702479338842,
+        "B": 0.4884738005050505,
+        "C": 0.1225629878328742,
+        "D": 0.1955334595959596,
+        "E": 0.033522727272727273
+       },
+       "pairs": {
+        "A": 16,
+        "B": 107,
+        "C": 20,
+        "D": 17,
+        "E": 6
+       },
+       "pairs_total": 166,
+       "states": 90,
+       "states_with_E": 3,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         7
+        ],
+        [
+         "intro",
+         "rintro",
+         5
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "push_cast",
+         "simp",
+         4
+        ],
+        [
+         "intro",
+         "intros",
+         1
+        ],
+        [
+         "conv_lhs",
+         "rw",
+         1
+        ],
+        [
+         "congr",
+         "rw",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 28,
+       "D_cross": 11,
+       "R_E_project_mean": 0.07500000000000001,
+       "R_pooled": 0.39285714285714285,
+       "R_project_mean": 0.42500000000000004,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.3060359025032938,
+       "keep_first_per_group": {
+        "D": 4,
+        "rate_project_mean": 0.043066534914361
+       },
+       "keep_first_per_name": {
+        "D": 4,
+        "D_cross": 4,
+        "rate_project_mean": 0.043066534914361
+       },
+       "observed_cross_pair_share": 0.2463768115942029,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.11594202898550725,
+        "B": 0.5797101449275363,
+        "C": 0.057971014492753624,
+        "D": 0.21739130434782608,
+        "E": 0.028985507246376812
+       },
+       "pair_share_state_weighted": {
+        "A": 0.0984375,
+        "B": 0.5461458333333333,
+        "C": 0.07864583333333333,
+        "D": 0.2184375,
+        "E": 0.058333333333333334
+       },
+       "pairs": {
+        "A": 8,
+        "B": 40,
+        "C": 4,
+        "D": 15,
+        "E": 2
+       },
+       "pairs_total": 69,
+       "states": 92,
+       "states_with_E": 2,
+       "top_cross_name_pairs": [
+        [
+         "simp",
+         "unfold",
+         6
+        ],
+        [
+         "rw",
+         "simp",
+         5
+        ],
+        [
+         "intro",
+         "rintro",
+         2
+        ],
+        [
+         "obtain",
+         "rcases",
+         2
+        ],
+        [
+         "ext",
+         "ext1",
+         1
+        ],
+        [
+         "norm_cast",
+         "simp",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "struct": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 56,
+       "D_cross": 26,
+       "R_E_project_mean": 0.22395833333333331,
+       "R_pooled": 0.4642857142857143,
+       "R_project_mean": 0.4694940476190476,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.6219202898550724,
+       "keep_first_per_group": {
+        "D": 11,
+        "rate_project_mean": 0.12309782608695652
+       },
+       "keep_first_per_name": {
+        "D": 20,
+        "D_cross": 12,
+        "rate_project_mean": 0.22490942028985506
+       },
+       "observed_cross_pair_share": 0.21602787456445993,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.04529616724738676,
+        "B": 0.6689895470383276,
+        "C": 0.06968641114982578,
+        "D": 0.1254355400696864,
+        "E": 0.09059233449477352
+       },
+       "pair_share_state_weighted": {
+        "A": 0.06592261904761905,
+        "B": 0.5787802692099567,
+        "C": 0.11305493551587302,
+        "D": 0.13250868055555556,
+        "E": 0.10973349567099568
+       },
+       "pairs": {
+        "A": 13,
+        "B": 192,
+        "C": 20,
+        "D": 36,
+        "E": 26
+       },
+       "pairs_total": 287,
+       "states": 90,
+       "states_with_E": 12,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         23
+        ],
+        [
+         "intro",
+         "intros",
+         8
+        ],
+        [
+         "intro",
+         "rintro",
+         5
+        ],
+        [
+         "obtain",
+         "rcases",
+         5
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "intro",
+         "refine",
+         2
+        ],
+        [
+         "by_contra",
+         "intro",
+         2
+        ],
+        [
+         "by_contra!",
+         "intro",
+         2
+        ],
+        [
+         "have",
+         "haveI",
+         2
+        ],
+        [
+         "gcongr",
+         "refine",
+         2
+        ],
+        [
+         "ext",
+         "refine",
+         1
+        ],
+        [
+         "rw",
+         "split_ifs",
+         1
+        ],
+        [
+         "push_neg",
+         "simp",
+         1
+        ],
+        [
+         "rw",
+         "unfold",
+         1
+        ],
+        [
+         "dsimp",
+         "unfold",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 74,
+       "D_cross": 46,
+       "R_E_project_mean": 0.1870065789473684,
+       "R_pooled": 0.6216216216216216,
+       "R_project_mean": 0.6139802631578948,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8046772068511199,
+       "keep_first_per_group": {
+        "D": 29,
+        "rate_project_mean": 0.3160408432147563
+       },
+       "keep_first_per_name": {
+        "D": 33,
+        "D_cross": 30,
+        "rate_project_mean": 0.3595191040843215
+       },
+       "observed_cross_pair_share": 0.3192090395480226,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.03672316384180791,
+        "B": 0.5932203389830508,
+        "C": 0.05084745762711865,
+        "D": 0.2457627118644068,
+        "E": 0.07344632768361582
+       },
+       "pair_share_state_weighted": {
+        "A": 0.02069582099187362,
+        "B": 0.6142602718918508,
+        "C": 0.04597893882433356,
+        "D": 0.2605092869484317,
+        "E": 0.05855568134351029
+       },
+       "pairs": {
+        "A": 13,
+        "B": 210,
+        "C": 18,
+        "D": 87,
+        "E": 26
+       },
+       "pairs_total": 354,
+       "states": 92,
+       "states_with_E": 14,
+       "top_cross_name_pairs": [
+        [
+         "ext",
+         "ext1",
+         19
+        ],
+        [
+         "intro",
+         "intros",
+         19
+        ],
+        [
+         "rw",
+         "simp",
+         13
+        ],
+        [
+         "obtain",
+         "rcases",
+         11
+        ],
+        [
+         "simp",
+         "unfold",
+         11
+        ],
+        [
+         "rw",
+         "unfold",
+         9
+        ],
+        [
+         "intro",
+         "rintro",
+         8
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "constructor",
+         "refine",
+         3
+        ],
+        [
+         "delta",
+         "unfold",
+         2
+        ],
+        [
+         "rw",
+         "simp_rw",
+         2
+        ],
+        [
+         "delta",
+         "dsimp",
+         1
+        ],
+        [
+         "delta",
+         "simp",
+         1
+        ],
+        [
+         "by_contra",
+         "intro",
+         1
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 79,
+       "D_cross": 46,
+       "R_E_project_mean": 0.24305555555555555,
+       "R_pooled": 0.5822784810126582,
+       "R_project_mean": 0.5825396825396826,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8789855072463768,
+       "keep_first_per_group": {
+        "D": 20,
+        "rate_project_mean": 0.223731884057971
+       },
+       "keep_first_per_name": {
+        "D": 39,
+        "D_cross": 23,
+        "rate_project_mean": 0.4336050724637681
+       },
+       "observed_cross_pair_share": 0.17358078602620086,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.07641921397379912,
+        "B": 0.6855895196506551,
+        "C": 0.06441048034934498,
+        "D": 0.1037117903930131,
+        "E": 0.06986899563318777
+       },
+       "pair_share_state_weighted": {
+        "A": 0.11568631148250579,
+        "B": 0.5633142565151676,
+        "C": 0.09378526246805888,
+        "D": 0.17533493874524783,
+        "E": 0.05187923078901986
+       },
+       "pairs": {
+        "A": 70,
+        "B": 628,
+        "C": 59,
+        "D": 95,
+        "E": 64
+       },
+       "pairs_total": 916,
+       "states": 90,
+       "states_with_E": 19,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         56
+        ],
+        [
+         "intro",
+         "intros",
+         28
+        ],
+        [
+         "intro",
+         "rintro",
+         16
+        ],
+        [
+         "rw",
+         "simp_rw",
+         8
+        ],
+        [
+         "push_cast",
+         "simp",
+         7
+        ],
+        [
+         "ext",
+         "ext1",
+         7
+        ],
+        [
+         "conv_lhs",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "rw",
+         "unfold",
+         4
+        ],
+        [
+         "obtain",
+         "rcases",
+         2
+        ],
+        [
+         "intro",
+         "introv",
+         2
+        ],
+        [
+         "apply",
+         "symm",
+         2
+        ],
+        [
+         "ext",
+         "funext",
+         2
+        ],
+        [
+         "norm_cast",
+         "simp",
+         2
+        ],
+        [
+         "cases",
+         "rcases",
+         2
+        ]
+       ]
+      },
+      "start": {
+       "D": 85,
+       "D_cross": 63,
+       "R_E_project_mean": 0.2793831168831169,
+       "R_pooled": 0.7411764705882353,
+       "R_project_mean": 0.7393398268398268,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.9243247694334651,
+       "keep_first_per_group": {
+        "D": 45,
+        "rate_project_mean": 0.4910655467720685
+       },
+       "keep_first_per_name": {
+        "D": 51,
+        "D_cross": 48,
+        "rate_project_mean": 0.5563241106719368
+       },
+       "observed_cross_pair_share": 0.26955602536997886,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.06871035940803383,
+        "B": 0.6173361522198731,
+        "C": 0.04439746300211417,
+        "D": 0.2135306553911205,
+        "E": 0.056025369978858354
+       },
+       "pair_share_state_weighted": {
+        "A": 0.06817059847600195,
+        "B": 0.5736013866221449,
+        "C": 0.061537691305317256,
+        "D": 0.23550679513194972,
+        "E": 0.06118352846458622
+       },
+       "pairs": {
+        "A": 65,
+        "B": 584,
+        "C": 42,
+        "D": 202,
+        "E": 53
+       },
+       "pairs_total": 946,
+       "states": 92,
+       "states_with_E": 24,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         70
+        ],
+        [
+         "simp",
+         "unfold",
+         37
+        ],
+        [
+         "ext",
+         "ext1",
+         26
+        ],
+        [
+         "rw",
+         "unfold",
+         23
+        ],
+        [
+         "rw",
+         "simp_rw",
+         20
+        ],
+        [
+         "obtain",
+         "rcases",
+         11
+        ],
+        [
+         "intro",
+         "rintro",
+         9
+        ],
+        [
+         "delta",
+         "unfold",
+         6
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "intro",
+         "intros",
+         6
+        ],
+        [
+         "ext",
+         "funext",
+         5
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         4
+        ],
+        [
+         "norm_cast",
+         "simp",
+         4
+        ],
+        [
+         "apply",
+         "symm",
+         3
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 51,
+       "D_cross": 18,
+       "R_E_project_mean": 0.2125,
+       "R_pooled": 0.35294117647058826,
+       "R_project_mean": 0.35,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5684782608695652,
+       "keep_first_per_group": {
+        "D": 5,
+        "rate_project_mean": 0.05552536231884058
+       },
+       "keep_first_per_name": {
+        "D": 6,
+        "D_cross": 5,
+        "rate_project_mean": 0.06639492753623188
+       },
+       "observed_cross_pair_share": 0.17757009345794392,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.04672897196261682,
+        "B": 0.7133956386292835,
+        "C": 0.06230529595015576,
+        "D": 0.07165109034267912,
+        "E": 0.1059190031152648
+       },
+       "pair_share_state_weighted": {
+        "A": 0.1036525974025974,
+        "B": 0.6458594761719761,
+        "C": 0.08453808922558922,
+        "D": 0.07828703703703703,
+        "E": 0.08766280016280016
+       },
+       "pairs": {
+        "A": 15,
+        "B": 229,
+        "C": 20,
+        "D": 23,
+        "E": 34
+       },
+       "pairs_total": 321,
+       "states": 90,
+       "states_with_E": 11,
+       "top_cross_name_pairs": [
+        [
+         "intro",
+         "rintro",
+         31
+        ],
+        [
+         "rw",
+         "simp",
+         7
+        ],
+        [
+         "ext",
+         "ext1",
+         7
+        ],
+        [
+         "intro",
+         "intros",
+         4
+        ],
+        [
+         "push_cast",
+         "simp",
+         4
+        ],
+        [
+         "ext1",
+         "refine",
+         1
+        ],
+        [
+         "congr",
+         "congr!",
+         1
+        ],
+        [
+         "conv_lhs",
+         "rw",
+         1
+        ],
+        [
+         "congr",
+         "rw",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 51,
+       "D_cross": 16,
+       "R_E_project_mean": 0.1233100233100233,
+       "R_pooled": 0.3137254901960784,
+       "R_project_mean": 0.3148892773892774,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5567770092226614,
+       "keep_first_per_group": {
+        "D": 8,
+        "rate_project_mean": 0.08753293807641634
+       },
+       "keep_first_per_name": {
+        "D": 8,
+        "D_cross": 8,
+        "rate_project_mean": 0.08753293807641634
+       },
+       "observed_cross_pair_share": 0.15568862275449102,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.04790419161676647,
+        "B": 0.7724550898203593,
+        "C": 0.023952095808383235,
+        "D": 0.11976047904191617,
+        "E": 0.03592814371257485
+       },
+       "pair_share_state_weighted": {
+        "A": 0.05452797202797203,
+        "B": 0.7496503496503496,
+        "C": 0.036258741258741255,
+        "D": 0.1153030303030303,
+        "E": 0.04425990675990676
+       },
+       "pairs": {
+        "A": 8,
+        "B": 129,
+        "C": 4,
+        "D": 20,
+        "E": 6
+       },
+       "pairs_total": 167,
+       "states": 92,
+       "states_with_E": 6,
+       "top_cross_name_pairs": [
+        [
+         "simp",
+         "unfold",
+         6
+        ],
+        [
+         "rw",
+         "simp",
+         5
+        ],
+        [
+         "obtain",
+         "rcases",
+         4
+        ],
+        [
+         "ext",
+         "ext1",
+         3
+        ],
+        [
+         "intro",
+         "rintro",
+         3
+        ],
+        [
+         "cases",
+         "cases'",
+         2
+        ],
+        [
+         "norm_cast",
+         "simp",
+         1
+        ],
+        [
+         "cases",
+         "rcases",
+         1
+        ],
+        [
+         "apply",
+         "symm",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "text": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 53,
+       "D_cross": 27,
+       "R_E_project_mean": 0.16185897435897437,
+       "R_pooled": 0.5094339622641509,
+       "R_project_mean": 0.5096153846153846,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5897644927536232,
+       "keep_first_per_group": {
+        "D": 4,
+        "rate_project_mean": 0.04257246376811594
+       },
+       "keep_first_per_name": {
+        "D": 13,
+        "D_cross": 5,
+        "rate_project_mean": 0.1443840579710145
+       },
+       "observed_cross_pair_share": 0.3170731707317073,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.10365853658536585,
+        "B": 0.4451219512195122,
+        "C": 0.13414634146341464,
+        "D": 0.2621951219512195,
+        "E": 0.054878048780487805
+       },
+       "pair_share_state_weighted": {
+        "A": 0.12407471001221002,
+        "B": 0.358131105006105,
+        "C": 0.1419356684981685,
+        "D": 0.2871451465201465,
+        "E": 0.08871336996336995
+       },
+       "pairs": {
+        "A": 17,
+        "B": 73,
+        "C": 22,
+        "D": 43,
+        "E": 9
+       },
+       "pairs_total": 164,
+       "states": 90,
+       "states_with_E": 8,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         25
+        ],
+        [
+         "intro",
+         "intros",
+         4
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "intro",
+         "rintro",
+         3
+        ],
+        [
+         "intro",
+         "refine",
+         2
+        ],
+        [
+         "apply",
+         "rw",
+         2
+        ],
+        [
+         "by_contra",
+         "intro",
+         2
+        ],
+        [
+         "have",
+         "haveI",
+         2
+        ],
+        [
+         "rw",
+         "simp_rw",
+         2
+        ],
+        [
+         "by_contra!",
+         "intro",
+         1
+        ],
+        [
+         "rw",
+         "split_ifs",
+         1
+        ],
+        [
+         "push_neg",
+         "simp",
+         1
+        ],
+        [
+         "rw",
+         "unfold",
+         1
+        ],
+        [
+         "dsimp",
+         "unfold",
+         1
+        ],
+        [
+         "simp",
+         "unfold",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 54,
+       "D_cross": 41,
+       "R_E_project_mean": 0.0375,
+       "R_pooled": 0.7592592592592593,
+       "R_project_mean": 0.7536764705882353,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5898386034255599,
+       "keep_first_per_group": {
+        "D": 21,
+        "rate_project_mean": 0.22990777338603424
+       },
+       "keep_first_per_name": {
+        "D": 25,
+        "D_cross": 22,
+        "rate_project_mean": 0.2733860342555995
+       },
+       "observed_cross_pair_share": 0.4427860696517413,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.07462686567164178,
+        "B": 0.39800995024875624,
+        "C": 0.0845771144278607,
+        "D": 0.43283582089552236,
+        "E": 0.009950248756218905
+       },
+       "pair_share_state_weighted": {
+        "A": 0.08573996265172736,
+        "B": 0.30857979302832245,
+        "C": 0.06165382819794585,
+        "D": 0.5400912309368192,
+        "E": 0.003935185185185185
+       },
+       "pairs": {
+        "A": 15,
+        "B": 80,
+        "C": 17,
+        "D": 87,
+        "E": 2
+       },
+       "pairs_total": 201,
+       "states": 92,
+       "states_with_E": 2,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         14
+        ],
+        [
+         "ext",
+         "ext1",
+         13
+        ],
+        [
+         "simp",
+         "unfold",
+         11
+        ],
+        [
+         "intro",
+         "intros",
+         9
+        ],
+        [
+         "rw",
+         "unfold",
+         9
+        ],
+        [
+         "obtain",
+         "rcases",
+         7
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "intro",
+         "rintro",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ],
+        [
+         "delta",
+         "unfold",
+         2
+        ],
+        [
+         "delta",
+         "dsimp",
+         1
+        ],
+        [
+         "delta",
+         "simp",
+         1
+        ],
+        [
+         "apply",
+         "refine",
+         1
+        ],
+        [
+         "by_contra",
+         "intro",
+         1
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 76,
+       "D_cross": 45,
+       "R_E_project_mean": 0.17991486068111454,
+       "R_pooled": 0.5921052631578947,
+       "R_project_mean": 0.5975232198142415,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8447463768115941,
+       "keep_first_per_group": {
+        "D": 17,
+        "rate_project_mean": 0.19202898550724637
+       },
+       "keep_first_per_name": {
+        "D": 37,
+        "D_cross": 20,
+        "rate_project_mean": 0.4127717391304348
+       },
+       "observed_cross_pair_share": 0.2310177705977383,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.12116316639741519,
+        "B": 0.5508885298869144,
+        "C": 0.09693053311793215,
+        "D": 0.1938610662358643,
+        "E": 0.03715670436187399
+       },
+       "pair_share_state_weighted": {
+        "A": 0.15008128223476191,
+        "B": 0.37182349457571706,
+        "C": 0.12643309456299948,
+        "D": 0.2887811788851843,
+        "E": 0.06288094974133727
+       },
+       "pairs": {
+        "A": 75,
+        "B": 341,
+        "C": 60,
+        "D": 120,
+        "E": 23
+       },
+       "pairs_total": 619,
+       "states": 90,
+       "states_with_E": 13,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         65
+        ],
+        [
+         "intro",
+         "rintro",
+         15
+        ],
+        [
+         "rw",
+         "simp_rw",
+         8
+        ],
+        [
+         "push_cast",
+         "simp",
+         7
+        ],
+        [
+         "intro",
+         "intros",
+         7
+        ],
+        [
+         "ext",
+         "ext1",
+         7
+        ],
+        [
+         "conv_lhs",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         5
+        ],
+        [
+         "rw",
+         "unfold",
+         4
+        ],
+        [
+         "apply",
+         "rw",
+         3
+        ],
+        [
+         "obtain",
+         "rcases",
+         2
+        ],
+        [
+         "simp",
+         "unfold",
+         2
+        ],
+        [
+         "ext",
+         "funext",
+         2
+        ],
+        [
+         "norm_cast",
+         "simp",
+         2
+        ],
+        [
+         "constructor",
+         "fconstructor",
+         2
+        ]
+       ]
+      },
+      "start": {
+       "D": 78,
+       "D_cross": 64,
+       "R_E_project_mean": 0.30466791979949875,
+       "R_pooled": 0.8205128205128205,
+       "R_project_mean": 0.8192564745196325,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8491024374176548,
+       "keep_first_per_group": {
+        "D": 43,
+        "rate_project_mean": 0.4701910408432147
+       },
+       "keep_first_per_name": {
+        "D": 51,
+        "D_cross": 49,
+        "rate_project_mean": 0.5558300395256917
+       },
+       "observed_cross_pair_share": 0.5176470588235295,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.16862745098039217,
+        "B": 0.25098039215686274,
+        "C": 0.06274509803921569,
+        "D": 0.44509803921568625,
+        "E": 0.07254901960784314
+       },
+       "pair_share_state_weighted": {
+        "A": 0.15995171346442447,
+        "B": 0.24812017967535438,
+        "C": 0.07188973730995145,
+        "D": 0.435855520653476,
+        "E": 0.08418284889679369
+       },
+       "pairs": {
+        "A": 86,
+        "B": 128,
+        "C": 32,
+        "D": 227,
+        "E": 37
+       },
+       "pairs_total": 510,
+       "states": 92,
+       "states_with_E": 24,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         81
+        ],
+        [
+         "simp",
+         "unfold",
+         42
+        ],
+        [
+         "rw",
+         "unfold",
+         23
+        ],
+        [
+         "rw",
+         "simp_rw",
+         21
+        ],
+        [
+         "ext",
+         "ext1",
+         16
+        ],
+        [
+         "obtain",
+         "rcases",
+         11
+        ],
+        [
+         "intro",
+         "rintro",
+         9
+        ],
+        [
+         "dsimp",
+         "unfold",
+         7
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         6
+        ],
+        [
+         "intro",
+         "intros",
+         6
+        ],
+        [
+         "delta",
+         "unfold",
+         5
+        ],
+        [
+         "ext",
+         "funext",
+         5
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "cases",
+         "induction",
+         4
+        ],
+        [
+         "norm_cast",
+         "simp",
+         4
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 36,
+       "D_cross": 13,
+       "R_E_project_mean": 0.07323232323232323,
+       "R_pooled": 0.3611111111111111,
+       "R_project_mean": 0.35966810966810964,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.3986413043478261,
+       "keep_first_per_group": {
+        "D": 1,
+        "rate_project_mean": 0.010869565217391304
+       },
+       "keep_first_per_name": {
+        "D": 3,
+        "D_cross": 1,
+        "rate_project_mean": 0.03215579710144927
+       },
+       "observed_cross_pair_share": 0.1411042944785276,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.10429447852760736,
+        "B": 0.6319018404907976,
+        "C": 0.12269938650306748,
+        "D": 0.10429447852760736,
+        "E": 0.03680981595092025
+       },
+       "pair_share_state_weighted": {
+        "A": 0.1780160916524553,
+        "B": 0.46602032227032225,
+        "C": 0.12174040185403821,
+        "D": 0.20000601250601252,
+        "E": 0.034217171717171715
+       },
+       "pairs": {
+        "A": 17,
+        "B": 103,
+        "C": 20,
+        "D": 17,
+        "E": 6
+       },
+       "pairs_total": 163,
+       "states": 90,
+       "states_with_E": 3,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         7
+        ],
+        [
+         "intro",
+         "rintro",
+         5
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "push_cast",
+         "simp",
+         4
+        ],
+        [
+         "intro",
+         "intros",
+         1
+        ],
+        [
+         "conv_lhs",
+         "rw",
+         1
+        ],
+        [
+         "congr",
+         "rw",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 28,
+       "D_cross": 13,
+       "R_E_project_mean": 0.125,
+       "R_pooled": 0.4642857142857143,
+       "R_project_mean": 0.525,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.3060359025032938,
+       "keep_first_per_group": {
+        "D": 4,
+        "rate_project_mean": 0.043066534914361
+       },
+       "keep_first_per_name": {
+        "D": 4,
+        "D_cross": 4,
+        "rate_project_mean": 0.043066534914361
+       },
+       "observed_cross_pair_share": 0.2714285714285714,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.11428571428571428,
+        "B": 0.5428571428571428,
+        "C": 0.07142857142857142,
+        "D": 0.22857142857142856,
+        "E": 0.04285714285714286
+       },
+       "pair_share_state_weighted": {
+        "A": 0.0984375,
+        "B": 0.4659375,
+        "C": 0.0890625,
+        "D": 0.23822916666666666,
+        "E": 0.10833333333333334
+       },
+       "pairs": {
+        "A": 8,
+        "B": 38,
+        "C": 5,
+        "D": 16,
+        "E": 3
+       },
+       "pairs_total": 70,
+       "states": 92,
+       "states_with_E": 3,
+       "top_cross_name_pairs": [
+        [
+         "simp",
+         "unfold",
+         6
+        ],
+        [
+         "rw",
+         "simp",
+         6
+        ],
+        [
+         "intro",
+         "rintro",
+         2
+        ],
+        [
+         "obtain",
+         "rcases",
+         2
+        ],
+        [
+         "rw",
+         "symm",
+         1
+        ],
+        [
+         "ext",
+         "ext1",
+         1
+        ],
+        [
+         "norm_cast",
+         "simp",
+         1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "strict_frame": {
+   "broader": {
+    "both": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 136,
+       "D_cross": 63,
+       "R_E_project_mean": 0.13091397849462366,
+       "R_pooled": 0.4632352941176471,
+       "R_project_mean": 0.488863287250384,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5571056547619048,
+       "keep_first_per_group": {
+        "D": 26,
+        "rate_project_mean": 0.10751488095238095
+       },
+       "keep_first_per_name": {
+        "D": 45,
+        "D_cross": 34,
+        "rate_project_mean": 0.18508184523809523
+       },
+       "observed_cross_pair_share": 0.22309197651663404,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.17025440313111545,
+        "B": 0.4755381604696673,
+        "C": 0.13111545988258316,
+        "D": 0.18590998043052837,
+        "E": 0.03718199608610567
+       },
+       "pair_share_state_weighted": {
+        "A": 0.17630696364567333,
+        "B": 0.39599675712578936,
+        "C": 0.1609242191500256,
+        "D": 0.18243642259771292,
+        "E": 0.08433563748079877
+       },
+       "pairs": {
+        "A": 87,
+        "B": 243,
+        "C": 67,
+        "D": 95,
+        "E": 19
+       },
+       "pairs_total": 511,
+       "states": 240,
+       "states_with_E": 16,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         27
+        ],
+        [
+         "simp",
+         "unfold",
+         25
+        ],
+        [
+         "ext",
+         "funext",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "rw",
+         "unfold",
+         5
+        ],
+        [
+         "apply",
+         "constructor",
+         5
+        ],
+        [
+         "apply",
+         "right",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ],
+        [
+         "refine",
+         "refine'",
+         3
+        ],
+        [
+         "cases",
+         "induction",
+         3
+        ],
+        [
+         "norm_num",
+         "rw",
+         2
+        ],
+        [
+         "ext",
+         "ext1",
+         2
+        ],
+        [
+         "rw",
+         "simp_all",
+         2
+        ],
+        [
+         "cases'",
+         "induction'",
+         2
+        ]
+       ]
+      },
+      "start": {
+       "D": 334,
+       "D_cross": 183,
+       "R_E_project_mean": 0.06699472402597402,
+       "R_pooled": 0.5479041916167665,
+       "R_project_mean": 0.5130880404317905,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.6873930756743256,
+       "keep_first_per_group": {
+        "D": 89,
+        "rate_project_mean": 0.1799363397019647
+       },
+       "keep_first_per_name": {
+        "D": 152,
+        "D_cross": 113,
+        "rate_project_mean": 0.3093846257908758
+       },
+       "observed_cross_pair_share": 0.34889058913542464,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.1407804131599082,
+        "B": 0.29227237949502677,
+        "C": 0.2180566182096404,
+        "D": 0.3259372609028309,
+        "E": 0.022953328232593728
+       },
+       "pair_share_state_weighted": {
+        "A": 0.1691992311388724,
+        "B": 0.22754315604764558,
+        "C": 0.2734463945414323,
+        "D": 0.29174142761297334,
+        "E": 0.038069790659076376
+       },
+       "pairs": {
+        "A": 184,
+        "B": 382,
+        "C": 285,
+        "D": 426,
+        "E": 30
+       },
+       "pairs_total": 1307,
+       "states": 487,
+       "states_with_E": 23,
+       "top_cross_name_pairs": [
+        [
+         "simp",
+         "unfold",
+         111
+        ],
+        [
+         "rw",
+         "simp",
+         76
+        ],
+        [
+         "rw",
+         "unfold",
+         56
+        ],
+        [
+         "dsimp",
+         "unfold",
+         45
+        ],
+        [
+         "dsimp",
+         "rw",
+         19
+        ],
+        [
+         "repeat",
+         "simp",
+         15
+        ],
+        [
+         "by_contra",
+         "intro",
+         14
+        ],
+        [
+         "rw",
+         "simp_rw",
+         13
+        ],
+        [
+         "apply",
+         "constructor",
+         13
+        ],
+        [
+         "repeat'",
+         "simp",
+         9
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         8
+        ],
+        [
+         "delta",
+         "unfold",
+         6
+        ],
+        [
+         "by_contra",
+         "by_contra!",
+         5
+        ],
+        [
+         "delta",
+         "simp",
+         4
+        ],
+        [
+         "have",
+         "obtain",
+         4
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 195,
+       "D_cross": 113,
+       "R_E_project_mean": 0.23184523809523808,
+       "R_pooled": 0.5794871794871795,
+       "R_project_mean": 0.5731398809523809,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8100818452380952,
+       "keep_first_per_group": {
+        "D": 55,
+        "rate_project_mean": 0.22786458333333331
+       },
+       "keep_first_per_name": {
+        "D": 89,
+        "D_cross": 68,
+        "rate_project_mean": 0.3683035714285714
+       },
+       "observed_cross_pair_share": 0.25317460317460316,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.1880952380952381,
+        "B": 0.38015873015873014,
+        "C": 0.17857142857142858,
+        "D": 0.19047619047619047,
+        "E": 0.0626984126984127
+       },
+       "pair_share_state_weighted": {
+        "A": 0.19417212425537958,
+        "B": 0.3620884570555765,
+        "C": 0.15973151397836471,
+        "D": 0.21917859886661048,
+        "E": 0.06482930584406868
+       },
+       "pairs": {
+        "A": 237,
+        "B": 479,
+        "C": 225,
+        "D": 240,
+        "E": 79
+       },
+       "pairs_total": 1260,
+       "states": 240,
+       "states_with_E": 48,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         122
+        ],
+        [
+         "ext",
+         "funext",
+         45
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "simp",
+         "unfold",
+         20
+        ],
+        [
+         "rw",
+         "simp_rw",
+         17
+        ],
+        [
+         "apply",
+         "right",
+         9
+        ],
+        [
+         "ext",
+         "ext1",
+         8
+        ],
+        [
+         "apply",
+         "left",
+         8
+        ],
+        [
+         "dsimp",
+         "rw",
+         7
+        ],
+        [
+         "intro",
+         "introv",
+         6
+        ],
+        [
+         "ext1",
+         "funext",
+         5
+        ],
+        [
+         "cases",
+         "induction",
+         5
+        ],
+        [
+         "constructor",
+         "fconstructor",
+         5
+        ],
+        [
+         "constructor",
+         "left",
+         5
+        ],
+        [
+         "dsimp",
+         "unfold",
+         4
+        ]
+       ]
+      },
+      "start": {
+       "D": 417,
+       "D_cross": 291,
+       "R_E_project_mean": 0.1709705658924409,
+       "R_pooled": 0.697841726618705,
+       "R_project_mean": 0.6939857451576201,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8582790907009658,
+       "keep_first_per_group": {
+        "D": 171,
+        "rate_project_mean": 0.3453559461371961
+       },
+       "keep_first_per_name": {
+        "D": 254,
+        "D_cross": 198,
+        "rate_project_mean": 0.5177156177156177
+       },
+       "observed_cross_pair_share": 0.36459469283896767,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.17193747728098874,
+        "B": 0.2351872046528535,
+        "C": 0.22828062522719011,
+        "D": 0.32751726644856416,
+        "E": 0.03707742639040349
+       },
+       "pair_share_state_weighted": {
+        "A": 0.19203033050028315,
+        "B": 0.21225490699068347,
+        "C": 0.21240025551921113,
+        "D": 0.33819716886781215,
+        "E": 0.04511733812201009
+       },
+       "pairs": {
+        "A": 473,
+        "B": 647,
+        "C": 628,
+        "D": 901,
+        "E": 102
+       },
+       "pairs_total": 2751,
+       "states": 487,
+       "states_with_E": 73,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         294
+        ],
+        [
+         "simp",
+         "unfold",
+         156
+        ],
+        [
+         "rw",
+         "unfold",
+         146
+        ],
+        [
+         "dsimp",
+         "unfold",
+         62
+        ],
+        [
+         "rw",
+         "simp_rw",
+         56
+        ],
+        [
+         "dsimp",
+         "rw",
+         54
+        ],
+        [
+         "delta",
+         "unfold",
+         44
+        ],
+        [
+         "intro",
+         "introv",
+         21
+        ],
+        [
+         "delta",
+         "rw",
+         17
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         16
+        ],
+        [
+         "constructor",
+         "fconstructor",
+         15
+        ],
+        [
+         "cases",
+         "induction",
+         15
+        ],
+        [
+         "delta",
+         "simp",
+         12
+        ],
+        [
+         "ext",
+         "ext1",
+         12
+        ],
+        [
+         "by_contra",
+         "intro",
+         8
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 92,
+       "D_cross": 29,
+       "R_E_project_mean": 0.11369047619047619,
+       "R_pooled": 0.31521739130434784,
+       "R_project_mean": 0.2755952380952381,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.38058035714285715,
+       "keep_first_per_group": {
+        "D": 7,
+        "rate_project_mean": 0.029947916666666664
+       },
+       "keep_first_per_name": {
+        "D": 13,
+        "D_cross": 7,
+        "rate_project_mean": 0.053943452380952384
+       },
+       "observed_cross_pair_share": 0.22790697674418606,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.14418604651162792,
+        "B": 0.42790697674418604,
+        "C": 0.2,
+        "D": 0.16279069767441862,
+        "E": 0.06511627906976744
+       },
+       "pair_share_state_weighted": {
+        "A": 0.0904407596371882,
+        "B": 0.47238095238095235,
+        "C": 0.23110119047619046,
+        "D": 0.13057752267573697,
+        "E": 0.07549957482993197
+       },
+       "pairs": {
+        "A": 31,
+        "B": 92,
+        "C": 43,
+        "D": 35,
+        "E": 14
+       },
+       "pairs_total": 215,
+       "states": 240,
+       "states_with_E": 11,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         20
+        ],
+        [
+         "ext",
+         "funext",
+         8
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "ext1",
+         "funext",
+         3
+        ],
+        [
+         "simp",
+         "unfold",
+         3
+        ],
+        [
+         "apply",
+         "left",
+         3
+        ],
+        [
+         "apply",
+         "refine",
+         2
+        ],
+        [
+         "constructor",
+         "left",
+         2
+        ],
+        [
+         "refine",
+         "rw",
+         1
+        ],
+        [
+         "rw",
+         "simp_rw",
+         1
+        ],
+        [
+         "apply",
+         "right",
+         1
+        ],
+        [
+         "rw",
+         "unfold",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 209,
+       "D_cross": 89,
+       "R_E_project_mean": 0.06675347222222222,
+       "R_pooled": 0.4258373205741627,
+       "R_project_mean": 0.4439484126984127,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.42805293664668664,
+       "keep_first_per_group": {
+        "D": 20,
+        "rate_project_mean": 0.04108924929237429
+       },
+       "keep_first_per_name": {
+        "D": 49,
+        "D_cross": 33,
+        "rate_project_mean": 0.09967792624042623
+       },
+       "observed_cross_pair_share": 0.34065934065934067,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.08571428571428572,
+        "B": 0.34065934065934067,
+        "C": 0.23296703296703297,
+        "D": 0.3142857142857143,
+        "E": 0.026373626373626374
+       },
+       "pair_share_state_weighted": {
+        "A": 0.08766658399470899,
+        "B": 0.28513516865079364,
+        "C": 0.2640157903439153,
+        "D": 0.32737516534391536,
+        "E": 0.035807291666666664
+       },
+       "pairs": {
+        "A": 39,
+        "B": 155,
+        "C": 106,
+        "D": 143,
+        "E": 12
+       },
+       "pairs_total": 455,
+       "states": 487,
+       "states_with_E": 10,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         31
+        ],
+        [
+         "simp",
+         "unfold",
+         31
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "dsimp",
+         "unfold",
+         15
+        ],
+        [
+         "delta",
+         "unfold",
+         9
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         6
+        ],
+        [
+         "delta",
+         "simp",
+         5
+        ],
+        [
+         "delta",
+         "dsimp",
+         4
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ],
+        [
+         "ext",
+         "funext",
+         3
+        ],
+        [
+         "norm_cast",
+         "simp",
+         3
+        ],
+        [
+         "conv_lhs",
+         "simp",
+         2
+        ],
+        [
+         "intro",
+         "refine",
+         2
+        ],
+        [
+         "delta",
+         "rw",
+         2
+        ]
+       ]
+      }
+     }
+    }
+   },
+   "composite_own_group": {
+    "both": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 136,
+       "D_cross": 86,
+       "R_E_project_mean": 0.1454301075268817,
+       "R_pooled": 0.6323529411764706,
+       "R_project_mean": 0.6480414746543779,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5571056547619048,
+       "keep_first_per_group": {
+        "D": 39,
+        "rate_project_mean": 0.1607142857142857
+       },
+       "keep_first_per_name": {
+        "D": 47,
+        "D_cross": 44,
+        "rate_project_mean": 0.19345238095238096
+       },
+       "observed_cross_pair_share": 0.30919765166340507,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.15851272015655576,
+        "B": 0.4598825831702544,
+        "C": 0.07240704500978473,
+        "D": 0.26614481409001955,
+        "E": 0.043052837573385516
+       },
+       "pair_share_state_weighted": {
+        "A": 0.16848822324628776,
+        "B": 0.3929245605052057,
+        "C": 0.06317204301075269,
+        "D": 0.2847815326847585,
+        "E": 0.09063364055299539
+       },
+       "pairs": {
+        "A": 81,
+        "B": 235,
+        "C": 37,
+        "D": 136,
+        "E": 22
+       },
+       "pairs_total": 511,
+       "states": 240,
+       "states_with_E": 18,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         27
+        ],
+        [
+         "simp",
+         "unfold",
+         25
+        ],
+        [
+         "intro",
+         "intros",
+         12
+        ],
+        [
+         "norm_num",
+         "on_goal",
+         9
+        ],
+        [
+         "cases'",
+         "rcases",
+         8
+        ],
+        [
+         "ext",
+         "funext",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "obtain",
+         "rcases",
+         5
+        ],
+        [
+         "simp",
+         "simp",
+         5
+        ],
+        [
+         "rw",
+         "unfold",
+         5
+        ],
+        [
+         "apply",
+         "constructor",
+         5
+        ],
+        [
+         "intro",
+         "rintro",
+         4
+        ],
+        [
+         "apply",
+         "right",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ]
+       ]
+      },
+      "start": {
+       "D": 334,
+       "D_cross": 260,
+       "R_E_project_mean": 0.10060200216450216,
+       "R_pooled": 0.7784431137724551,
+       "R_project_mean": 0.7655091436341437,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.6873930756743256,
+       "keep_first_per_group": {
+        "D": 129,
+        "rate_project_mean": 0.2608879401848152
+       },
+       "keep_first_per_name": {
+        "D": 155,
+        "D_cross": 146,
+        "rate_project_mean": 0.3152440007908758
+       },
+       "observed_cross_pair_share": 0.5072685539403213,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.12777352716143842,
+        "B": 0.2869166029074216,
+        "C": 0.07804131599081866,
+        "D": 0.46977811782708495,
+        "E": 0.03749043611323642
+       },
+       "pair_share_state_weighted": {
+        "A": 0.164071613586375,
+        "B": 0.22535497964071918,
+        "C": 0.06536429714528959,
+        "D": 0.491318499163345,
+        "E": 0.053890610464271176
+       },
+       "pairs": {
+        "A": 167,
+        "B": 375,
+        "C": 102,
+        "D": 614,
+        "E": 49
+       },
+       "pairs_total": 1307,
+       "states": 487,
+       "states_with_E": 35,
+       "top_cross_name_pairs": [
+        [
+         "simp",
+         "unfold",
+         111
+        ],
+        [
+         "intro",
+         "intros",
+         100
+        ],
+        [
+         "rw",
+         "simp",
+         74
+        ],
+        [
+         "rw",
+         "unfold",
+         56
+        ],
+        [
+         "dsimp",
+         "unfold",
+         45
+        ],
+        [
+         "obtain",
+         "rcases",
+         28
+        ],
+        [
+         "intro",
+         "rintro",
+         27
+        ],
+        [
+         "dsimp",
+         "rw",
+         19
+        ],
+        [
+         "classical",
+         "simp",
+         14
+        ],
+        [
+         "simp",
+         "simp",
+         14
+        ],
+        [
+         "by_contra",
+         "intro",
+         14
+        ],
+        [
+         "rw",
+         "simp_rw",
+         13
+        ],
+        [
+         "apply",
+         "constructor",
+         12
+        ],
+        [
+         "constructor",
+         "constructor",
+         9
+        ],
+        [
+         "repeat'",
+         "simp",
+         8
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 195,
+       "D_cross": 129,
+       "R_E_project_mean": 0.2506324404761905,
+       "R_pooled": 0.6615384615384615,
+       "R_project_mean": 0.6556175595238095,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8100818452380952,
+       "keep_first_per_group": {
+        "D": 60,
+        "rate_project_mean": 0.24795386904761904
+       },
+       "keep_first_per_name": {
+        "D": 89,
+        "D_cross": 73,
+        "rate_project_mean": 0.3683035714285714
+       },
+       "observed_cross_pair_share": 0.326984126984127,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.1873015873015873,
+        "B": 0.38015873015873014,
+        "C": 0.10555555555555556,
+        "D": 0.2515873015873016,
+        "E": 0.07539682539682539
+       },
+       "pair_share_state_weighted": {
+        "A": 0.19243601314426848,
+        "B": 0.3620884570555765,
+        "C": 0.09508537039806936,
+        "D": 0.27554565463656805,
+        "E": 0.0748445047655176
+       },
+       "pairs": {
+        "A": 236,
+        "B": 479,
+        "C": 133,
+        "D": 317,
+        "E": 95
+       },
+       "pairs_total": 1260,
+       "states": 240,
+       "states_with_E": 52,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         122
+        ],
+        [
+         "ext",
+         "funext",
+         45
+        ],
+        [
+         "intro",
+         "rintro",
+         29
+        ],
+        [
+         "intro",
+         "intros",
+         25
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "simp",
+         "unfold",
+         20
+        ],
+        [
+         "rw",
+         "simp_rw",
+         17
+        ],
+        [
+         "obtain",
+         "rcases",
+         17
+        ],
+        [
+         "apply",
+         "right",
+         9
+        ],
+        [
+         "ext",
+         "ext1",
+         8
+        ],
+        [
+         "apply",
+         "left",
+         8
+        ],
+        [
+         "dsimp",
+         "rw",
+         7
+        ],
+        [
+         "intro",
+         "introv",
+         6
+        ],
+        [
+         "cases'",
+         "rcases",
+         6
+        ],
+        [
+         "ext1",
+         "funext",
+         5
+        ]
+       ]
+      },
+      "start": {
+       "D": 417,
+       "D_cross": 334,
+       "R_E_project_mean": 0.2140967105810856,
+       "R_pooled": 0.8009592326139089,
+       "R_project_mean": 0.799541344072594,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8582790907009658,
+       "keep_first_per_group": {
+        "D": 213,
+        "rate_project_mean": 0.4313433961871462
+       },
+       "keep_first_per_name": {
+        "D": 254,
+        "D_cross": 228,
+        "rate_project_mean": 0.5177156177156177
+       },
+       "observed_cross_pair_share": 0.5027262813522355,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.17193747728098874,
+        "B": 0.2351872046528535,
+        "C": 0.09014903671392221,
+        "D": 0.4474736459469284,
+        "E": 0.055252635405307164
+       },
+       "pair_share_state_weighted": {
+        "A": 0.19203033050028315,
+        "B": 0.21225490699068347,
+        "C": 0.09743937175828478,
+        "D": 0.4371704078154937,
+        "E": 0.061104982935254855
+       },
+       "pairs": {
+        "A": 473,
+        "B": 647,
+        "C": 248,
+        "D": 1231,
+        "E": 152
+       },
+       "pairs_total": 2751,
+       "states": 487,
+       "states_with_E": 91,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         294
+        ],
+        [
+         "simp",
+         "unfold",
+         156
+        ],
+        [
+         "rw",
+         "unfold",
+         146
+        ],
+        [
+         "intro",
+         "rintro",
+         122
+        ],
+        [
+         "intro",
+         "intros",
+         96
+        ],
+        [
+         "obtain",
+         "rcases",
+         62
+        ],
+        [
+         "dsimp",
+         "unfold",
+         62
+        ],
+        [
+         "rw",
+         "simp_rw",
+         56
+        ],
+        [
+         "dsimp",
+         "rw",
+         54
+        ],
+        [
+         "delta",
+         "unfold",
+         44
+        ],
+        [
+         "cases",
+         "rcases",
+         42
+        ],
+        [
+         "cases'",
+         "rcases",
+         40
+        ],
+        [
+         "intro",
+         "introv",
+         21
+        ],
+        [
+         "delta",
+         "rw",
+         17
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         16
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 92,
+       "D_cross": 42,
+       "R_E_project_mean": 0.13273809523809524,
+       "R_pooled": 0.45652173913043476,
+       "R_project_mean": 0.4255952380952381,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.38058035714285715,
+       "keep_first_per_group": {
+        "D": 9,
+        "rate_project_mean": 0.037760416666666664
+       },
+       "keep_first_per_name": {
+        "D": 13,
+        "D_cross": 9,
+        "rate_project_mean": 0.053943452380952384
+       },
+       "observed_cross_pair_share": 0.3395348837209302,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.14418604651162792,
+        "B": 0.42790697674418604,
+        "C": 0.08837209302325581,
+        "D": 0.26046511627906976,
+        "E": 0.07906976744186046
+       },
+       "pair_share_state_weighted": {
+        "A": 0.0904407596371882,
+        "B": 0.47238095238095235,
+        "C": 0.11825396825396825,
+        "D": 0.23429776077097506,
+        "E": 0.08462655895691609
+       },
+       "pairs": {
+        "A": 31,
+        "B": 92,
+        "C": 19,
+        "D": 56,
+        "E": 17
+       },
+       "pairs_total": 215,
+       "states": 240,
+       "states_with_E": 13,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         20
+        ],
+        [
+         "ext",
+         "funext",
+         8
+        ],
+        [
+         "intro",
+         "rintro",
+         6
+        ],
+        [
+         "obtain",
+         "rcases",
+         6
+        ],
+        [
+         "intro",
+         "intros",
+         4
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "ext1",
+         "funext",
+         3
+        ],
+        [
+         "simp",
+         "unfold",
+         3
+        ],
+        [
+         "apply",
+         "left",
+         3
+        ],
+        [
+         "cases",
+         "rcases",
+         3
+        ],
+        [
+         "apply",
+         "refine",
+         2
+        ],
+        [
+         "constructor",
+         "left",
+         2
+        ],
+        [
+         "cases",
+         "obtain",
+         2
+        ],
+        [
+         "dsimp",
+         "simp",
+         2
+        ],
+        [
+         "intros",
+         "rintro",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 209,
+       "D_cross": 132,
+       "R_E_project_mean": 0.09911954365079365,
+       "R_pooled": 0.631578947368421,
+       "R_project_mean": 0.6621899801587302,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.42805293664668664,
+       "keep_first_per_group": {
+        "D": 35,
+        "rate_project_mean": 0.07163669663669664
+       },
+       "keep_first_per_name": {
+        "D": 49,
+        "D_cross": 43,
+        "rate_project_mean": 0.09967792624042623
+       },
+       "observed_cross_pair_share": 0.4879120879120879,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.08571428571428572,
+        "B": 0.34065934065934067,
+        "C": 0.08571428571428572,
+        "D": 0.44175824175824174,
+        "E": 0.046153846153846156
+       },
+       "pair_share_state_weighted": {
+        "A": 0.08766658399470899,
+        "B": 0.28513516865079364,
+        "C": 0.07767629794973545,
+        "D": 0.49653542493386243,
+        "E": 0.05298652447089947
+       },
+       "pairs": {
+        "A": 39,
+        "B": 155,
+        "C": 39,
+        "D": 201,
+        "E": 21
+       },
+       "pairs_total": 455,
+       "states": 487,
+       "states_with_E": 17,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         31
+        ],
+        [
+         "simp",
+         "unfold",
+         31
+        ],
+        [
+         "intro",
+         "rintro",
+         24
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "intro",
+         "intros",
+         19
+        ],
+        [
+         "dsimp",
+         "unfold",
+         15
+        ],
+        [
+         "cases",
+         "rcases",
+         10
+        ],
+        [
+         "delta",
+         "unfold",
+         9
+        ],
+        [
+         "obtain",
+         "rcases",
+         6
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         6
+        ],
+        [
+         "delta",
+         "simp",
+         5
+        ],
+        [
+         "delta",
+         "dsimp",
+         4
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ],
+        [
+         "ext",
+         "funext",
+         3
+        ]
+       ]
+      }
+     }
+    }
+   },
+   "composite_removed": {
+    "both": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 127,
+       "D_cross": 79,
+       "R_E_project_mean": 0.14331797235023042,
+       "R_pooled": 0.6220472440944882,
+       "R_project_mean": 0.634715821812596,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5202752976190476,
+       "keep_first_per_group": {
+        "D": 37,
+        "rate_project_mean": 0.1529017857142857
+       },
+       "keep_first_per_name": {
+        "D": 48,
+        "D_cross": 45,
+        "rate_project_mean": 0.19921875
+       },
+       "observed_cross_pair_share": 0.3378076062639821,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.10961968680089486,
+        "B": 0.47874720357941836,
+        "C": 0.0738255033557047,
+        "D": 0.2953020134228188,
+        "E": 0.042505592841163314
+       },
+       "pair_share_state_weighted": {
+        "A": 0.1138448737642286,
+        "B": 0.41632152723234317,
+        "C": 0.065767983509919,
+        "D": 0.30287694647751573,
+        "E": 0.1011886690159935
+       },
+       "pairs": {
+        "A": 49,
+        "B": 214,
+        "C": 33,
+        "D": 132,
+        "E": 19
+       },
+       "pairs_total": 447,
+       "states": 240,
+       "states_with_E": 17,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         26
+        ],
+        [
+         "simp",
+         "unfold",
+         25
+        ],
+        [
+         "intro",
+         "intros",
+         12
+        ],
+        [
+         "norm_num",
+         "on_goal",
+         8
+        ],
+        [
+         "cases'",
+         "rcases",
+         8
+        ],
+        [
+         "ext",
+         "funext",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "obtain",
+         "rcases",
+         5
+        ],
+        [
+         "rw",
+         "unfold",
+         5
+        ],
+        [
+         "apply",
+         "constructor",
+         5
+        ],
+        [
+         "intro",
+         "rintro",
+         4
+        ],
+        [
+         "apply",
+         "right",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ],
+        [
+         "refine",
+         "refine'",
+         3
+        ]
+       ]
+      },
+      "start": {
+       "D": 320,
+       "D_cross": 249,
+       "R_E_project_mean": 0.09773438367188367,
+       "R_pooled": 0.778125,
+       "R_project_mean": 0.7594611985236985,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.6570274777306028,
+       "keep_first_per_group": {
+        "D": 124,
+        "rate_project_mean": 0.25056427947052945
+       },
+       "keep_first_per_name": {
+        "D": 154,
+        "D_cross": 146,
+        "rate_project_mean": 0.3132908757908758
+       },
+       "observed_cross_pair_share": 0.5197645079899075,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.1135407905803196,
+        "B": 0.27922624053826745,
+        "C": 0.08746846089150546,
+        "D": 0.48359966358284273,
+        "E": 0.03616484440706476
+       },
+       "pair_share_state_weighted": {
+        "A": 0.14789223879625665,
+        "B": 0.21184852688669414,
+        "C": 0.0695796211477015,
+        "D": 0.5122070397358368,
+        "E": 0.058472573433510935
+       },
+       "pairs": {
+        "A": 135,
+        "B": 332,
+        "C": 104,
+        "D": 575,
+        "E": 43
+       },
+       "pairs_total": 1189,
+       "states": 487,
+       "states_with_E": 33,
+       "top_cross_name_pairs": [
+        [
+         "simp",
+         "unfold",
+         111
+        ],
+        [
+         "intro",
+         "intros",
+         100
+        ],
+        [
+         "rw",
+         "simp",
+         73
+        ],
+        [
+         "rw",
+         "unfold",
+         56
+        ],
+        [
+         "dsimp",
+         "unfold",
+         45
+        ],
+        [
+         "obtain",
+         "rcases",
+         28
+        ],
+        [
+         "intro",
+         "rintro",
+         26
+        ],
+        [
+         "dsimp",
+         "rw",
+         19
+        ],
+        [
+         "by_contra",
+         "intro",
+         14
+        ],
+        [
+         "rw",
+         "simp_rw",
+         13
+        ],
+        [
+         "apply",
+         "constructor",
+         12
+        ],
+        [
+         "classical",
+         "simp",
+         9
+        ],
+        [
+         "repeat'",
+         "simp",
+         8
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         8
+        ],
+        [
+         "cases'",
+         "rcases",
+         8
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 194,
+       "D_cross": 128,
+       "R_E_project_mean": 0.2506324404761905,
+       "R_pooled": 0.6597938144329897,
+       "R_project_mean": 0.6524925595238095,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8061755952380952,
+       "keep_first_per_group": {
+        "D": 60,
+        "rate_project_mean": 0.24795386904761904
+       },
+       "keep_first_per_name": {
+        "D": 89,
+        "D_cross": 73,
+        "rate_project_mean": 0.3683035714285714
+       },
+       "observed_cross_pair_share": 0.3338735818476499,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.18233387358184766,
+        "B": 0.3760129659643436,
+        "C": 0.10777957860615883,
+        "D": 0.2568881685575365,
+        "E": 0.07698541329011345
+       },
+       "pair_share_state_weighted": {
+        "A": 0.1893804575887129,
+        "B": 0.3555527754752521,
+        "C": 0.09657346563616459,
+        "D": 0.28261669619421675,
+        "E": 0.07587660510565365
+       },
+       "pairs": {
+        "A": 225,
+        "B": 464,
+        "C": 133,
+        "D": 317,
+        "E": 95
+       },
+       "pairs_total": 1234,
+       "states": 240,
+       "states_with_E": 52,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         122
+        ],
+        [
+         "ext",
+         "funext",
+         45
+        ],
+        [
+         "intro",
+         "rintro",
+         29
+        ],
+        [
+         "intro",
+         "intros",
+         25
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "simp",
+         "unfold",
+         20
+        ],
+        [
+         "rw",
+         "simp_rw",
+         17
+        ],
+        [
+         "obtain",
+         "rcases",
+         17
+        ],
+        [
+         "apply",
+         "right",
+         9
+        ],
+        [
+         "ext",
+         "ext1",
+         8
+        ],
+        [
+         "apply",
+         "left",
+         8
+        ],
+        [
+         "dsimp",
+         "rw",
+         7
+        ],
+        [
+         "intro",
+         "introv",
+         6
+        ],
+        [
+         "cases'",
+         "rcases",
+         6
+        ],
+        [
+         "ext1",
+         "funext",
+         5
+        ]
+       ]
+      },
+      "start": {
+       "D": 413,
+       "D_cross": 331,
+       "R_E_project_mean": 0.21554318077755577,
+       "R_pooled": 0.801452784503632,
+       "R_project_mean": 0.7994476877289377,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8500573645104895,
+       "keep_first_per_group": {
+        "D": 213,
+        "rate_project_mean": 0.4313433961871462
+       },
+       "keep_first_per_name": {
+        "D": 258,
+        "D_cross": 232,
+        "rate_project_mean": 0.5255281177156177
+       },
+       "observed_cross_pair_share": 0.5124396583735611,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.16524322317118456,
+        "B": 0.23134051243965836,
+        "C": 0.09097660601559598,
+        "D": 0.4559970293353138,
+        "E": 0.05644262903824731
+       },
+       "pair_share_state_weighted": {
+        "A": 0.18448093194878123,
+        "B": 0.20859151980330076,
+        "C": 0.09871045610929702,
+        "D": 0.44624082170347285,
+        "E": 0.061976270435148126
+       },
+       "pairs": {
+        "A": 445,
+        "B": 623,
+        "C": 245,
+        "D": 1228,
+        "E": 152
+       },
+       "pairs_total": 2693,
+       "states": 487,
+       "states_with_E": 91,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         294
+        ],
+        [
+         "simp",
+         "unfold",
+         156
+        ],
+        [
+         "rw",
+         "unfold",
+         146
+        ],
+        [
+         "intro",
+         "rintro",
+         122
+        ],
+        [
+         "intro",
+         "intros",
+         96
+        ],
+        [
+         "obtain",
+         "rcases",
+         62
+        ],
+        [
+         "dsimp",
+         "unfold",
+         62
+        ],
+        [
+         "rw",
+         "simp_rw",
+         56
+        ],
+        [
+         "dsimp",
+         "rw",
+         54
+        ],
+        [
+         "delta",
+         "unfold",
+         44
+        ],
+        [
+         "cases",
+         "rcases",
+         42
+        ],
+        [
+         "cases'",
+         "rcases",
+         40
+        ],
+        [
+         "intro",
+         "introv",
+         21
+        ],
+        [
+         "delta",
+         "rw",
+         17
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         16
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 91,
+       "D_cross": 40,
+       "R_E_project_mean": 0.12083333333333333,
+       "R_pooled": 0.43956043956043955,
+       "R_project_mean": 0.3958333333333333,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.37667410714285715,
+       "keep_first_per_group": {
+        "D": 9,
+        "rate_project_mean": 0.037760416666666664
+       },
+       "keep_first_per_name": {
+        "D": 13,
+        "D_cross": 9,
+        "rate_project_mean": 0.053943452380952384
+       },
+       "observed_cross_pair_share": 0.33649289099526064,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.14691943127962084,
+        "B": 0.4265402843601896,
+        "C": 0.09004739336492891,
+        "D": 0.26540284360189575,
+        "E": 0.07109004739336493
+       },
+       "pair_share_state_weighted": {
+        "A": 0.09242488662131519,
+        "B": 0.4694047619047619,
+        "C": 0.12718253968253967,
+        "D": 0.23429776077097506,
+        "E": 0.07669005102040816
+       },
+       "pairs": {
+        "A": 31,
+        "B": 90,
+        "C": 19,
+        "D": 56,
+        "E": 15
+       },
+       "pairs_total": 211,
+       "states": 240,
+       "states_with_E": 12,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         20
+        ],
+        [
+         "ext",
+         "funext",
+         8
+        ],
+        [
+         "intro",
+         "rintro",
+         6
+        ],
+        [
+         "obtain",
+         "rcases",
+         6
+        ],
+        [
+         "intro",
+         "intros",
+         4
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "ext1",
+         "funext",
+         3
+        ],
+        [
+         "simp",
+         "unfold",
+         3
+        ],
+        [
+         "apply",
+         "left",
+         3
+        ],
+        [
+         "cases",
+         "rcases",
+         3
+        ],
+        [
+         "apply",
+         "refine",
+         2
+        ],
+        [
+         "constructor",
+         "left",
+         2
+        ],
+        [
+         "cases",
+         "obtain",
+         2
+        ],
+        [
+         "intros",
+         "rintro",
+         1
+        ],
+        [
+         "refine",
+         "rw",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 205,
+       "D_cross": 131,
+       "R_E_project_mean": 0.09955357142857142,
+       "R_pooled": 0.6390243902439025,
+       "R_project_mean": 0.6634796626984127,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.4201102283133533,
+       "keep_first_per_group": {
+        "D": 35,
+        "rate_project_mean": 0.07163669663669664
+       },
+       "keep_first_per_name": {
+        "D": 51,
+        "D_cross": 45,
+        "rate_project_mean": 0.1040348973942724
+       },
+       "observed_cross_pair_share": 0.4977578475336323,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.08295964125560538,
+        "B": 0.33408071748878926,
+        "C": 0.08520179372197309,
+        "D": 0.45067264573991034,
+        "E": 0.04708520179372197
+       },
+       "pair_share_state_weighted": {
+        "A": 0.08543196097883597,
+        "B": 0.2791369047619048,
+        "C": 0.08016389715608466,
+        "D": 0.5020636987433862,
+        "E": 0.05320353835978836
+       },
+       "pairs": {
+        "A": 37,
+        "B": 149,
+        "C": 38,
+        "D": 201,
+        "E": 21
+       },
+       "pairs_total": 446,
+       "states": 487,
+       "states_with_E": 17,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         31
+        ],
+        [
+         "simp",
+         "unfold",
+         31
+        ],
+        [
+         "intro",
+         "rintro",
+         24
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "intro",
+         "intros",
+         19
+        ],
+        [
+         "dsimp",
+         "unfold",
+         15
+        ],
+        [
+         "cases",
+         "rcases",
+         10
+        ],
+        [
+         "delta",
+         "unfold",
+         9
+        ],
+        [
+         "obtain",
+         "rcases",
+         6
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         6
+        ],
+        [
+         "delta",
+         "simp",
+         5
+        ],
+        [
+         "delta",
+         "dsimp",
+         4
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ],
+        [
+         "ext",
+         "funext",
+         3
+        ]
+       ]
+      }
+     }
+    }
+   },
+   "prespecified": {
+    "both": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 136,
+       "D_cross": 82,
+       "R_E_project_mean": 0.1454301075268817,
+       "R_pooled": 0.6029411764705882,
+       "R_project_mean": 0.6292242703533026,
+       "baseline_expected_D_cross": 115.014,
+       "baseline_expected_cross_pair_share": 0.61053228962818,
+       "dup_rate_project_mean": 0.5571056547619048,
+       "keep_first_per_group": {
+        "D": 37,
+        "rate_project_mean": 0.15104166666666666
+       },
+       "keep_first_per_name": {
+        "D": 47,
+        "D_cross": 45,
+        "rate_project_mean": 0.19345238095238096
+       },
+       "observed_cross_pair_share": 0.31702544031311153,
+       "observed_over_expected_D_cross": 0.7129566835341785,
+       "pair_share_pooled": {
+        "A": 0.15851272015655576,
+        "B": 0.4598825831702544,
+        "C": 0.06457925636007827,
+        "D": 0.273972602739726,
+        "E": 0.043052837573385516
+       },
+       "pair_share_state_weighted": {
+        "A": 0.16848822324628776,
+        "B": 0.3929245605052057,
+        "C": 0.05898617511520737,
+        "D": 0.2889674005803038,
+        "E": 0.09063364055299539
+       },
+       "pairs": {
+        "A": 81,
+        "B": 235,
+        "C": 33,
+        "D": 140,
+        "E": 22
+       },
+       "pairs_total": 511,
+       "states": 240,
+       "states_with_E": 18,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         27
+        ],
+        [
+         "simp",
+         "unfold",
+         25
+        ],
+        [
+         "intro",
+         "intros",
+         12
+        ],
+        [
+         "norm_num",
+         "on_goal",
+         9
+        ],
+        [
+         "cases'",
+         "rcases",
+         8
+        ],
+        [
+         "ext",
+         "funext",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "obtain",
+         "rcases",
+         5
+        ],
+        [
+         "rw",
+         "unfold",
+         5
+        ],
+        [
+         "apply",
+         "constructor",
+         5
+        ],
+        [
+         "intro",
+         "rintro",
+         4
+        ],
+        [
+         "apply",
+         "right",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ],
+        [
+         "refine",
+         "refine'",
+         3
+        ]
+       ]
+      },
+      "start": {
+       "D": 334,
+       "D_cross": 253,
+       "R_E_project_mean": 0.09836985930735931,
+       "R_pooled": 0.7574850299401198,
+       "R_project_mean": 0.7371981317293818,
+       "baseline_expected_D_cross": 293.839,
+       "baseline_expected_cross_pair_share": 0.6711293037490437,
+       "dup_rate_project_mean": 0.6873930756743256,
+       "keep_first_per_group": {
+        "D": 123,
+        "rate_project_mean": 0.2481604333166833
+       },
+       "keep_first_per_name": {
+        "D": 155,
+        "D_cross": 146,
+        "rate_project_mean": 0.3152440007908758
+       },
+       "observed_cross_pair_share": 0.5011476664116297,
+       "observed_over_expected_D_cross": 0.8610157262990957,
+       "pair_share_pooled": {
+        "A": 0.12777352716143842,
+        "B": 0.2869166029074216,
+        "C": 0.08416220351951033,
+        "D": 0.4628921193573068,
+        "E": 0.03825554705432287
+       },
+       "pair_share_state_weighted": {
+        "A": 0.164071613586375,
+        "B": 0.22535497964071918,
+        "C": 0.06723399428842423,
+        "D": 0.4889546303932263,
+        "E": 0.05438478209125531
+       },
+       "pairs": {
+        "A": 167,
+        "B": 375,
+        "C": 110,
+        "D": 605,
+        "E": 50
+       },
+       "pairs_total": 1307,
+       "states": 487,
+       "states_with_E": 34,
+       "top_cross_name_pairs": [
+        [
+         "simp",
+         "unfold",
+         111
+        ],
+        [
+         "intro",
+         "intros",
+         100
+        ],
+        [
+         "rw",
+         "simp",
+         74
+        ],
+        [
+         "rw",
+         "unfold",
+         56
+        ],
+        [
+         "dsimp",
+         "unfold",
+         45
+        ],
+        [
+         "obtain",
+         "rcases",
+         28
+        ],
+        [
+         "intro",
+         "rintro",
+         27
+        ],
+        [
+         "dsimp",
+         "rw",
+         19
+        ],
+        [
+         "classical",
+         "simp",
+         14
+        ],
+        [
+         "by_contra",
+         "intro",
+         14
+        ],
+        [
+         "rw",
+         "simp_rw",
+         13
+        ],
+        [
+         "apply",
+         "constructor",
+         13
+        ],
+        [
+         "repeat'",
+         "simp",
+         8
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         8
+        ],
+        [
+         "cases'",
+         "rcases",
+         8
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 195,
+       "D_cross": 128,
+       "R_E_project_mean": 0.2506324404761905,
+       "R_pooled": 0.6564102564102564,
+       "R_project_mean": 0.6493675595238095,
+       "baseline_expected_D_cross": 183.875,
+       "baseline_expected_cross_pair_share": 0.6369007936507937,
+       "dup_rate_project_mean": 0.8100818452380952,
+       "keep_first_per_group": {
+        "D": 60,
+        "rate_project_mean": 0.24795386904761904
+       },
+       "keep_first_per_name": {
+        "D": 89,
+        "D_cross": 73,
+        "rate_project_mean": 0.3683035714285714
+       },
+       "observed_cross_pair_share": 0.326984126984127,
+       "observed_over_expected_D_cross": 0.6961250849762066,
+       "pair_share_pooled": {
+        "A": 0.1873015873015873,
+        "B": 0.38015873015873014,
+        "C": 0.10555555555555556,
+        "D": 0.2515873015873016,
+        "E": 0.07539682539682539
+       },
+       "pair_share_state_weighted": {
+        "A": 0.19243601314426848,
+        "B": 0.3620884570555765,
+        "C": 0.09508537039806936,
+        "D": 0.27554565463656805,
+        "E": 0.0748445047655176
+       },
+       "pairs": {
+        "A": 236,
+        "B": 479,
+        "C": 133,
+        "D": 317,
+        "E": 95
+       },
+       "pairs_total": 1260,
+       "states": 240,
+       "states_with_E": 52,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         122
+        ],
+        [
+         "ext",
+         "funext",
+         45
+        ],
+        [
+         "intro",
+         "rintro",
+         29
+        ],
+        [
+         "intro",
+         "intros",
+         25
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "simp",
+         "unfold",
+         20
+        ],
+        [
+         "rw",
+         "simp_rw",
+         17
+        ],
+        [
+         "obtain",
+         "rcases",
+         17
+        ],
+        [
+         "apply",
+         "right",
+         9
+        ],
+        [
+         "ext",
+         "ext1",
+         8
+        ],
+        [
+         "apply",
+         "left",
+         8
+        ],
+        [
+         "dsimp",
+         "rw",
+         7
+        ],
+        [
+         "intro",
+         "introv",
+         6
+        ],
+        [
+         "cases'",
+         "rcases",
+         6
+        ],
+        [
+         "ext1",
+         "funext",
+         5
+        ]
+       ]
+      },
+      "start": {
+       "D": 417,
+       "D_cross": 333,
+       "R_E_project_mean": 0.2140967105810856,
+       "R_pooled": 0.7985611510791367,
+       "R_project_mean": 0.7973092012154512,
+       "baseline_expected_D_cross": 402.827,
+       "baseline_expected_cross_pair_share": 0.6888007997091967,
+       "dup_rate_project_mean": 0.8582790907009658,
+       "keep_first_per_group": {
+        "D": 209,
+        "rate_project_mean": 0.4235308961871462
+       },
+       "keep_first_per_name": {
+        "D": 254,
+        "D_cross": 228,
+        "rate_project_mean": 0.5177156177156177
+       },
+       "observed_cross_pair_share": 0.5038167938931297,
+       "observed_over_expected_D_cross": 0.8266575974301623,
+       "pair_share_pooled": {
+        "A": 0.17193747728098874,
+        "B": 0.2351872046528535,
+        "C": 0.089058524173028,
+        "D": 0.4485641584878226,
+        "E": 0.055252635405307164
+       },
+       "pair_share_state_weighted": {
+        "A": 0.19203033050028315,
+        "B": 0.21225490699068347,
+        "C": 0.0937786574725705,
+        "D": 0.440831122101208,
+        "E": 0.061104982935254855
+       },
+       "pairs": {
+        "A": 473,
+        "B": 647,
+        "C": 245,
+        "D": 1234,
+        "E": 152
+       },
+       "pairs_total": 2751,
+       "states": 487,
+       "states_with_E": 91,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         294
+        ],
+        [
+         "simp",
+         "unfold",
+         156
+        ],
+        [
+         "rw",
+         "unfold",
+         146
+        ],
+        [
+         "intro",
+         "rintro",
+         122
+        ],
+        [
+         "intro",
+         "intros",
+         96
+        ],
+        [
+         "obtain",
+         "rcases",
+         62
+        ],
+        [
+         "dsimp",
+         "unfold",
+         62
+        ],
+        [
+         "rw",
+         "simp_rw",
+         56
+        ],
+        [
+         "dsimp",
+         "rw",
+         54
+        ],
+        [
+         "delta",
+         "unfold",
+         44
+        ],
+        [
+         "cases",
+         "rcases",
+         42
+        ],
+        [
+         "cases'",
+         "rcases",
+         40
+        ],
+        [
+         "intro",
+         "introv",
+         21
+        ],
+        [
+         "delta",
+         "rw",
+         17
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         16
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 92,
+       "D_cross": 40,
+       "R_E_project_mean": 0.12083333333333333,
+       "R_pooled": 0.43478260869565216,
+       "R_project_mean": 0.3958333333333333,
+       "baseline_expected_D_cross": 74.647,
+       "baseline_expected_cross_pair_share": 0.644646511627907,
+       "dup_rate_project_mean": 0.38058035714285715,
+       "keep_first_per_group": {
+        "D": 9,
+        "rate_project_mean": 0.037760416666666664
+       },
+       "keep_first_per_name": {
+        "D": 13,
+        "D_cross": 9,
+        "rate_project_mean": 0.053943452380952384
+       },
+       "observed_cross_pair_share": 0.3302325581395349,
+       "observed_over_expected_D_cross": 0.5358554262060096,
+       "pair_share_pooled": {
+        "A": 0.14418604651162792,
+        "B": 0.42790697674418604,
+        "C": 0.09767441860465116,
+        "D": 0.26046511627906976,
+        "E": 0.06976744186046512
+       },
+       "pair_share_state_weighted": {
+        "A": 0.0904407596371882,
+        "B": 0.47238095238095235,
+        "C": 0.1261904761904762,
+        "D": 0.23429776077097506,
+        "E": 0.07669005102040816
+       },
+       "pairs": {
+        "A": 31,
+        "B": 92,
+        "C": 21,
+        "D": 56,
+        "E": 15
+       },
+       "pairs_total": 215,
+       "states": 240,
+       "states_with_E": 12,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         20
+        ],
+        [
+         "ext",
+         "funext",
+         8
+        ],
+        [
+         "intro",
+         "rintro",
+         6
+        ],
+        [
+         "obtain",
+         "rcases",
+         6
+        ],
+        [
+         "intro",
+         "intros",
+         4
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "ext1",
+         "funext",
+         3
+        ],
+        [
+         "simp",
+         "unfold",
+         3
+        ],
+        [
+         "apply",
+         "left",
+         3
+        ],
+        [
+         "cases",
+         "rcases",
+         3
+        ],
+        [
+         "apply",
+         "refine",
+         2
+        ],
+        [
+         "constructor",
+         "left",
+         2
+        ],
+        [
+         "cases",
+         "obtain",
+         2
+        ],
+        [
+         "intros",
+         "rintro",
+         1
+        ],
+        [
+         "refine",
+         "rw",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 209,
+       "D_cross": 131,
+       "R_E_project_mean": 0.09911954365079365,
+       "R_pooled": 0.6267942583732058,
+       "R_project_mean": 0.6577256944444444,
+       "baseline_expected_D_cross": 177.436,
+       "baseline_expected_cross_pair_share": 0.6946945054945055,
+       "dup_rate_project_mean": 0.42805293664668664,
+       "keep_first_per_group": {
+        "D": 33,
+        "rate_project_mean": 0.06727972548285048
+       },
+       "keep_first_per_name": {
+        "D": 49,
+        "D_cross": 43,
+        "rate_project_mean": 0.09967792624042623
+       },
+       "observed_cross_pair_share": 0.4901098901098901,
+       "observed_over_expected_D_cross": 0.7382943709281092,
+       "pair_share_pooled": {
+        "A": 0.08571428571428572,
+        "B": 0.34065934065934067,
+        "C": 0.08351648351648351,
+        "D": 0.44395604395604393,
+        "E": 0.046153846153846156
+       },
+       "pair_share_state_weighted": {
+        "A": 0.08766658399470899,
+        "B": 0.28513516865079364,
+        "C": 0.07663463128306879,
+        "D": 0.4975770916005291,
+        "E": 0.05298652447089947
+       },
+       "pairs": {
+        "A": 39,
+        "B": 155,
+        "C": 38,
+        "D": 202,
+        "E": 21
+       },
+       "pairs_total": 455,
+       "states": 487,
+       "states_with_E": 17,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         31
+        ],
+        [
+         "simp",
+         "unfold",
+         31
+        ],
+        [
+         "intro",
+         "rintro",
+         24
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "intro",
+         "intros",
+         19
+        ],
+        [
+         "dsimp",
+         "unfold",
+         15
+        ],
+        [
+         "cases",
+         "rcases",
+         10
+        ],
+        [
+         "delta",
+         "unfold",
+         9
+        ],
+        [
+         "obtain",
+         "rcases",
+         6
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         6
+        ],
+        [
+         "delta",
+         "simp",
+         5
+        ],
+        [
+         "delta",
+         "dsimp",
+         4
+        ],
+        [
+         "dsimp",
+         "rw",
+         4
+        ],
+        [
+         "rw",
+         "simp_rw",
+         3
+        ],
+        [
+         "ext",
+         "funext",
+         3
+        ]
+       ]
+      }
+     }
+    },
+    "struct": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 166,
+       "D_cross": 96,
+       "R_E_project_mean": 0.2083705357142857,
+       "R_pooled": 0.5783132530120482,
+       "R_project_mean": 0.571875,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.6867559523809523,
+       "keep_first_per_group": {
+        "D": 55,
+        "rate_project_mean": 0.22544642857142858
+       },
+       "keep_first_per_name": {
+        "D": 65,
+        "D_cross": 63,
+        "rate_project_mean": 0.26785714285714285
+       },
+       "observed_cross_pair_share": 0.24117053481331988,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.07063572149344097,
+        "B": 0.6548940464177598,
+        "C": 0.033299697275479316,
+        "D": 0.18768920282542886,
+        "E": 0.05348133198789102
+       },
+       "pair_share_state_weighted": {
+        "A": 0.08940451231099728,
+        "B": 0.5996715526820499,
+        "C": 0.040053903190063904,
+        "D": 0.1899729403860731,
+        "E": 0.0808970914308159
+       },
+       "pairs": {
+        "A": 70,
+        "B": 649,
+        "C": 33,
+        "D": 186,
+        "E": 53
+       },
+       "pairs_total": 991,
+       "states": 240,
+       "states_with_E": 33,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         27
+        ],
+        [
+         "simp",
+         "unfold",
+         25
+        ],
+        [
+         "intro",
+         "intros",
+         23
+        ],
+        [
+         "cases'",
+         "rcases",
+         22
+        ],
+        [
+         "cases",
+         "cases'",
+         12
+        ],
+        [
+         "norm_num",
+         "on_goal",
+         9
+        ],
+        [
+         "ext",
+         "funext",
+         9
+        ],
+        [
+         "obtain",
+         "rcases",
+         8
+        ],
+        [
+         "intro",
+         "rintro",
+         7
+        ],
+        [
+         "cases",
+         "rcases",
+         7
+        ],
+        [
+         "dsimp",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "cases",
+         "subst",
+         6
+        ],
+        [
+         "rw",
+         "unfold",
+         5
+        ],
+        [
+         "apply",
+         "constructor",
+         5
+        ]
+       ]
+      },
+      "start": {
+       "D": 392,
+       "D_cross": 282,
+       "R_E_project_mean": 0.21412077505827506,
+       "R_pooled": 0.7193877551020408,
+       "R_project_mean": 0.7044466817904318,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8049976065601065,
+       "keep_first_per_group": {
+        "D": 176,
+        "rate_project_mean": 0.36028879974192474
+       },
+       "keep_first_per_name": {
+        "D": 202,
+        "D_cross": 196,
+        "rate_project_mean": 0.41508634594572097
+       },
+       "observed_cross_pair_share": 0.3095882176134656,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.04809137360985873,
+        "B": 0.6089570183348362,
+        "C": 0.033363390441839495,
+        "D": 0.2467688608355876,
+        "E": 0.06281935677787796
+       },
+       "pair_share_state_weighted": {
+        "A": 0.0897358281055512,
+        "B": 0.533047279913559,
+        "C": 0.03891148721791434,
+        "D": 0.27015277762030726,
+        "E": 0.06815262714266813
+       },
+       "pairs": {
+        "A": 160,
+        "B": 2026,
+        "C": 111,
+        "D": 821,
+        "E": 209
+       },
+       "pairs_total": 3327,
+       "states": 487,
+       "states_with_E": 80,
+       "top_cross_name_pairs": [
+        [
+         "intro",
+         "intros",
+         264
+        ],
+        [
+         "simp",
+         "unfold",
+         111
+        ],
+        [
+         "rw",
+         "simp",
+         74
+        ],
+        [
+         "obtain",
+         "rcases",
+         71
+        ],
+        [
+         "rw",
+         "unfold",
+         56
+        ],
+        [
+         "intro",
+         "rintro",
+         49
+        ],
+        [
+         "dsimp",
+         "unfold",
+         45
+        ],
+        [
+         "induction",
+         "induction'",
+         25
+        ],
+        [
+         "cases",
+         "cases'",
+         24
+        ],
+        [
+         "by_contra",
+         "intro",
+         24
+        ],
+        [
+         "cases'",
+         "rcases",
+         21
+        ],
+        [
+         "dsimp",
+         "rw",
+         19
+        ],
+        [
+         "classical",
+         "simp",
+         14
+        ],
+        [
+         "rw",
+         "simp_rw",
+         13
+        ],
+        [
+         "apply",
+         "constructor",
+         13
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 203,
+       "D_cross": 137,
+       "R_E_project_mean": 0.33404017857142854,
+       "R_pooled": 0.6748768472906403,
+       "R_project_mean": 0.6732142857142858,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.84375,
+       "keep_first_per_group": {
+        "D": 78,
+        "rate_project_mean": 0.3214285714285714
+       },
+       "keep_first_per_name": {
+        "D": 108,
+        "D_cross": 93,
+        "rate_project_mean": 0.44680059523809523
+       },
+       "observed_cross_pair_share": 0.2656934306569343,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.10072992700729927,
+        "B": 0.5698296836982968,
+        "C": 0.06374695863746958,
+        "D": 0.14501216545012166,
+        "E": 0.12068126520681265
+       },
+       "pair_share_state_weighted": {
+        "A": 0.1355904864517579,
+        "B": 0.486069514186164,
+        "C": 0.0694122786925192,
+        "D": 0.2217045419660528,
+        "E": 0.08722317870350607
+       },
+       "pairs": {
+        "A": 207,
+        "B": 1171,
+        "C": 131,
+        "D": 298,
+        "E": 248
+       },
+       "pairs_total": 2055,
+       "states": 240,
+       "states_with_E": 69,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         123
+        ],
+        [
+         "intro",
+         "intros",
+         93
+        ],
+        [
+         "ext",
+         "funext",
+         59
+        ],
+        [
+         "intro",
+         "rintro",
+         29
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "simp",
+         "unfold",
+         21
+        ],
+        [
+         "rw",
+         "simp_rw",
+         18
+        ],
+        [
+         "obtain",
+         "rcases",
+         17
+        ],
+        [
+         "constructor",
+         "refine",
+         12
+        ],
+        [
+         "ext1",
+         "funext",
+         9
+        ],
+        [
+         "congr",
+         "congr!",
+         9
+        ],
+        [
+         "apply",
+         "right",
+         9
+        ],
+        [
+         "apply",
+         "left",
+         8
+        ],
+        [
+         "dsimp",
+         "rw",
+         7
+        ],
+        [
+         "intro",
+         "introv",
+         6
+        ]
+       ]
+      },
+      "start": {
+       "D": 433,
+       "D_cross": 357,
+       "R_E_project_mean": 0.3084202256077256,
+       "R_pooled": 0.8244803695150116,
+       "R_project_mean": 0.824494515900766,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.8903475430819181,
+       "keep_first_per_group": {
+        "D": 245,
+        "rate_project_mean": 0.49967675553613056
+       },
+       "keep_first_per_name": {
+        "D": 285,
+        "D_cross": 263,
+        "rate_project_mean": 0.5847368777056277
+       },
+       "observed_cross_pair_share": 0.3431472081218274,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.08263959390862945,
+        "B": 0.5242639593908629,
+        "C": 0.0499492385786802,
+        "D": 0.263756345177665,
+        "E": 0.07939086294416244
+       },
+       "pair_share_state_weighted": {
+        "A": 0.11778204724572025,
+        "B": 0.41384418258314143,
+        "C": 0.0694340601295302,
+        "D": 0.335431687138725,
+        "E": 0.0635080229028831
+       },
+       "pairs": {
+        "A": 407,
+        "B": 2582,
+        "C": 246,
+        "D": 1299,
+        "E": 391
+       },
+       "pairs_total": 4925,
+       "states": 487,
+       "states_with_E": 133,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         294
+        ],
+        [
+         "intro",
+         "intros",
+         208
+        ],
+        [
+         "simp",
+         "unfold",
+         156
+        ],
+        [
+         "rw",
+         "unfold",
+         146
+        ],
+        [
+         "intro",
+         "rintro",
+         117
+        ],
+        [
+         "cases'",
+         "rcases",
+         64
+        ],
+        [
+         "obtain",
+         "rcases",
+         63
+        ],
+        [
+         "dsimp",
+         "unfold",
+         62
+        ],
+        [
+         "rw",
+         "simp_rw",
+         56
+        ],
+        [
+         "cases",
+         "cases'",
+         55
+        ],
+        [
+         "dsimp",
+         "rw",
+         54
+        ],
+        [
+         "delta",
+         "unfold",
+         44
+        ],
+        [
+         "cases",
+         "rcases",
+         42
+        ],
+        [
+         "constructor",
+         "refine",
+         38
+        ],
+        [
+         "intro",
+         "introv",
+         20
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 121,
+       "D_cross": 54,
+       "R_E_project_mean": 0.21,
+       "R_pooled": 0.4462809917355372,
+       "R_project_mean": 0.41555555555555557,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5011160714285714,
+       "keep_first_per_group": {
+        "D": 23,
+        "rate_project_mean": 0.0935639880952381
+       },
+       "keep_first_per_name": {
+        "D": 27,
+        "D_cross": 24,
+        "rate_project_mean": 0.10974702380952381
+       },
+       "observed_cross_pair_share": 0.21814671814671815,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.055984555984555984,
+        "B": 0.6833976833976834,
+        "C": 0.04247104247104247,
+        "D": 0.1138996138996139,
+        "E": 0.10424710424710425
+       },
+       "pair_share_state_weighted": {
+        "A": 0.05137820512820513,
+        "B": 0.636641432418749,
+        "C": 0.06969195156695157,
+        "D": 0.13768647771671685,
+        "E": 0.10460193316937738
+       },
+       "pairs": {
+        "A": 29,
+        "B": 354,
+        "C": 22,
+        "D": 59,
+        "E": 54
+       },
+       "pairs_total": 518,
+       "states": 240,
+       "states_with_E": 27,
+       "top_cross_name_pairs": [
+        [
+         "intro",
+         "intros",
+         25
+        ],
+        [
+         "rw",
+         "simp",
+         20
+        ],
+        [
+         "ext",
+         "funext",
+         15
+        ],
+        [
+         "intro",
+         "rintro",
+         11
+        ],
+        [
+         "obtain",
+         "rcases",
+         8
+        ],
+        [
+         "ext1",
+         "funext",
+         4
+        ],
+        [
+         "refine",
+         "rw",
+         3
+        ],
+        [
+         "simp",
+         "unfold",
+         3
+        ],
+        [
+         "apply",
+         "left",
+         3
+        ],
+        [
+         "cases",
+         "rcases",
+         3
+        ],
+        [
+         "push_neg",
+         "simp",
+         2
+        ],
+        [
+         "constructor",
+         "left",
+         2
+        ],
+        [
+         "cases",
+         "obtain",
+         2
+        ],
+        [
+         "apply",
+         "symm",
+         1
+        ],
+        [
+         "apply",
+         "refine",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 282,
+       "D_cross": 172,
+       "R_E_project_mean": 0.22139284326784325,
+       "R_pooled": 0.6099290780141844,
+       "R_project_mean": 0.6127639721389722,
+       "baseline_expected_D_cross": null,
+       "baseline_expected_cross_pair_share": null,
+       "dup_rate_project_mean": 0.5825445387945388,
+       "keep_first_per_group": {
+        "D": 58,
+        "rate_project_mean": 0.12031939414751915
+       },
+       "keep_first_per_name": {
+        "D": 73,
+        "D_cross": 70,
+        "rate_project_mean": 0.15089467823842823
+       },
+       "observed_cross_pair_share": 0.3142650253439537,
+       "observed_over_expected_D_cross": null,
+       "pair_share_pooled": {
+        "A": 0.02606806661839247,
+        "B": 0.6321506154960174,
+        "C": 0.027516292541636494,
+        "D": 0.22592324402606806,
+        "E": 0.08834178131788559
+       },
+       "pair_share_state_weighted": {
+        "A": 0.04808596336351271,
+        "B": 0.5281290079883068,
+        "C": 0.04961734157046657,
+        "D": 0.29668671343112935,
+        "E": 0.07748097364658466
+       },
+       "pairs": {
+        "A": 36,
+        "B": 873,
+        "C": 38,
+        "D": 312,
+        "E": 122
+       },
+       "pairs_total": 1381,
+       "states": 487,
+       "states_with_E": 61,
+       "top_cross_name_pairs": [
+        [
+         "intro",
+         "intros",
+         116
+        ],
+        [
+         "intro",
+         "rintro",
+         66
+        ],
+        [
+         "rw",
+         "simp",
+         31
+        ],
+        [
+         "simp",
+         "unfold",
+         31
+        ],
+        [
+         "obtain",
+         "rcases",
+         23
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "dsimp",
+         "unfold",
+         15
+        ],
+        [
+         "cases'",
+         "obtain",
+         12
+        ],
+        [
+         "cases",
+         "rcases",
+         10
+        ],
+        [
+         "cases'",
+         "rcases",
+         9
+        ],
+        [
+         "delta",
+         "unfold",
+         9
+        ],
+        [
+         "choose",
+         "choose!",
+         7
+        ],
+        [
+         "intros",
+         "rintro",
+         6
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         6
+        ],
+        [
+         "cases",
+         "cases'",
+         6
+        ]
+       ]
+      }
+     }
+    },
+    "text": {
+     "bfs_sampling": {
+      "middle": {
+       "D": 141,
+       "D_cross": 91,
+       "R_E_project_mean": 0.17960829493087557,
+       "R_pooled": 0.6453900709219859,
+       "R_project_mean": 0.668778801843318,
+       "baseline_expected_D_cross": 119.738,
+       "baseline_expected_cross_pair_share": 0.6143479052823315,
+       "dup_rate_project_mean": 0.5783110119047619,
+       "keep_first_per_group": {
+        "D": 41,
+        "rate_project_mean": 0.16908482142857142
+       },
+       "keep_first_per_name": {
+        "D": 49,
+        "D_cross": 47,
+        "rate_project_mean": 0.20256696428571427
+       },
+       "observed_cross_pair_share": 0.34790528233151186,
+       "observed_over_expected_D_cross": 0.7599926506205215,
+       "pair_share_pooled": {
+        "A": 0.15664845173041894,
+        "B": 0.42805100182149364,
+        "C": 0.06739526411657559,
+        "D": 0.2987249544626594,
+        "E": 0.04918032786885246
+       },
+       "pair_share_state_weighted": {
+        "A": 0.15187742301221563,
+        "B": 0.3736734998658962,
+        "C": 0.057685825226147805,
+        "D": 0.30831471118913517,
+        "E": 0.10844854070660521
+       },
+       "pairs": {
+        "A": 86,
+        "B": 235,
+        "C": 37,
+        "D": 164,
+        "E": 27
+       },
+       "pairs_total": 549,
+       "states": 240,
+       "states_with_E": 24,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         33
+        ],
+        [
+         "simp",
+         "unfold",
+         21
+        ],
+        [
+         "intro",
+         "intros",
+         12
+        ],
+        [
+         "norm_num",
+         "on_goal",
+         11
+        ],
+        [
+         "apply",
+         "refine",
+         10
+        ],
+        [
+         "cases",
+         "induction",
+         8
+        ],
+        [
+         "cases'",
+         "rcases",
+         8
+        ],
+        [
+         "ext",
+         "funext",
+         6
+        ],
+        [
+         "dsimp",
+         "rw",
+         6
+        ],
+        [
+         "dsimp",
+         "unfold",
+         6
+        ],
+        [
+         "rw",
+         "unfold",
+         6
+        ],
+        [
+         "obtain",
+         "rcases",
+         5
+        ],
+        [
+         "apply",
+         "constructor",
+         5
+        ],
+        [
+         "intro",
+         "rintro",
+         4
+        ],
+        [
+         "apply",
+         "right",
+         4
+        ]
+       ]
+      },
+      "start": {
+       "D": 343,
+       "D_cross": 266,
+       "R_E_project_mean": 0.11575130598568098,
+       "R_pooled": 0.7755102040816326,
+       "R_project_mean": 0.754387712981463,
+       "baseline_expected_D_cross": 303.361,
+       "baseline_expected_cross_pair_share": 0.6759287812041116,
+       "dup_rate_project_mean": 0.7064399142524143,
+       "keep_first_per_group": {
+        "D": 130,
+        "rate_project_mean": 0.26196251665001663
+       },
+       "keep_first_per_name": {
+        "D": 160,
+        "D_cross": 153,
+        "rate_project_mean": 0.3251398341242091
+       },
+       "observed_cross_pair_share": 0.5124816446402349,
+       "observed_over_expected_D_cross": 0.8768431011237436,
+       "pair_share_pooled": {
+        "A": 0.12848751835535976,
+        "B": 0.27386196769456683,
+        "C": 0.08516886930983847,
+        "D": 0.460352422907489,
+        "E": 0.052129221732745964
+       },
+       "pair_share_state_weighted": {
+        "A": 0.15134572817204575,
+        "B": 0.22044427742406786,
+        "C": 0.06681462384218663,
+        "D": 0.4976809208737314,
+        "E": 0.06371444968796836
+       },
+       "pairs": {
+        "A": 175,
+        "B": 373,
+        "C": 116,
+        "D": 627,
+        "E": 71
+       },
+       "pairs_total": 1362,
+       "states": 487,
+       "states_with_E": 42,
+       "top_cross_name_pairs": [
+        [
+         "simp",
+         "unfold",
+         113
+        ],
+        [
+         "intro",
+         "intros",
+         100
+        ],
+        [
+         "rw",
+         "simp",
+         77
+        ],
+        [
+         "rw",
+         "unfold",
+         56
+        ],
+        [
+         "dsimp",
+         "unfold",
+         45
+        ],
+        [
+         "obtain",
+         "rcases",
+         28
+        ],
+        [
+         "intro",
+         "rintro",
+         27
+        ],
+        [
+         "dsimp",
+         "rw",
+         20
+        ],
+        [
+         "classical",
+         "simp",
+         14
+        ],
+        [
+         "by_contra",
+         "intro",
+         14
+        ],
+        [
+         "rw",
+         "simp_rw",
+         13
+        ],
+        [
+         "apply",
+         "constructor",
+         13
+        ],
+        [
+         "cases",
+         "induction",
+         10
+        ],
+        [
+         "norm_cast",
+         "norm_num",
+         8
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         8
+        ]
+       ]
+      }
+     },
+     "reprover_beam64": {
+      "middle": {
+       "D": 200,
+       "D_cross": 131,
+       "R_E_project_mean": 0.27433035714285714,
+       "R_pooled": 0.655,
+       "R_project_mean": 0.6460193452380952,
+       "baseline_expected_D_cross": 185.637,
+       "baseline_expected_cross_pair_share": 0.6387184773988898,
+       "dup_rate_project_mean": 0.83203125,
+       "keep_first_per_group": {
+        "D": 62,
+        "rate_project_mean": 0.25576636904761907
+       },
+       "keep_first_per_name": {
+        "D": 91,
+        "D_cross": 75,
+        "rate_project_mean": 0.3761160714285714
+       },
+       "observed_cross_pair_share": 0.34337827121332276,
+       "observed_over_expected_D_cross": 0.7056782861175305,
+       "pair_share_pooled": {
+        "A": 0.18398096748612214,
+        "B": 0.3679619349722443,
+        "C": 0.10467882632831087,
+        "D": 0.2656621728786677,
+        "E": 0.07771609833465504
+       },
+       "pair_share_state_weighted": {
+        "A": 0.18437596699828482,
+        "B": 0.3710198298611857,
+        "C": 0.08979059033825171,
+        "D": 0.27645641010720956,
+        "E": 0.07835720269506821
+       },
+       "pairs": {
+        "A": 232,
+        "B": 464,
+        "C": 132,
+        "D": 335,
+        "E": 98
+       },
+       "pairs_total": 1261,
+       "states": 240,
+       "states_with_E": 56,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         131
+        ],
+        [
+         "ext",
+         "funext",
+         45
+        ],
+        [
+         "intro",
+         "rintro",
+         29
+        ],
+        [
+         "intro",
+         "intros",
+         25
+        ],
+        [
+         "rw",
+         "unfold",
+         23
+        ],
+        [
+         "simp",
+         "unfold",
+         19
+        ],
+        [
+         "rw",
+         "simp_rw",
+         17
+        ],
+        [
+         "obtain",
+         "rcases",
+         17
+        ],
+        [
+         "apply",
+         "right",
+         9
+        ],
+        [
+         "ext",
+         "ext1",
+         8
+        ],
+        [
+         "dsimp",
+         "rw",
+         8
+        ],
+        [
+         "apply",
+         "left",
+         8
+        ],
+        [
+         "cases",
+         "induction",
+         7
+        ],
+        [
+         "intro",
+         "introv",
+         6
+        ],
+        [
+         "cases'",
+         "rcases",
+         6
+        ]
+       ]
+      },
+      "start": {
+       "D": 421,
+       "D_cross": 344,
+       "R_E_project_mean": 0.2272463213869464,
+       "R_pooled": 0.8171021377672208,
+       "R_project_mean": 0.8168031187562438,
+       "baseline_expected_D_cross": 406.522,
+       "baseline_expected_cross_pair_share": 0.694501242456514,
+       "dup_rate_project_mean": 0.8659613823676324,
+       "keep_first_per_group": {
+        "D": 219,
+        "rate_project_mean": 0.44347137237762235
+       },
+       "keep_first_per_name": {
+        "D": 260,
+        "D_cross": 237,
+        "rate_project_mean": 0.5297133855727606
+       },
+       "observed_cross_pair_share": 0.5243166489172879,
+       "observed_over_expected_D_cross": 0.8462026655383965,
+       "pair_share_pooled": {
+        "A": 0.16648917287894924,
+        "B": 0.2243521476748314,
+        "C": 0.08484203052893148,
+        "D": 0.46609868654597086,
+        "E": 0.058217962371317
+       },
+       "pair_share_state_weighted": {
+        "A": 0.18460814776658552,
+        "B": 0.2068201597791342,
+        "C": 0.08979089457773697,
+        "D": 0.4540339534910207,
+        "E": 0.06474684438552257
+       },
+       "pairs": {
+        "A": 469,
+        "B": 632,
+        "C": 239,
+        "D": 1313,
+        "E": 164
+       },
+       "pairs_total": 2817,
+       "states": 487,
+       "states_with_E": 98,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         322
+        ],
+        [
+         "simp",
+         "unfold",
+         159
+        ],
+        [
+         "rw",
+         "unfold",
+         150
+        ],
+        [
+         "intro",
+         "rintro",
+         122
+        ],
+        [
+         "intro",
+         "intros",
+         96
+        ],
+        [
+         "dsimp",
+         "unfold",
+         65
+        ],
+        [
+         "obtain",
+         "rcases",
+         62
+        ],
+        [
+         "rw",
+         "simp_rw",
+         58
+        ],
+        [
+         "dsimp",
+         "rw",
+         57
+        ],
+        [
+         "delta",
+         "unfold",
+         44
+        ],
+        [
+         "cases",
+         "rcases",
+         42
+        ],
+        [
+         "cases'",
+         "rcases",
+         40
+        ],
+        [
+         "cases",
+         "induction",
+         39
+        ],
+        [
+         "intro",
+         "introv",
+         21
+        ],
+        [
+         "delta",
+         "rw",
+         16
+        ]
+       ]
+      }
+     },
+     "reprover_sampling": {
+      "middle": {
+       "D": 93,
+       "D_cross": 42,
+       "R_E_project_mean": 0.16264367816091954,
+       "R_pooled": 0.45161290322580644,
+       "R_project_mean": 0.4281609195402299,
+       "baseline_expected_D_cross": 76.072,
+       "baseline_expected_cross_pair_share": 0.6484931506849315,
+       "dup_rate_project_mean": 0.38578869047619047,
+       "keep_first_per_group": {
+        "D": 10,
+        "rate_project_mean": 0.042224702380952384
+       },
+       "keep_first_per_name": {
+        "D": 14,
+        "D_cross": 10,
+        "rate_project_mean": 0.058407738095238096
+       },
+       "observed_cross_pair_share": 0.3424657534246575,
+       "observed_over_expected_D_cross": 0.5521085287622253,
+       "pair_share_pooled": {
+        "A": 0.1415525114155251,
+        "B": 0.4200913242009132,
+        "C": 0.0958904109589041,
+        "D": 0.2602739726027397,
+        "E": 0.0821917808219178
+       },
+       "pair_share_state_weighted": {
+        "A": 0.08711685823754789,
+        "B": 0.45034482758620686,
+        "C": 0.12183908045977011,
+        "D": 0.22539750957854407,
+        "E": 0.11530172413793104
+       },
+       "pairs": {
+        "A": 31,
+        "B": 92,
+        "C": 21,
+        "D": 57,
+        "E": 18
+       },
+       "pairs_total": 219,
+       "states": 240,
+       "states_with_E": 14,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         21
+        ],
+        [
+         "ext",
+         "funext",
+         9
+        ],
+        [
+         "intro",
+         "rintro",
+         6
+        ],
+        [
+         "obtain",
+         "rcases",
+         6
+        ],
+        [
+         "intro",
+         "intros",
+         4
+        ],
+        [
+         "ext",
+         "ext1",
+         4
+        ],
+        [
+         "ext1",
+         "funext",
+         3
+        ],
+        [
+         "simp",
+         "unfold",
+         3
+        ],
+        [
+         "apply",
+         "left",
+         3
+        ],
+        [
+         "cases",
+         "rcases",
+         3
+        ],
+        [
+         "apply",
+         "refine",
+         2
+        ],
+        [
+         "constructor",
+         "left",
+         2
+        ],
+        [
+         "cases",
+         "obtain",
+         2
+        ],
+        [
+         "intros",
+         "rintro",
+         1
+        ],
+        [
+         "refine",
+         "rw",
+         1
+        ]
+       ]
+      },
+      "start": {
+       "D": 211,
+       "D_cross": 136,
+       "R_E_project_mean": 0.1129723575036075,
+       "R_pooled": 0.6445497630331753,
+       "R_project_mean": 0.6743348665223665,
+       "baseline_expected_D_cross": 181.282,
+       "baseline_expected_cross_pair_share": 0.7036702819956616,
+       "dup_rate_project_mean": 0.43195918664668664,
+       "keep_first_per_group": {
+        "D": 33,
+        "rate_project_mean": 0.06727972548285048
+       },
+       "keep_first_per_name": {
+        "D": 50,
+        "D_cross": 44,
+        "rate_project_mean": 0.1019100690975691
+       },
+       "observed_cross_pair_share": 0.5010845986984815,
+       "observed_over_expected_D_cross": 0.7502123762977019,
+       "pair_share_pooled": {
+        "A": 0.08676789587852494,
+        "B": 0.33405639913232105,
+        "C": 0.07809110629067245,
+        "D": 0.44685466377440347,
+        "E": 0.05422993492407809
+       },
+       "pair_share_state_weighted": {
+        "A": 0.09135933097986669,
+        "B": 0.2719827688019652,
+        "C": 0.07575932314213564,
+        "D": 0.4950223670591974,
+        "E": 0.06587621001683502
+       },
+       "pairs": {
+        "A": 40,
+        "B": 154,
+        "C": 36,
+        "D": 206,
+        "E": 25
+       },
+       "pairs_total": 461,
+       "states": 487,
+       "states_with_E": 20,
+       "top_cross_name_pairs": [
+        [
+         "rw",
+         "simp",
+         31
+        ],
+        [
+         "simp",
+         "unfold",
+         31
+        ],
+        [
+         "intro",
+         "rintro",
+         24
+        ],
+        [
+         "rw",
+         "unfold",
+         22
+        ],
+        [
+         "intro",
+         "intros",
+         19
+        ],
+        [
+         "dsimp",
+         "unfold",
+         15
+        ],
+        [
+         "cases",
+         "rcases",
+         10
+        ],
+        [
+         "delta",
+         "unfold",
+         9
+        ],
+        [
+         "obtain",
+         "rcases",
+         6
+        ],
+        [
+         "simp_rw",
+         "unfold",
+         6
+        ],
+        [
+         "delta",
+         "simp",
+         5
+        ],
+        [
+         "dsimp",
+         "rw",
+         5
+        ],
+        [
+         "rw",
+         "simp_rw",
+         4
+        ],
+        [
+         "delta",
+         "dsimp",
+         4
+        ],
+        [
+         "ext",
+         "funext",
+         3
+        ]
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "script_sha256": "fae9930974bad2440001b4fa4a072975d8a33b9156114d186a0565bf4a1f7454",
+ "seed": 20261202,
+ "state_level_checks": 16362,
+ "stricter_results_sha256": "bb5cf37dbcc5677a2db6bd0a9b3ff8a0b862356480b16868a7c282d902f0bb84",
+ "wording_rule": 4
+}

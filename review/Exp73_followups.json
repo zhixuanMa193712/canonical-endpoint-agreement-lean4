@@ -1,0 +1,429 @@
+{
+  "protocol_version": "experiment73-strict-key-new-states-v1",
+  "push_diverged_within_two_steps": {
+    "by_origin": {
+      "idle": [
+        3,
+        292
+      ],
+      "numbering": [
+        0,
+        8
+      ]
+    },
+    "diverged": 3,
+    "items": 300
+  },
+  "record_sha256": "fb94532f4234c5be535b12f044487919ec9e229873be68d9c3186991ba569eb7",
+  "studies": {
+    "push1": {
+      "cells": {
+        "strict": {
+          "by_origin": {
+            "idle": [
+              47,
+              292
+            ],
+            "numbering": [
+              1,
+              8
+            ]
+          },
+          "failing": 48,
+          "failing_with_idle": 48,
+          "heads": [
+            [
+              "revert",
+              370
+            ],
+            [
+              "clear",
+              63
+            ],
+            [
+              "norm_num",
+              41
+            ],
+            [
+              "ring",
+              15
+            ],
+            [
+              "ring_nf",
+              15
+            ],
+            [
+              "simp",
+              12
+            ],
+            [
+              "simp_all",
+              8
+            ],
+            [
+              "ext",
+              7
+            ],
+            [
+              "constructor",
+              4
+            ],
+            [
+              "native_decide",
+              4
+            ]
+          ],
+          "items": 300,
+          "wilson_95": [
+            0.1228535455840995,
+            0.20574367484859174
+          ]
+        },
+        "text": {
+          "by_origin": {
+            "idle": [
+              0,
+              292
+            ],
+            "numbering": [
+              0,
+              8
+            ]
+          },
+          "failing": 0,
+          "failing_with_idle": 23,
+          "heads": [],
+          "items": 300,
+          "wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ]
+        },
+        "text69": {
+          "by_origin": {
+            "idle": [
+              0,
+              292
+            ],
+            "numbering": [
+              7,
+              8
+            ]
+          },
+          "failing": 7,
+          "failing_with_idle": 30,
+          "heads": [
+            [
+              "revert",
+              8
+            ],
+            [
+              "simp",
+              6
+            ],
+            [
+              "constructor",
+              6
+            ],
+            [
+              "clear",
+              6
+            ],
+            [
+              "simp_all",
+              5
+            ],
+            [
+              "norm_num",
+              4
+            ],
+            [
+              "ring",
+              3
+            ],
+            [
+              "ring_nf",
+              3
+            ],
+            [
+              "aesop",
+              2
+            ],
+            [
+              "aesop?",
+              2
+            ]
+          ],
+          "items": 300,
+          "wilson_95": [
+            0.011347660299125234,
+            0.04737197226827532
+          ]
+        }
+      },
+      "file_sha256": "58442840905e9d6fa0ad8ed287b2b798dd179b817b0154847b56d8b7b630faec",
+      "items": 300,
+      "status": {
+        "run": 300
+      }
+    },
+    "push2": {
+      "cells": {
+        "strict": {
+          "by_origin": {
+            "idle": [
+              162,
+              978
+            ],
+            "numbering": [
+              1,
+              28
+            ]
+          },
+          "failing": 163,
+          "failing_with_idle": 163,
+          "heads": [
+            [
+              "revert",
+              1033
+            ],
+            [
+              "norm_num",
+              144
+            ],
+            [
+              "clear",
+              118
+            ],
+            [
+              "ring",
+              69
+            ],
+            [
+              "ring_nf",
+              69
+            ],
+            [
+              "simp",
+              62
+            ],
+            [
+              "simp_all",
+              57
+            ],
+            [
+              "aesop",
+              49
+            ],
+            [
+              "aesop?",
+              49
+            ],
+            [
+              "solve_by_elim",
+              12
+            ]
+          ],
+          "items": 1006,
+          "wilson_95": [
+            0.140550726420352,
+            0.1860762464966514
+          ]
+        },
+        "text": {
+          "by_origin": {
+            "idle": [
+              3,
+              978
+            ],
+            "numbering": [
+              0,
+              28
+            ]
+          },
+          "failing": 3,
+          "failing_with_idle": 69,
+          "heads": [
+            [
+              "ext",
+              3
+            ]
+          ],
+          "items": 1006,
+          "wilson_95": [
+            0.001014692661354801,
+            0.008730855746003227
+          ]
+        },
+        "text69": {
+          "by_origin": {
+            "idle": [
+              3,
+              978
+            ],
+            "numbering": [
+              20,
+              28
+            ]
+          },
+          "failing": 23,
+          "failing_with_idle": 89,
+          "heads": [
+            [
+              "revert",
+              24
+            ],
+            [
+              "norm_num",
+              11
+            ],
+            [
+              "aesop",
+              10
+            ],
+            [
+              "aesop?",
+              10
+            ],
+            [
+              "constructor",
+              9
+            ],
+            [
+              "clear",
+              9
+            ],
+            [
+              "simp",
+              8
+            ],
+            [
+              "simp_all",
+              7
+            ],
+            [
+              "ring",
+              7
+            ],
+            [
+              "ring_nf",
+              7
+            ]
+          ],
+          "items": 1006,
+          "wilson_95": [
+            0.015282297756101293,
+            0.03407342871496241
+          ]
+        }
+      },
+      "file_sha256": "12bb8cc1f504db169b95c4f143d42b4e3a0434e4cf7876ec436a690cc3e42deb",
+      "items": 1006,
+      "status": {
+        "run": 1006
+      }
+    },
+    "twostep": {
+      "cells": {
+        "strict": {
+          "by_origin": {
+            "strict_pair": [
+              3,
+              299
+            ]
+          },
+          "failing": 3,
+          "failing_with_idle": 3,
+          "heads": [
+            [
+              "aesop",
+              2
+            ],
+            [
+              "aesop?",
+              2
+            ],
+            [
+              "simp",
+              1
+            ],
+            [
+              "simp_all",
+              1
+            ],
+            [
+              "norm_num",
+              1
+            ]
+          ],
+          "items": 299,
+          "wilson_95": [
+            0.003418031060506071,
+            0.029079034760726288
+          ]
+        },
+        "struct": {
+          "by_origin": {
+            "strict_pair": [
+              1,
+              299
+            ]
+          },
+          "failing": 1,
+          "failing_with_idle": 3,
+          "heads": [
+            [
+              "simp",
+              1
+            ],
+            [
+              "simp_all",
+              1
+            ],
+            [
+              "norm_num",
+              1
+            ]
+          ],
+          "items": 299,
+          "wilson_95": [
+            0.0005906272913373152,
+            0.018698207346567155
+          ]
+        },
+        "text": {
+          "by_origin": {
+            "strict_pair": [
+              2,
+              299
+            ]
+          },
+          "failing": 2,
+          "failing_with_idle": 3,
+          "heads": [
+            [
+              "aesop",
+              2
+            ],
+            [
+              "aesop?",
+              2
+            ]
+          ],
+          "items": 299,
+          "wilson_95": [
+            0.001836275671666143,
+            0.024056674557902266
+          ]
+        }
+      },
+      "file_sha256": "543951e5724f1060d4db241fbc7a77997027206ad13972aeb66b31eeb491bf30",
+      "items": 300,
+      "status": {
+        "prefix_failed": 1,
+        "run": 299
+      }
+    }
+  },
+  "version": 1
+}

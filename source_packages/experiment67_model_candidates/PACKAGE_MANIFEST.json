@@ -1,0 +1,117 @@
+{
+  "package": "experiment67_model_candidates",
+  "protocol_version": "experiment67-model-candidates-v1",
+  "revision": "2026-11-06 second release, revision 4: the freeze reviews flagged fix1 rows and accepts only heartbeat-message differences with identical outcomes; smaller BFS-Prover sub-batches; isolated environment; measurement program version 2",
+  "files": [
+    {
+      "path": "Experiment65StrictWorker.lean",
+      "bytes": 33231,
+      "sha256": "0412ad1a87c8cf5a3ef5fd7936e866fab3a82b089e1ecdb7b0baf65592e67c76"
+    },
+    {
+      "path": "README_SERVER.md",
+      "bytes": 11113,
+      "sha256": "7c8ac087e6eb7f1171e0174b4339ddee35ef891b65b2d611352bd0ca3afcb99a"
+    },
+    {
+      "path": "analyze_exp67.py",
+      "bytes": 22267,
+      "sha256": "c6399c4732442bfe93e3225bbf466765f8e45a4923fca291647a148332036eb4"
+    },
+    {
+      "path": "audit_exp67.py",
+      "bytes": 10139,
+      "sha256": "4f8e44a329be435452227aeca0df90dc92b3219340326f1921ae3ee501aeb8ae"
+    },
+    {
+      "path": "build_exp67_candidates.py",
+      "bytes": 4568,
+      "sha256": "e8c9ab0edbc161d5500ebc33e65239d4e2de91a368e4e4ec8fc9df9f690bcbb4"
+    },
+    {
+      "path": "build_exp67_inputs.py",
+      "bytes": 7317,
+      "sha256": "be04b818fbeace331d328822f74080a8777ddb17a02b21af81471862a822a713"
+    },
+    {
+      "path": "experiment67_protocol.py",
+      "bytes": 20519,
+      "sha256": "80b42594572bacad45604ccf61cf0770400e794375b074bf0fac81f9288e2048"
+    },
+    {
+      "path": "experiment67_worker.py",
+      "bytes": 14377,
+      "sha256": "9054602fc923bcaf041574220f4c67d633419305ce3f74ea15a7e3a851537873"
+    },
+    {
+      "path": "export_exp67.py",
+      "bytes": 2953,
+      "sha256": "70fe468ea6c6e14a087d2412db075c4588e771d6c00fd0d6fdca737e7ddc2407"
+    },
+    {
+      "path": "freeze_exp67.py",
+      "bytes": 17901,
+      "sha256": "82bc982169257d8a22958c3a2f6a8b011659a31372d314ad58a4cd6725e9b187"
+    },
+    {
+      "path": "freeze_exp67_generation.py",
+      "bytes": 3412,
+      "sha256": "fad5b71f73233ca4a66a09faf4be1a0b1d2e50e9c6329019b4a3bd933cf3dee7"
+    },
+    {
+      "path": "generate_exp67.py",
+      "bytes": 17620,
+      "sha256": "626798d2ef95886c770461e3f201fd1cfec1f839e42031c2bef53f8688855c5b"
+    },
+    {
+      "path": "preflight_exp67.py",
+      "bytes": 10634,
+      "sha256": "ba2efa28873be5a9e4d524acc0721b44d0b9a63b676511942c43214a13485773"
+    },
+    {
+      "path": "run_exp67.py",
+      "bytes": 10180,
+      "sha256": "5b6e083f8463e79332a69df2576703d40fd8b57bdbe69c3ca0687748f9e65ba4"
+    },
+    {
+      "path": "run_exp67_server_safe.sh",
+      "bytes": 977,
+      "sha256": "f50a316c0073f3f849359ad040cb8855415e1b906c0557db0bdf0559c56ab150"
+    },
+    {
+      "path": "tests/KernelCases.lean",
+      "bytes": 2024,
+      "sha256": "707ac7bc0c28f298bdbda05fca19c59f09510f61783c0003f0c483ff0589f2fb"
+    },
+    {
+      "path": "tests/StrictCases.lean",
+      "bytes": 1091,
+      "sha256": "972a0a90caf00dbb0d98f34e5ea3bcaf94af9847eca796b5bbbfa316d767c320"
+    },
+    {
+      "path": "tests/kernel_cases_expected.json",
+      "bytes": 5932,
+      "sha256": "f6cc6fc869736e6745ae5c857e2904a380a497a365c71dc6255d1db4868b2b22"
+    },
+    {
+      "path": "tests/lean-toolchain",
+      "bytes": 25,
+      "sha256": "d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb"
+    },
+    {
+      "path": "tests/strict_cases_expected.json",
+      "bytes": 3837,
+      "sha256": "4ea2387e3380b46c387fcee78f8306fa8ccab722f180225084e7aed76b1bad3b"
+    },
+    {
+      "path": "tests/test_exp67_static.py",
+      "bytes": 8069,
+      "sha256": "115d07b3a58bf1bbc97cedaa2d2afd64669c465ee25bef810002f69ef051d2ec"
+    },
+    {
+      "path": "verify_exp67_checkouts.py",
+      "bytes": 6400,
+      "sha256": "d812c0500db9b619f2beb1096e0a41dc951658aeaed1835b8bb772786d98edee"
+    }
+  ]
+}

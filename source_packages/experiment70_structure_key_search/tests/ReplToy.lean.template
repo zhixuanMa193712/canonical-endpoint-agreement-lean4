@@ -1,0 +1,7 @@
+import Lean4Repl
+import Exp70Repl
+
+set_option maxHeartbeats 0 in
+theorem exp70_toy (p q : Prop) (hq : q) : p → p ∧ q ∧ (2 : Nat) + 2 = 4 := by
+  REPL_TACTIC
+  sorry

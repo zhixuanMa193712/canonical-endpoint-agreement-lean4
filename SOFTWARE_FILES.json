@@ -2,6 +2,16 @@
   "path_base": "companion github/ source snapshot",
   "files": [
     {
+      "path": "REVIEWER_GUIDE.html",
+      "sha256": "e948b1034f818a9ca27754eeaef26dd83ce34a678ff296ee9ef0ed1298d8ccbf",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "corrected_inputs.py",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force.",
+      "sha256": "596664fca61f51f568b52d86544172f8a2bad7b5b8de7f1571e39cff2e7bea59"
+    },
+    {
       "path": "experiment51_external_repository_replication/experiment51_protocol.py",
       "sha256": "6c8ded7b453d3f5bfe75fc916d9c990368f54b20e81e4d54915376d20a88655f",
       "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
@@ -29,6 +39,71 @@
     {
       "path": "figures_20261016/make_figures_journal.py",
       "sha256": "7ae016d7f48301fa61e33f2c58724c8b8e3c5401b091944025df06ef59fb9c04",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "figures_20261214/Fig1.tex",
+      "sha256": "7d92004d008f39088a4c5d32e34ed336444106c615b9b509b0c5b73cc37ba3da",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/Ancestor.lean",
+      "sha256": "23e6448b228285a38bdbd2b8a0ee7a2789bbd0bf68526d3a83102f1818bda32b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/AncestorChecks.lean",
+      "sha256": "513e8033a1f9b2be910dedce9483764583babeb8d49848af60ac60dce2670664",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/AncestorChoice.lean",
+      "sha256": "6e0d5cd1bfa0dbd9272c646a975141cb6d6c9323a65fabcb8c2046827b773ef6",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/Checks.lean",
+      "sha256": "a8bcdbaf222c0d7043b068d540ca26758f738a0815fd331e83984f7bb7a0a77b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/Corollary.lean",
+      "sha256": "e4965f121ac309e87a4b122b0f9cf4f97fc818021f8eb4a0d3e705b7133a518f",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/ExtraChecks.lean",
+      "sha256": "d8726cf1e8efd9682b8656feaeb11cc38d37f2abf7c6afb625b53f400b0e1b29",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/RepresentativeExamples.lean",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force.",
+      "sha256": "faf0b4549bea7425fad10ad3ff06bd69374cad2fddf0ae35dfbc6bb608b0c759"
+    },
+    {
+      "path": "formalization/SuccessorClasses.lean",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force.",
+      "sha256": "31aba2fd9a71192060af0563b89268da173e2a0457a2cc0354c98b5bb346bf7f"
+    },
+    {
+      "path": "formalization/Theorem1.lean",
+      "sha256": "e6b3d045306ed7d7639b530d63d10c4e5ac2995171f8e71f928c2610c646d3e5",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/Weaker.lean",
+      "sha256": "fa731145851d5cc467d5d727595c889462803cbfea43130ac31738ae3eef7920",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/lakefile.toml",
+      "sha256": "cc04f2bbf78e965f761e517444753e4d63cf04496b513d8a061e34f6502b9bf7",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "formalization/verify.sh",
+      "sha256": "dfbf5716bcd7176b9c5bf10099551b90f2f7fb9f5735b6bb2de239e69cfa538d",
       "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
     },
     {
@@ -699,6 +774,41 @@
     {
       "path": "portable_audit/portable_audit.py",
       "sha256": "08e1d7f7d94ba0a0b5c93a6c1d14d631606cb4ae54111f343cb51b0f68d576e5",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "posthoc/exp69_clustered_posthoc.py",
+      "sha256": "27798f20944fad7182ab6d2d858272658c12624ae642650fbfeca7fda72e7843",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "posthoc/exp69_posthoc_classification.py",
+      "sha256": "6997a87c448af0b6355bd811baab8636e9e01df05fb1b825065278fa912af2be",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "posthoc/posthoc_neural_procedure.py",
+      "sha256": "fae9930974bad2440001b4fa4a072975d8a33b9156114d186a0565bf4a1f7454",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "posthoc/posthoc_stricter_frequency.py",
+      "sha256": "cd3eb740c7477b3474c623de500e9e33c2d829c403a07e8098bc1dfd626f6b54",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "posthoc/random_lists_posthoc.py",
+      "sha256": "b51601c5775d9e0303cf12e3a4c8fdf431ec2401fdf46231e91337da1f18158d",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "posthoc/reduce_rows_posthoc.py",
+      "sha256": "4509d037715a6bd2d96a8814cb5a33ee6dcfe696be582dd256cef62eda565f67",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "posthoc/reproduce.py",
+      "sha256": "0cd72dc91f212699a24702db70a4110a85095d39844c2131b0b3bbeb04cc5d59",
       "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
     },
     {
@@ -1724,6 +1834,1086 @@
     {
       "path": "source_packages/experiment64_strict_v427_external_replication/test_experiment64.py",
       "sha256": "1ba6a9dc33fed1d3ddbcc92579821cc46df86f350caede71b859ac2f2f6c35ba",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/Experiment65StrictWorker.lean",
+      "sha256": "0412ad1a87c8cf5a3ef5fd7936e866fab3a82b089e1ecdb7b0baf65592e67c76",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/analyze_exp65.py",
+      "sha256": "a5107cc41afd8c0cf7c24b973466c20859bc58371aaae9ef828e7efccf11bd42",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/audit_exp65.py",
+      "sha256": "5943f4426b656074112551e87d22a04a0812c4921a647f9fafb01ca217b879ba",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/build_exp65_frame.py",
+      "sha256": "7712d8baa3a072f5906a0578edeeb06775a7cbe7e4b5b25dc97e8929ad23e1c9",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/compare_exp65_reference.py",
+      "sha256": "144867b0f54839e6583f56cbaa5be8a34b4d2297dd9c6f6c6fea0696b7e2ff86",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/compare_fix1.py",
+      "sha256": "212fc2db1e9ea5a79a7824ae952cabf6b9d80eb0ae247d46842e7c028dbb23e0",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/experiment65_protocol.py",
+      "sha256": "cd641e56145f705da656e88dfc4a26258a443073b65b9346739d6ff606fd564e",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/experiment65_worker.py",
+      "sha256": "5b70efeadd2a7d8ac7cb986f6668d681759dd05437f77f36ae770cd9e16569a8",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/export_exp65.py",
+      "sha256": "f6bdaec71883807c6f1ce776374e03e7ef4a129a93e24b20dd56d376a983009e",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/freeze_exp65.py",
+      "sha256": "2534eb7fc2f310b55c204b8b9276258d759d2c4804ec40284136c3d84aa34b78",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/make_fix1_root.py",
+      "sha256": "7f0b27eaf02f68d1904a96b346c2f5bb2ea757bd73eedf7b7aa3d159f1e16c10",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/preflight_exp65.py",
+      "sha256": "b470923f4e8c87d4124efcc4dc6f6a423b8138f113fbcb279a14136fa51b60b6",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/prepare_exp65_checkouts.py",
+      "sha256": "e5e045ddeb8e77fc7b1cf83db4ed46028888602c9588e151658a54843ac91f92",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/run_exp65.py",
+      "sha256": "10c3831499112656d6b3bcf66c49e6285a0bf66051f52af5ce3ace6436865f0a",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/run_exp65_server_safe.sh",
+      "sha256": "7dcfbd56e7f9b27c81dc48e9ef0d8e5261b063591faffdd339fa389f6581a0ae",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/tests/KernelCases.lean",
+      "sha256": "707ac7bc0c28f298bdbda05fca19c59f09510f61783c0003f0c483ff0589f2fb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/tests/StrictCases.lean",
+      "sha256": "972a0a90caf00dbb0d98f34e5ea3bcaf94af9847eca796b5bbbfa316d767c320",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment65_strict_reexecution_fix1/tests/test_exp65_static.py",
+      "sha256": "e51a840c7d805e2f10fd4dabd1bd6fcc0a49bd1dd6b5354e73bb593e7803c6a9",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/Experiment65StrictWorker.lean",
+      "sha256": "0412ad1a87c8cf5a3ef5fd7936e866fab3a82b089e1ecdb7b0baf65592e67c76",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/Experiment66EnumerateWorker.lean",
+      "sha256": "3605e7185047ccfdf730b04db41bbf77cc1ba358fb52d264d55d338b83012cc7",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/analyze_exp66.py",
+      "sha256": "54bbf70b4709f3d29fa9511ee39b39770d9a5b7bdb6ce63ce3c894bbd22662e1",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/audit_exp66.py",
+      "sha256": "713e2398f421aab89a5efcbb3047d929d244c3db83cc2540091fe73fcb801648",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/build_exp66_pool.py",
+      "sha256": "00d693e660109afe5df93373c893426bdce6ec1da9a48b46d835a3a79325c105",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/compare_fix1.py",
+      "sha256": "753f4391d86b2fd89f2aac8bccd812c7fd484956fdfaf0fb7560e8014886e886",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/enumerate_exp66.py",
+      "sha256": "db8b36b2a482837a1ad5dbda5c436d45ea8b3e2416506ab6b7ced2e24b329a7b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/experiment66_protocol.py",
+      "sha256": "c506fa9d4bc00755207a84d6d063e39e212e8da9fab46d0f57b9bb076b2d2662",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/experiment66_worker.py",
+      "sha256": "28dd08778d70b981bb0ca460ae3c7c358313a6103120042594dc9d47d7d95cf0",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/export_exp66.py",
+      "sha256": "f8468407cc4277c1381580ae30866f9b8c1252db72d7390f0ddb5859c932ff3a",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/freeze_exp66.py",
+      "sha256": "5dfe537758c4b98496e1deaa8efd1e9f476249f0cb131861a95b19efce8019f5",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/make_fix1_root.py",
+      "sha256": "72d003283d8081dfe273ae0cf84d7a03cc0b57460d96c945300b2cf4f8dee6a6",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/preflight_exp66.py",
+      "sha256": "6fa5bc0c0b66b605542b2a441775f4a221ab73a7231c7cfe10f5ae597be1ac61",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/qualify_exp66.py",
+      "sha256": "2bb3e152e890c055d3763c8e771d3565b170b644ff02fad99d831cb5e0a5b5c0",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/run_exp66.py",
+      "sha256": "4e7620edf795f24678d7546d005d680f300bb70d013d3119b69c82d9c7e61882",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/run_exp66_server_safe.sh",
+      "sha256": "e6c61ef60cd47f4ceda6902661b1b7f3fa2bb425316e2ae9778c64f4806c426b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/tests/IntermediateCases.lean",
+      "sha256": "24b726be0d53ca966ef31f442c8e29ec4dc2de8ee8023a00443c6833315861de",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/tests/KernelCases.lean",
+      "sha256": "707ac7bc0c28f298bdbda05fca19c59f09510f61783c0003f0c483ff0589f2fb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/tests/StrictCases.lean",
+      "sha256": "972a0a90caf00dbb0d98f34e5ea3bcaf94af9847eca796b5bbbfa316d767c320",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/tests/test_exp66_static.py",
+      "sha256": "be4e8ff9209b880e748e4a0db3e94dd828a5285d18066f8693af6247b2fba265",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment66_intermediate_roots_fix1/verify_exp66_checkouts.py",
+      "sha256": "e3185714dce99a14df0abe7ea1186d7356138a73db5b70b856a62dc4f5f6e205",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/Experiment65StrictWorker.lean",
+      "sha256": "0412ad1a87c8cf5a3ef5fd7936e866fab3a82b089e1ecdb7b0baf65592e67c76",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/analyze_exp67.py",
+      "sha256": "c6399c4732442bfe93e3225bbf466765f8e45a4923fca291647a148332036eb4",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/audit_exp67.py",
+      "sha256": "4f8e44a329be435452227aeca0df90dc92b3219340326f1921ae3ee501aeb8ae",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/build_exp67_candidates.py",
+      "sha256": "e8c9ab0edbc161d5500ebc33e65239d4e2de91a368e4e4ec8fc9df9f690bcbb4",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/build_exp67_inputs.py",
+      "sha256": "be04b818fbeace331d328822f74080a8777ddb17a02b21af81471862a822a713",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/experiment67_protocol.py",
+      "sha256": "80b42594572bacad45604ccf61cf0770400e794375b074bf0fac81f9288e2048",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/experiment67_worker.py",
+      "sha256": "9054602fc923bcaf041574220f4c67d633419305ce3f74ea15a7e3a851537873",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/export_exp67.py",
+      "sha256": "70fe468ea6c6e14a087d2412db075c4588e771d6c00fd0d6fdca737e7ddc2407",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/freeze_exp67.py",
+      "sha256": "82bc982169257d8a22958c3a2f6a8b011659a31372d314ad58a4cd6725e9b187",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/freeze_exp67_generation.py",
+      "sha256": "fad5b71f73233ca4a66a09faf4be1a0b1d2e50e9c6329019b4a3bd933cf3dee7",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/generate_exp67.py",
+      "sha256": "626798d2ef95886c770461e3f201fd1cfec1f839e42031c2bef53f8688855c5b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/preflight_exp67.py",
+      "sha256": "ba2efa28873be5a9e4d524acc0721b44d0b9a63b676511942c43214a13485773",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/run_exp67.py",
+      "sha256": "5b6e083f8463e79332a69df2576703d40fd8b57bdbe69c3ca0687748f9e65ba4",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/run_exp67_server_safe.sh",
+      "sha256": "f50a316c0073f3f849359ad040cb8855415e1b906c0557db0bdf0559c56ab150",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/tests/KernelCases.lean",
+      "sha256": "707ac7bc0c28f298bdbda05fca19c59f09510f61783c0003f0c483ff0589f2fb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/tests/StrictCases.lean",
+      "sha256": "972a0a90caf00dbb0d98f34e5ea3bcaf94af9847eca796b5bbbfa316d767c320",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/tests/test_exp67_static.py",
+      "sha256": "115d07b3a58bf1bbc97cedaa2d2afd64669c465ee25bef810002f69ef051d2ec",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment67_model_candidates/verify_exp67_checkouts.py",
+      "sha256": "d812c0500db9b619f2beb1096e0a41dc951658aeaed1835b8bb772786d98edee",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/analyze_exp68.py",
+      "sha256": "b9b019bb147916483af3240f7dfde4fe246753031e6ffb582e26b07aac0dfde6",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/audit_exp68.py",
+      "sha256": "ddd7720e13f12adfbb6433738fd3782961ad0707e7807ea59630425138b774d4",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/build_exp68_targets.py",
+      "sha256": "b3bbd7c2fabf28b78d28644b602cc57590213a5785317cfc830c531b71904dc7",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/experiment68_dojo.py",
+      "sha256": "79669f6f8f2f2fe1bd5e04fc90f6f23b9018f00d6155cbebddc1035bd00def3c",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/experiment68_policy_worker.py",
+      "sha256": "e3316ee9d1e38c835fd9191539207e661759e17f23d0f10e411f6bd5e0775123",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/experiment68_protocol.py",
+      "sha256": "ee9c934e33c64088686c86687411915dce6f75b46a9a1d3f0891ba82dc7e7d77",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/experiment68_qualification_worker.py",
+      "sha256": "0649a4960298b09587edc761b177b1b21af0426de326ff0d724195a144952c08",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/experiment68_source.py",
+      "sha256": "53b9e5d71460a99fc230fb2b7350b9ca4e8d06440f5b4fa999ed7e383025e7da",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/export_exp68.py",
+      "sha256": "1ec4c94fc13c13e7d72afddd87d3a809cf3336b4b15dc852b761e8d241486b79",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/freeze_exp68.py",
+      "sha256": "96325557bfcbbc733abf9224ec5eb92869ad61a53ab2956146be5123ce2725a9",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/recompile_exp68.py",
+      "sha256": "13de27d1a38a8bcd5c327b90d8944e5bd26b0570ba1b4855abf60c3d57742227",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/requalify_exp68.py",
+      "sha256": "2411afe85a269a5efb80ed79cc74243702727ac1aae8fd1d82c1cbc7fa1c3522",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/run_exp68.py",
+      "sha256": "1853f2efd3cad1d781b0914d56cb70517f6ff1aa5d9faeec512de9565f83a8c3",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/run_exp68_server_safe.sh",
+      "sha256": "2606c245424461938942d267992f65d30228d0499b8bfacbc6ac4201fcf86f9b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/tests/fake_pipeline/bin/lake",
+      "sha256": "0e3c417afac5021ad09f5edca98440b61a0af3ebe22bd3ea592e4b12ba6742d6",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/tests/fake_pipeline/harness.py",
+      "sha256": "bbb6e4ad889a3159fe939914843eca6c49e830e56b69e102807670d39b324a83",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/tests/fake_pipeline/lib/fakesem.py",
+      "sha256": "7ba9d0489053d75ab69be13e10a94aa2b7fe980acd3f3ad344be3e35cf1ac761",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/tests/fake_pipeline/lib/lean_dojo/__init__.py",
+      "sha256": "fecec7ea286c51dd543c7920c6a75dfcaf85b04eca3f99cc2e2a33f57e492093",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/tests/fake_pipeline/lib/lean_dojo/interaction/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/tests/fake_pipeline/lib/lean_dojo/interaction/dojo.py",
+      "sha256": "54df5c4cedc73931eda35b75c73403e8564270a2becbeda7ffca2fcbf6481579",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment68_search_policies/tests/test_exp68_static.py",
+      "sha256": "8d559c0bff1b94b5e02c78b1044c9787995c103c78581349615afa09a9e9da86",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/Experiment69ContinuationWorker.lean",
+      "sha256": "2be565b10fdfd06b9c217c848354726bcc33d18ee6a1bea961c66b62eb0453cc",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/analyze_exp69.py",
+      "sha256": "e4786790b1c04faa7f09242a10def65b45c99de1653994948e2003ac4b10238b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/audit_exp69.py",
+      "sha256": "8ff65ffbe7eebc4c71a0724eae8c8eb9f255e984b12cc6ca9353cfa367e759da",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/build_exp69_frame.py",
+      "sha256": "2c9fa8e4039044b7120a50f09630d2f677747de809a20873617fef43601c2a4e",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/confirm_exp69.py",
+      "sha256": "c993e434caff68b48bb2a97d0f97e29ff657502570cf21834ac9b8f7df3e9368",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/experiment69_protocol.py",
+      "sha256": "b908c84a05d9ffb7077a2aaf30e28a5e60496b04ee51d4aca1a9d20c87aad549",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/experiment69_runner.py",
+      "sha256": "008a763b7816e0010ae11837bc8479ca6a05e479df6d9a854c9a0ed2a8a5cc82",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/experiment69_worker.py",
+      "sha256": "2e350a1cbc014927a3ba51befc4c0bb4bae6944e40a0643262366515ea7d1674",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/export_exp69.py",
+      "sha256": "d8d4ba9a3b11d5c188f7f8d21b89e3d8cba6c322f7f01423202b129bab470cf8",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/freeze_exp69.py",
+      "sha256": "c9f6139c6d284065414ea447bda193160179ab55543871b6d2dceb49c35df71b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/generate_exp69.py",
+      "sha256": "335f399fe0ea1e184db30647466f312d020fe6d6c2807aaf4febcd95ae0f8fcb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/replay_exp69.py",
+      "sha256": "ea6c5fdf2b034e84307fb13b6f038f3b53d64325afe2642ad1e049f3bd1870bb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/run_exp69.py",
+      "sha256": "2a2bc952cdfea221c708c43273b9706be2c17f83e7e74ae24f2add2d95183069",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/run_exp69_server_safe.sh",
+      "sha256": "2aaef71411ce83b4e027fadfd7fe49d8418e1a1c15e6fc59c1ab869a3433e814",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/tests/ContinuationCases.lean",
+      "sha256": "3032cba72c4a496b0b6e626848d44afeafb212166aae353689a9de96a4beca7c",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/tests/pipeline_test.py",
+      "sha256": "9043c425c08f146abff0e07a29ea89d3dc95d8fe66e6602abcc51fbe4b08e708",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/tests/run_continuation_cases.py",
+      "sha256": "3d697ae7268e7e0d68d03d3e5b80988b2a96fb4d38643b76a7b4c911a23ba46a",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment69_key_continuation_fix1/tests/test_exp69_static.py",
+      "sha256": "9cde7543f065bacebd2d53d20b11ac9261d12b7e181c9d75c1464613528621fb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/analyze_exp70.py",
+      "sha256": "f335d5dcc69ffccbb434ee575efb2c91410f96b9dc7529d9bed4b4b04a907b70",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/audit_exp70.py",
+      "sha256": "efca5b0bfc9de9150cdd51a6715c7298feb8b7b04eeae9c9979d2518c2846151",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/build_exp70_frame.py",
+      "sha256": "77737f8264128c21f47f5c54e73196ac2a59d98a09b94bffdf62ceae27f209f0",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/build_exp70_repl.py",
+      "sha256": "c09709f1e5b74f66f3fcd85ebc878f9c8e34d1c16bc5d0795a4162ca1702dd53",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/experiment70_dojo.py",
+      "sha256": "bc295e0d45f36888438765012a84284b51c5af788b2d2ed34c81b980cec082c7",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/experiment70_policy_worker.py",
+      "sha256": "9b40b54b970f39c0dc7644198fbf9d6a6c50bc93d2f9e9cbcfe0dc48cf8019b6",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/experiment70_protocol.py",
+      "sha256": "5d5cb479e78f4dba3fad6ed535a1ae9771f496fcb0f27d9f1e3c3b5b5fe80abe",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/experiment70_repl_patch.py",
+      "sha256": "3c950d40890d9bb7c2477e5d8abc0d8ebf54afdd64c9b7ddc25884190c76d2f6",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/experiment70_source.py",
+      "sha256": "53b9e5d71460a99fc230fb2b7350b9ca4e8d06440f5b4fa999ed7e383025e7da",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/export_exp70.py",
+      "sha256": "4001b588f2bcfe3e80d76844d06e94d3ff76f1a8f12e7884acd798df65512375",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/freeze_exp70.py",
+      "sha256": "3e2afc2a625c1e6fb9cd7bd4b38253d93581370d77b59801683e4ecd33306dd9",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/lean/Exp70Structure.lean",
+      "sha256": "013af83a53231f5c318ff7952a1320df5452700e5d39be62c45373c7e3dda2d7",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/recompile_exp70.py",
+      "sha256": "2a55858b578953c1bb51cf78edae6abb0b116acd87eb7e51acb200a3153107cb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/run_exp70.py",
+      "sha256": "624d24f47f5471891940093bd35b0a3f62df2adfd1cf6a1973f47f0a0152b9ca",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/run_exp70_server_safe.sh",
+      "sha256": "611529e90d21e661f828dd76bf7059d22a0b20185ab3db779f5966709bfcb48e",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/ReplLimits.lean.template",
+      "sha256": "2e263950d535f3d1da3b4b234fd7b603765dfe689832f954e54282f123ab09ee",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/ReplToy.lean.template",
+      "sha256": "e828d6ba33ef740dec42967929cba77f39cbf367ddec7c632e7a7e759b9ce26c",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/StructureCases.lean",
+      "sha256": "e4cf63197709a1bf2ef7af3cb8625a23405a7db4b6522ee506ab0770090b7494",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/fake_pipeline/bin/lake",
+      "sha256": "de95e35d20a3ef347c7441d5191167b4c2caa19013124e76a36093965f9c3312",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/fake_pipeline/harness.py",
+      "sha256": "4ddda4fcd4a68171a17fce5198f5c0964cfc0202a1ab22ff7c6adf4b44383437",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/fake_pipeline/lib/fakesem.py",
+      "sha256": "217bcbfce7fc4ea240f7c01f026b48d535e84abb49cd57f3781ceb1d0b3974a9",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/fake_pipeline/lib/lean_dojo/__init__.py",
+      "sha256": "fecec7ea286c51dd543c7920c6a75dfcaf85b04eca3f99cc2e2a33f57e492093",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/fake_pipeline/lib/lean_dojo/interaction/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/fake_pipeline/lib/lean_dojo/interaction/dojo.py",
+      "sha256": "be77a827a69457f47d831b096443806da1c6978d227c31924d5fa038d7b75863",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment70_structure_key_search/tests/test_exp70_static.py",
+      "sha256": "9893c568fd586793635448a4a9be03f8eb40e54e9aeb957d6e0d29b01b7d80b1",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/analyze_exp71.py",
+      "sha256": "4b0cdf3a92871b2f4e985264548c67a8ebbdae67d1b10383a980f65db93f7938",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/audit_exp71.py",
+      "sha256": "96005a74aa61449ae4103504543ed3f3643cc7f086fad48aecf45cec42430711",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/build_exp71_frame.py",
+      "sha256": "8f0cea99392a12306e346c0134f346eddbbd318f0e45fe6b45f67799de4153ea",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/experiment71_dojo.py",
+      "sha256": "e58772644654211f175680e880ece01622ca71f1fc06e5a3b5cad7f56b2efef1",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/experiment71_policy_worker.py",
+      "sha256": "b68f4b0f0663dd89b7a4a76ea3821728137dadf3567c9e5d0a37233363ab87bd",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/experiment71_protocol.py",
+      "sha256": "679f82cf2c783beccf04ecdf1a91b33acc3cbf68a117ae13ca7a46df1b4e5a56",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/experiment71_requalify_worker.py",
+      "sha256": "db65d5086ef47411ef098b565ba109bed61f30d126e09b98804d82d613d3b645",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/experiment71_source.py",
+      "sha256": "53b9e5d71460a99fc230fb2b7350b9ca4e8d06440f5b4fa999ed7e383025e7da",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/export_exp71.py",
+      "sha256": "2c1abd275f44938737c8b422cc0395f312e86fe0695f40d0b76e21b2f5dc8b67",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/freeze_exp71.py",
+      "sha256": "99c25dea127fb4c5b8885d86b4cc84e9efa23f208535ac2154c941141f2080c3",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/recompile_exp71.py",
+      "sha256": "dc62b53fbd19d2e645aaa17bc311f614146636d6baaa942229edbbda3756e79c",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/requalify_exp71.py",
+      "sha256": "f318e30554a03c93daf40f71d528f3243af5251e9b6ef18f8892efef514f4ced",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/run_exp71.py",
+      "sha256": "3e1672b0e0b6e6421b8b3115d4c76a823a1fb25ed64c9b132f04c32a539034dc",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/run_exp71_server_safe.sh",
+      "sha256": "675554dd5d9b42426a0c520353dc09e32b75dc3d57c4741c631e552c6da86db5",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/tests/fake_pipeline/harness.py",
+      "sha256": "105623ecca10ee93cb604573ee4f06832fb69a9e703ee236bcd389a38a0aed9b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/tests/fake_pipeline/lib/fakesem.py",
+      "sha256": "f9176ef82c303032512ff6495e196da67db2766d44f156e9905bf8228a34f414",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/tests/fake_pipeline/lib/lean_dojo/__init__.py",
+      "sha256": "fecec7ea286c51dd543c7920c6a75dfcaf85b04eca3f99cc2e2a33f57e492093",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/tests/fake_pipeline/lib/lean_dojo/interaction/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/tests/fake_pipeline/lib/lean_dojo/interaction/dojo.py",
+      "sha256": "650a74c425139aee7a951a347fae174942846cf077120e008790b1ce10f52300",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment71_fixed_list_search/tests/test_exp71_static.py",
+      "sha256": "9547f1e0603eb985c1155781f91be3128e2ea2110806b2646f8d5c760cd74f55",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/analyze_exp72.py",
+      "sha256": "3af7b5e27ffef0e465f09652436e4c874e5be0cfa79bd5bad8e4ba674c213227",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/audit_exp72.py",
+      "sha256": "a4b31ea3b5c7d95b88f7aae802d576ddf9f40aa73075ddaef6824b6941ac6588",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/build_exp72_frame.py",
+      "sha256": "2398fdf78db7683e3f57219078a7a64f383fc19f732d37833c85f7a4ef0ed98e",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_dojo.py",
+      "sha256": "451bc40bce8c2529b42671322045630dbecfccf71c0469c86284d4b345f97eca",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_fix1.py",
+      "sha256": "8dd30390cbaf8c460cb75dde51cdfa7e02ecc1e1c05c17bedb4877691af8acee",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_generator_backend.py",
+      "sha256": "8b8cd60d0d1a87084a22fe3aa2093ca4feaa328bbbc8c7995acd07ebf73c1b75",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_generator_client.py",
+      "sha256": "6acb074cf229dcdd21808f7106a826038cb60cfde0bc2afb02394adda7c5e181",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_generator_server.py",
+      "sha256": "4f1df7b2462f670aebd3beb4b4b2be026b7fc83b35275e8c6326d44fa326c0bb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_policy_worker.py",
+      "sha256": "0396d58ae2724b62488db46ecbf66daf1aae6ecbd56deed7dc322382e2865d5d",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_protocol.py",
+      "sha256": "2c14916a6a0b4cceb44bc083476b7a1edfc1d168781ee0c74200a7f81bed3d5a",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_qualify_worker.py",
+      "sha256": "6bb3ccaa4831f921ed760018427a5afe566a8eb4391983914b2e1692dc0b514f",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/experiment72_source.py",
+      "sha256": "53b9e5d71460a99fc230fb2b7350b9ca4e8d06440f5b4fa999ed7e383025e7da",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/export_exp72.py",
+      "sha256": "630be5e9ed532deb53acc02393ba6f15aa1027c543c6f3882404dca938d0536b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/freeze_exp72.py",
+      "sha256": "14b53fec9c44c39e9347e27a3efb60bf7d6288f462f62603d8f111f5387c1548",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/make_fix1_root_exp72.py",
+      "sha256": "92389a5237a1938984c8e9a1f3477dc3ccfd2424ae4ca7aaea1179e268805ffa",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/preflight_generator_exp72.py",
+      "sha256": "257e2376bcec1629e5b2ba02285ecf021a80961dab34f831b2dacf688e8a2f0e",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/qualify_exp72.py",
+      "sha256": "81390ecf5608fe51991d6a0ea42d540653a241a0009b23606075561b19655cd4",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/recompile_exp72.py",
+      "sha256": "61fac1d29eee66c7d9989c03af227a434e96017313939db76a863a84ccfa9a6b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/run_exp72.py",
+      "sha256": "1aab667d963de407e8ba8f06a8494a52aeca5aedc2117d16c04e1e50ba9edf47",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/run_exp72_server_safe.sh",
+      "sha256": "336bcab73d8356972b2218966f8eb8a6726250ed68a7761d44d1a4d26da2ca7d",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/tests/fake_pipeline/harness.py",
+      "sha256": "6e90e9a05bc0da077e9dc168971f237898953a8a0347f774b9944673a03e4c1f",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/tests/fake_pipeline/lib/fakegen.py",
+      "sha256": "ed8f370478ffce9ee5b775b36b98ab1782963f358862f284effa6a3f8fd26d57",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/tests/fake_pipeline/lib/fakesem.py",
+      "sha256": "a890759e28a9e43b06b35516dac4fe6139e3d45e1fed7539e2ce0416aa8ef782",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/tests/fake_pipeline/lib/lean_dojo/__init__.py",
+      "sha256": "fecec7ea286c51dd543c7920c6a75dfcaf85b04eca3f99cc2e2a33f57e492093",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/tests/fake_pipeline/lib/lean_dojo/interaction/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/tests/fake_pipeline/lib/lean_dojo/interaction/dojo.py",
+      "sha256": "6092a9b098bdf5fabffea8344651cf65385b72fb36ba4cebd39e296e79f6a897",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment72_reprover_best_first_r4_fix1/tests/test_exp72_static.py",
+      "sha256": "05a3edd3460047caf128ac6aa4aff24740b789eb60d79011dd3985b4b746be22",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/Experiment69ContinuationWorker.lean",
+      "sha256": "2be565b10fdfd06b9c217c848354726bcc33d18ee6a1bea961c66b62eb0453cc",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/analyze_exp73.py",
+      "sha256": "0d9273bc25de813ce1d1b1176705018aae240c04ad33f47467b7473283432f14",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/audit_exp73.py",
+      "sha256": "433db1722c8705e67a3e991c67eca8a3cf9aa24ee0154302ae4fd1014191b682",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/build_exp73_pairs.py",
+      "sha256": "c2deefdd291d4b10ba4a9f6e8075fb112774dd8d978539468558a542bf8a7930",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/build_exp73_pool.py",
+      "sha256": "a591054d995510f5acdb9ab86d34648e0f130aa81e63103c115a0e3bdfe6fdaf",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/confirm_exp73.py",
+      "sha256": "d88ea004fa1cea78d3563abf93ccf713913561fb40bc2e63c55c533552594536",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/experiment73_protocol.py",
+      "sha256": "762995924e4f7333a45adbfa9d40a29ebd85236250dd464a8425c174d114da76",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/experiment73_runner.py",
+      "sha256": "e26a6ece05b2801a1cf700f01f1c937b31088aefa5e5b79db5a901cfa8a7b789",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/experiment73_worker.py",
+      "sha256": "cbc1ee283026cb2f4346ec1e19849b93cbf73b061623d9070a5bc223be918e5e",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/export_exp73.py",
+      "sha256": "8d6ece27972dbe50f84e48fcba97e44654aebafc9134ce062f4c52617f1771d7",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/followup_exp73.py",
+      "sha256": "11e7f4eda9c769aff8984344fd6f2f86988ce77f2b1e9f9b876241f043d397c7",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/freeze_exp73.py",
+      "sha256": "20c8063e6befdfbe52d9f37c02a517dd22361f22effef4bc839b904cc53c11ec",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/freeze_exp73_roots.py",
+      "sha256": "112429ab1050235dc9bddfad229fb83ba159e39022054e6cb89ba8da5abd35f1",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/generate_exp73.py",
+      "sha256": "45bbae3857e0d8cbd46d78ff6c7fa84e9e0c3f22ed0afc6d2905484e3d29b1b1",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/measure_exp73.py",
+      "sha256": "b7e4c2dffe5942dffe85cdaae78c3b21bc4fba0c2496cd7d5c399e096cced241",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/qualify_exp73.py",
+      "sha256": "61a058c79e58e8e4a7a43b35073fafe970ef7becb4eed79d1228dd39b2843d64",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/run_exp73.py",
+      "sha256": "4db5b7a639e3faa79b7d928761867b51a8cc6137036b5c2ebda1158ba3a058e1",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/run_exp73_chain.sh",
+      "sha256": "20c6fcc2dd0fd3d8eba8bc7eb36cb043760effb0274444f5f462b0d3cf10420c",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/run_exp73_server_safe.sh",
+      "sha256": "216e62a318db53bff8c3a23e17ed90f6b6e82e84d67b6f120c6c93214a63e37c",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/tests/ContinuationCases.lean",
+      "sha256": "3032cba72c4a496b0b6e626848d44afeafb212166aae353689a9de96a4beca7c",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/tests/fake_pipeline/chain_test.py",
+      "sha256": "1e1a63bca2b47aa7612414832877e32093bff09fba9c5ff013ddea93fe697c4b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/tests/fake_pipeline/fakepy.py",
+      "sha256": "486fab374fb61deeb3013ca74a52eb3fd50ab8e8b37f89816b9a2d65ce58e475",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/tests/fake_pipeline/fakesem.py",
+      "sha256": "854c70e511beca4549fbc894976307c840414818a5d3f3e6e5d03dfc9a432c94",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/tests/fake_pipeline/harness.py",
+      "sha256": "73563e323c16bba73e96080c1b5f96bf95abb20bbbab6ee941ed8dd2b64bde52",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/tests/run_continuation_cases.py",
+      "sha256": "3d697ae7268e7e0d68d03d3e5b80988b2a96fb4d38643b76a7b4c911a23ba46a",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/tests/run_prefix_cases.py",
+      "sha256": "42cfe98f8b987159149df957dfd379428310c1849fc0329594aba2192caea724",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/tests/test_exp73_static.py",
+      "sha256": "a824227b6fbd10d598d83264aba082b1a6d923295f4008e647e1038e8ad4506b",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment73_strict_key_new_states/verify_exp73_checkouts.py",
+      "sha256": "2710c10224cdb70a6daed5f44d48ccfbf2f1bd898dbe806f04a0ba3d87ead7af",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/Experiment65StrictWorker.lean",
+      "sha256": "0412ad1a87c8cf5a3ef5fd7936e866fab3a82b089e1ecdb7b0baf65592e67c76",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/analyze_exp74.py",
+      "sha256": "3d56850ecd650e0b4be9dd744614f7dfb65a189f7a8cf9ac1475b32d52168f09",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/audit_exp74.py",
+      "sha256": "420695a5507add1bdc6e4c283bf862b913f4b0620e01a87a0712e5993455dfac",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/build_exp74_candidates.py",
+      "sha256": "a5beaf6f3ea59ddbbf8a66d8f0ef70aa865ad0ac42ae3c7d947cd7def8832a15",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/build_exp74_inputs.py",
+      "sha256": "913a532154d60387fbcf64d2647c2d1b7f238fc5cf35bb990ea937a293c64fa2",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/experiment74_fix1.py",
+      "sha256": "5700bd3d23f4d5692b61454902293393eb5c53aa060bf9ca0e8523eebdb1b5de",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/experiment74_protocol.py",
+      "sha256": "e8d2a8f0ab2f0d9ef5cf7f1e6dcf47bdad13b8c539a23ce2b92b13885813c1f1",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/experiment74_worker.py",
+      "sha256": "a1f753a22e6e202579bacbfa1ea25dfabe908ba4fdee6da9c90fd7779050a795",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/export_exp74.py",
+      "sha256": "4bc7b49c3226894094b522fc2db8bde28528b5b6070b5000b8513a4466032e84",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/freeze_exp74.py",
+      "sha256": "f9621355a441e0359848bab2de2f51428c8cefc46aac3e411f1587914cd8015a",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/freeze_exp74_generation.py",
+      "sha256": "bad3aa1d6bc3620d37fc55be56e8c7d6bae528ac7eb12bd4191174d7808a5127",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/generate_exp74.py",
+      "sha256": "9ab317e9c0b15bee8c209a401fccc6efeda8af296868580a4b541e7b8546401a",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/make_fix1_root_exp74.py",
+      "sha256": "6df1d60c148e930f67f89c18084daafb225a2070720b29a802e8d82e367be1d1",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/preflight_exp74.py",
+      "sha256": "4db5487cf58b721f85d195678fef72cfaf975360f12a7e526c95b1fa5999c2b3",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/run_exp74.py",
+      "sha256": "615974a2bda172ad95e20c6fddcdf0bbbfa76b9c0d8b3471e85f68f4ca1ebef2",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/run_exp74_server_safe.sh",
+      "sha256": "36c53dc63954f9f1ae877b3dfc5f09255e003e81c7c1a8f6deda3760c24a3905",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/tests/KernelCases.lean",
+      "sha256": "707ac7bc0c28f298bdbda05fca19c59f09510f61783c0003f0c483ff0589f2fb",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/tests/StrictCases.lean",
+      "sha256": "972a0a90caf00dbb0d98f34e5ea3bcaf94af9847eca796b5bbbfa316d767c320",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/tests/test_exp74_static.py",
+      "sha256": "2100000b8791f8824cb7a1a0cfd1addba032fdefe9985d1414adb226e6a69724",
+      "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
+    },
+    {
+      "path": "source_packages/experiment74_reprover_beam_candidates_fix1/verify_exp74_checkouts.py",
+      "sha256": "dbb03540b18a9e6588a4ab6a9ce73c4221069cc5c883d170411e7e3ae707e6ee",
       "grant": "Apache-2.0 for original contributions controlled by the named licensors only; third-party notices and applicable upstream terms remain in force."
     }
   ]

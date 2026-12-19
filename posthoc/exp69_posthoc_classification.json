@@ -1,0 +1,306 @@
+{
+ "label": "post hoc",
+ "source_summary_record_sha256": "49cfd906b7a7d3143c252494d77513604be5493f573331f548eeed9e62b4ecd0",
+ "numbering_pattern": "_proof_\\d+|_auxLemma\\.\\d+|_fvar\\.\\d+|\\?u\\.\\d+|\\?m\\.\\d+|_uniq\\.\\d+",
+ "instances_by_kind": {
+  "named|both|model|result_differs_numbering_only": 1,
+  "named|struct_only|model|result_differs_other": 2,
+  "named|struct_only|model|success_differs_stutter": 1,
+  "named|struct_only|programs|result_differs_other": 2,
+  "named|text_only|model|result_differs_other": 16,
+  "named|text_only|model|success_differs_progress": 2,
+  "named|text_only|model|success_differs_stutter": 16,
+  "named|text_only|programs|result_differs_other": 4,
+  "named|text_only|programs|success_differs_progress": 28,
+  "named|text_only|programs|success_differs_stutter": 456,
+  "struct|both|model|result_differs_numbering_only": 1,
+  "struct|struct_only|model|result_differs_other": 3569,
+  "struct|struct_only|model|success_differs_progress": 19975,
+  "struct|struct_only|model|success_differs_stutter": 841,
+  "struct|struct_only|names|result_differs_other": 6323,
+  "struct|struct_only|names|success_differs_progress": 192359,
+  "struct|struct_only|programs|success_differs_progress": 30,
+  "text|both|model|result_differs_numbering_only": 11,
+  "text|text_only|model|result_differs_numbering_only": 2,
+  "text|text_only|model|result_differs_other": 9,
+  "text|text_only|model|success_differs_progress": 9,
+  "text|text_only|model|success_differs_stutter": 43,
+  "text|text_only|names|result_differs_other": 29,
+  "text|text_only|names|success_differs_progress": 2,
+  "text|text_only|programs|result_differs_other": 5,
+  "text|text_only|programs|success_differs_progress": 59,
+  "text|text_only|programs|success_differs_stutter": 752
+ },
+ "pairs": [
+  {
+   "key": "text",
+   "class": "text_only",
+   "compared_pairs": 928,
+   "failing_pairs": 353,
+   "remaining_pairs": 54,
+   "remaining_rate": 0.05818965517241379,
+   "remaining_wilson_95": [
+    0.04487025796479341,
+    0.07515172406017118
+   ],
+   "remaining_heads_top": [
+    [
+     "revert",
+     29
+    ],
+    [
+     "aesop",
+     29
+    ],
+    [
+     "aesop?",
+     29
+    ],
+    [
+     "induction'",
+     4
+    ],
+    [
+     "ext",
+     4
+    ],
+    [
+     "simp",
+     3
+    ],
+    [
+     "rw",
+     3
+    ],
+    [
+     "cases",
+     3
+    ]
+   ]
+  },
+  {
+   "key": "text",
+   "class": "both",
+   "compared_pairs": 1997,
+   "failing_pairs": 8,
+   "remaining_pairs": 0,
+   "remaining_rate": 0.0,
+   "remaining_wilson_95": [
+    0.0,
+    0.0019199216428463554
+   ],
+   "remaining_heads_top": []
+  },
+  {
+   "key": "struct",
+   "class": "struct_only",
+   "compared_pairs": 37186,
+   "failing_pairs": 34709,
+   "remaining_pairs": 34708,
+   "remaining_rate": 0.9333620179637498,
+   "remaining_wilson_95": [
+    0.9307821865414537,
+    0.9358523226614804
+   ],
+   "remaining_heads_top": [
+    [
+     "revert",
+     123478
+    ],
+    [
+     "clear",
+     75624
+    ],
+    [
+     "have",
+     3303
+    ],
+    [
+     "by_cases",
+     3161
+    ],
+    [
+     "simp",
+     2999
+    ],
+    [
+     "cases",
+     2031
+    ],
+    [
+     "induction'",
+     1463
+    ],
+    [
+     "induction",
+     1288
+    ]
+   ]
+  },
+  {
+   "key": "struct",
+   "class": "both",
+   "compared_pairs": 1997,
+   "failing_pairs": 1,
+   "remaining_pairs": 0,
+   "remaining_rate": 0.0,
+   "remaining_wilson_95": [
+    0.0,
+    0.0019199216428463554
+   ],
+   "remaining_heads_top": []
+  },
+  {
+   "key": "named",
+   "class": "text_only",
+   "compared_pairs": 623,
+   "failing_pairs": 230,
+   "remaining_pairs": 24,
+   "remaining_rate": 0.038523274478330656,
+   "remaining_wilson_95": [
+    0.026022123958023523,
+    0.056680540473626966
+   ],
+   "remaining_heads_top": [
+    [
+     "aesop",
+     15
+    ],
+    [
+     "aesop?",
+     15
+    ],
+    [
+     "simp",
+     6
+    ],
+    [
+     "induction'",
+     4
+    ],
+    [
+     "congr",
+     3
+    ],
+    [
+     "repeat'",
+     3
+    ],
+    [
+     "rw",
+     1
+    ],
+    [
+     "simp_all",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "named",
+   "class": "struct_only",
+   "compared_pairs": 167,
+   "failing_pairs": 3,
+   "remaining_pairs": 2,
+   "remaining_rate": 0.011976047904191617,
+   "remaining_wilson_95": [
+    0.003290431921319656,
+    0.04260860730969097
+   ],
+   "remaining_heads_top": [
+    [
+     "aesop",
+     1
+    ],
+    [
+     "aesop?",
+     1
+    ],
+    [
+     "any_goals",
+     1
+    ],
+    [
+     "replace",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "named",
+   "class": "both",
+   "compared_pairs": 1997,
+   "failing_pairs": 1,
+   "remaining_pairs": 0,
+   "remaining_rate": 0.0,
+   "remaining_wilson_95": [
+    0.0,
+    0.0019199216428463554
+   ],
+   "remaining_heads_top": []
+  },
+  {
+   "key": "named",
+   "class": "all",
+   "compared_pairs": 2787,
+   "failing_pairs": 234,
+   "remaining_pairs": 26,
+   "remaining_rate": 0.009329027628274129,
+   "remaining_wilson_95": [
+    0.0063743563441601165,
+    0.013634468823676771
+   ],
+   "remaining_heads_top": [
+    [
+     "aesop",
+     16
+    ],
+    [
+     "aesop?",
+     16
+    ],
+    [
+     "simp",
+     6
+    ],
+    [
+     "induction'",
+     4
+    ],
+    [
+     "congr",
+     3
+    ],
+    [
+     "repeat'",
+     3
+    ],
+    [
+     "any_goals",
+     2
+    ],
+    [
+     "rw",
+     1
+    ]
+   ]
+  }
+ ],
+ "weighted_by_population": {
+  "text": {
+   "pairs_represented": 13065,
+   "failing_rate": 0.03074021671619561,
+   "remaining_rate": 0.0041331802525832375
+  },
+  "struct": {
+   "pairs_represented": 49323,
+   "failing_rate": 0.7038314298891923,
+   "remaining_rate": 0.7036879346349573
+  },
+  "named": {
+   "pairs_represented": 12927,
+   "failing_rate": 0.018494439268557046,
+   "remaining_rate": 0.0020112941904540885
+  }
+ }
+}

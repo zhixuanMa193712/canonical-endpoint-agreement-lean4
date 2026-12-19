@@ -1,0 +1,259 @@
+{
+ "exp65_zip_sha256": "25daf258722e2a6b73dd91aa33ae3577fca28d79e0636e641073d3863a3addf8",
+ "post_hoc": true,
+ "case_series": {
+  "earlier_criterion_any_pair": {
+   "states": 96,
+   "projects": 4,
+   "criterion": "lenient",
+   "metric": "any_pair",
+   "productive_tactics": [
+    "aesop",
+    "aesop?",
+    "apply_assumption",
+    "constructor",
+    "exact?",
+    "ext",
+    "fun_prop",
+    "native_decide",
+    "norm_num",
+    "rfl",
+    "ring",
+    "ring_nf",
+    "simp",
+    "simp_all",
+    "simpa",
+    "solve_by_elim",
+    "trivial"
+   ],
+   "text": {
+    "full_23": {
+     "mean": 0.59375
+    },
+    "random_18": {
+     "mean": 0.4994791666666695,
+     "p2.5": 0.44791666666666663,
+     "p97.5": 0.5416666666666667
+    },
+    "drop5_random_productive": {
+     "mean": 0.4588020833333356,
+     "p2.5": 0.40625,
+     "p97.5": 0.5104166666666666
+    },
+    "list_18": {
+     "mean": 0.3125
+    }
+   },
+   "struct": {
+    "full_23": {
+     "mean": 0.7291666666666666
+    },
+    "random_18": {
+     "mean": 0.6196875000000005,
+     "p2.5": 0.5625,
+     "p97.5": 0.6666666666666667
+    },
+    "drop5_random_productive": {
+     "mean": 0.5680208333333356,
+     "p2.5": 0.5104166666666666,
+     "p97.5": 0.625
+    },
+    "list_18": {
+     "mean": 0.34375
+    }
+   }
+  },
+  "strict_criterion_goals_remaining": {
+   "states": 94,
+   "projects": 4,
+   "criterion": "strict",
+   "metric": "goals_remaining",
+   "productive_tactics": [
+    "aesop",
+    "aesop?",
+    "apply_assumption",
+    "constructor",
+    "exact?",
+    "ext",
+    "native_decide",
+    "norm_num",
+    "rfl",
+    "ring",
+    "ring_nf",
+    "simp",
+    "simp_all",
+    "simpa",
+    "solve_by_elim",
+    "trivial"
+   ],
+   "text": {
+    "full_23": {
+     "mean": 0.42803030303030304
+    },
+    "random_18": {
+     "mean": 0.32163731060606165,
+     "p2.5": 0.268939393939394,
+     "p97.5": 0.37310606060606066
+    },
+    "drop5_random_productive": {
+     "mean": 0.26506723484848677,
+     "p2.5": 0.21496212121212122,
+     "p97.5": 0.32196969696969696
+    },
+    "list_18": {
+     "mean": 0.16287878787878787
+    }
+   },
+   "struct": {
+    "full_23": {
+     "mean": 0.6126893939393939
+    },
+    "random_18": {
+     "mean": 0.47444223484848497,
+     "p2.5": 0.4100378787878788,
+     "p97.5": 0.5359848484848484
+    },
+    "drop5_random_productive": {
+     "mean": 0.4009393939393943,
+     "p2.5": 0.33238636363636365,
+     "p97.5": 0.4640151515151515
+    },
+    "list_18": {
+     "mean": 0.20359848484848483
+    }
+   }
+  }
+ },
+ "strict_frame": {
+  "earlier_criterion_any_pair": {
+   "states": 512,
+   "projects": 32,
+   "criterion": "lenient",
+   "metric": "any_pair",
+   "productive_tactics": [
+    "aesop",
+    "aesop?",
+    "apply_assumption",
+    "constructor",
+    "decide",
+    "exact?",
+    "ext",
+    "linarith",
+    "native_decide",
+    "nlinarith",
+    "norm_num",
+    "omega",
+    "positivity",
+    "rfl",
+    "ring",
+    "ring_nf",
+    "simp",
+    "simp_all",
+    "simpa",
+    "solve_by_elim",
+    "trivial"
+   ],
+   "text": {
+    "full_23": {
+     "mean": 0.626953125
+    },
+    "random_18": {
+     "mean": 0.512857421875,
+     "p2.5": 0.48828125,
+     "p97.5": 0.537109375
+    },
+    "drop5_random_productive": {
+     "mean": 0.494630859375,
+     "p2.5": 0.46875,
+     "p97.5": 0.517578125
+    },
+    "list_18": {
+     "mean": 0.2578125
+    }
+   },
+   "struct": {
+    "full_23": {
+     "mean": 0.693359375
+    },
+    "random_18": {
+     "mean": 0.577560546875,
+     "p2.5": 0.5546875,
+     "p97.5": 0.6015625
+    },
+    "drop5_random_productive": {
+     "mean": 0.558767578125,
+     "p2.5": 0.53515625,
+     "p97.5": 0.583984375
+    },
+    "list_18": {
+     "mean": 0.275390625
+    }
+   }
+  },
+  "strict_criterion_goals_remaining": {
+   "states": 508,
+   "projects": 32,
+   "criterion": "strict",
+   "metric": "goals_remaining",
+   "productive_tactics": [
+    "aesop",
+    "aesop?",
+    "apply_assumption",
+    "constructor",
+    "decide",
+    "exact?",
+    "ext",
+    "linarith",
+    "native_decide",
+    "nlinarith",
+    "norm_num",
+    "omega",
+    "positivity",
+    "rfl",
+    "ring",
+    "ring_nf",
+    "simp",
+    "simp_all",
+    "simpa",
+    "solve_by_elim",
+    "trivial"
+   ],
+   "text": {
+    "full_23": {
+     "mean": 0.5120349702380953
+    },
+    "random_18": {
+     "mean": 0.3856872209821424,
+     "p2.5": 0.3604724702380952,
+     "p97.5": 0.40969122023809523
+    },
+    "drop5_random_productive": {
+     "mean": 0.3654604352678567,
+     "p2.5": 0.33909970238095233,
+     "p97.5": 0.3918154761904762
+    },
+    "list_18": {
+     "mean": 0.13411458333333331
+    }
+   },
+   "struct": {
+    "full_23": {
+     "mean": 0.5964099702380953
+    },
+    "random_18": {
+     "mean": 0.4617322730654758,
+     "p2.5": 0.4372953869047619,
+     "p97.5": 0.4861235119047619
+    },
+    "drop5_random_productive": {
+     "mean": 0.43926408110119,
+     "p2.5": 0.4132998511904762,
+     "p97.5": 0.46590401785714286
+    },
+    "list_18": {
+     "mean": 0.14986979166666667
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,709 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,array,ragged2e}
+% Long hashes use xurl below.
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.15}
+\renewcommand\labelitemi{$\bullet$}
+\raggedbottom
+\setlength{\LTpre}{7pt}
+\setlength{\LTpost}{7pt}
+\setlength{\intextsep}{8pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{10pt plus 1pt minus 1pt}
+\setlength{\abovecaptionskip}{6pt}
+\linespread{0.97}
+\brokenpenalty=10000
+\widowpenalty=3500
+\clubpenalty=3500
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thesubsection}{S\arabic{section}.\arabic{subsection}}
+\renewcommand{\thetable}{S\arabic{table}}
+\newcommand{\hash}[1]{{\footnotesize\nolinkurl{#1}}}
+\newcommand{\file}[1]{{\footnotesize\nolinkurl{#1}}}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcommand{\thm}[1]{{\Urlmuskip=0mu\relax\nolinkurl{#1}}}
+\hypersetup{pdftitle={Online Resource 1 for Different Tactics, Same State: When Is Duplicate-State Pruning Safe in Automated Proof Search for Lean 4?},pdfauthor={Zhixuan Ma; Zhengwei Shen}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Online Resource 1\par}
+\vspace{0.4em}
+{\Large\bfseries Experimental Protocols and Supplementary Results\par}
+\medskip
+\emph{Journal of Automated Reasoning}\par
+\vspace{1em}
+{\large\bfseries Different Tactics, Same State:\\When Is Duplicate-State Pruning Safe in\\Automated Proof Search for Lean 4?\par}
+\vspace{1em}
+Zhixuan Ma and Zhengwei Shen\\
+University of Science and Technology Beijing, Beijing, China\\
+Correspondence to Zhengwei Shen, \href{mailto:ijwmip@ustb.edu.cn}{ijwmip@ustb.edu.cn}
+
+\end{center}
+
+\noindent For the sampling procedures, comparison keys, and statistical methods, see Sections~\ref{sec:s-samples}--\ref{sec:s-analysis}. Supplementary results for \textbf{RQ2--RQ4} appear in Sections~\ref{sec:s-safety}--\ref{sec:s-search}, in the same order as in Sections~3--5 of the article. For replication materials, including the Lean proofs for \textbf{RQ1}, see Section~\ref{sec:s-archives}. The counterexamples and shortest-proof argument in Section~\ref{sec:s-examples} supplement Appendix~A of the article.
+
+\section{Experimental design and samples}\label{sec:s-samples}
+
+The unit of analysis depends on the research question, as shown in Table~\ref{tab:samples}. For \textbf{RQ2}, we test pairs of successors that match under Definition~1 of the article. In the second evaluation, the primary outcome is whether any such pair fails at a given source state. For \textbf{RQ3}, we estimate how often a source state produces matching successors, so the sample also includes states without a match. In both studies, each source state in Lean~4.27.0 had one goal, although a successor could have several. For \textbf{RQ4}, the unit is a theorem from a separate LeanDojo benchmark.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Samples by research question. Study identifiers link the results to the archived records.}\label{tab:samples}
+\begin{tabular}{@{}L{.12\linewidth}L{.26\linewidth}L{.36\linewidth}L{.16\linewidth}@{}}
+\toprule
+\textbf{Question} & \textbf{Sample} & \textbf{Units in the analysis} & \textbf{Study}\\\midrule
+\textbf{RQ2} & Matching state pairs & 40,111 pairs from 771 source states & Exp69\\
+ & New states in 31 projects & 717 sampled, 603 with an evaluable pair matching both keys & Exp73\\\addlinespace
+\textbf{RQ3} & Four large formalizations & 94 initial states and 90 later steps & Exp65, Exp66\\
+ & 32 GitHub projects & 508 initial states and 240 later steps & Exp65, Exp66\\
+ & Neural proposals & 932 shared states, 579 first steps, 330 later steps, 23 unmarked & Exp67, Exp74\\\addlinespace
+\textbf{RQ4} & Breadth-first search & 93 theorems, seven policies & Exp71\\
+ & Best-first search & 640 theorems, three policies, 631 complete pairs per comparison & Exp72\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Projects and proof steps}\label{sec:s-position}
+
+The prevalence study drew on two samples. The four manually selected projects in the first sample were FLT, Carleson, Sphere Packing, and Brownian Motion. Each contributed 24 theorems from a corpus independent of the projects used to develop the method. For the second sample, a GitHub search on 30 August 2026 returned 13,865 unarchived Lean repositories after excluding forks. Eligibility required Lean v4.27.0 on the default branch, a license, no use in earlier studies, and at least 16 tactic proofs.
+
+Of the 52 repositories screened in detail, 33 built without modification and passed replay, four were ineligible, and 15 remained unresolved. Retaining one project per family of copies left 32 projects. The median number of tactic proofs was 910 in unresolved projects and 128 in projects that passed replay. The sample may therefore favor smaller projects as well as those updated to the required toolchain. Moreover, screening for copies cannot establish project independence.
+
+A fixed hash ranking selected 16 eligible theorems in each of these 32 projects. In both samples, an initial state was the state immediately before the first recorded tactic. However, Lean marked only 583 of the 608 initial states as the start of a proof. After the checks in Section~\ref{sec:s-methods}, the four projects contributed 92 confirmed first steps and the 32 projects contributed 487, for a total of 579. The fixed-list analysis did not require this marker. It therefore also included two otherwise eligible unmarked states in the four formalizations and 21 in the 32 projects. These additional states bring the totals in Table~2 of the article to 94 and 508, respectively.
+
+For comparison with first steps, we sampled at most one later step per theorem, stratifying by step number (2, 3--5, or 6 and above). The four projects each contributed eight states per stratum. In the 32 GitHub projects, the corresponding quotas per project were three, three, and two. Two slots in the last stratum could not be filled. After screening, 90 of 96 later steps qualified in the four formalizations and 240 of 254 in the GitHub projects.
+
+\subsection{New states and search theorems}\label{sec:s-newstates}
+
+For the second safety evaluation in Section~3.4 of the article, we drew \emph{new states} from theorems unused in the earlier prevalence studies. Up to 16 theorems per project qualified through replay in fresh Lean processes. The 437 qualifying theorems from 31 projects contributed 426 first steps, 11 initial states without the start marker, and 280 additional later steps. These 717 source states exclude the 28 pilot states.
+
+For \textbf{RQ4}, both searches drew from the 2,000 theorems in the random test split of LeanDojo at Mathlib commit \texttt{29dcec07}. Breadth-first search required a replayable human proof of two to six steps and excluded theorems closed by a single generic tactic. This sample comprised 38 theorems of depth two and 55 of depth three to six. Of these 93 theorems, 64 had appeared in an earlier search study. To assess whether prior use mattered, we report separate results for these 64 theorems and the remaining 29 in Section~\ref{sec:s-bfs}.
+
+By contrast, best-first search excluded the 192 theorems reserved for the earlier breadth-first study, theorems without traced tactics, and those whose proof could not be located in the source file. Of 682 candidates ranked by a fixed hash, the first eight with an accessible initial state and structural key entered the pilot. The next 640 eligible theorems entered the main experiment. Thus, eligibility did not depend on the proposals generated by the model.
+
+\section{Proof-state recovery and comparison}\label{sec:s-methods}
+\subsection{Source-state recovery and tactic execution}
+
+To compare tactics from the same starting point, the recovery program first checked the source file checksum and project revision against the archive. It then compiled the unmodified file and located the human-written tactic in Lean's information tree by its source span. When nested entries shared a span, the program selected the entry whose parent was a tactic sequence. The proof state immediately before the selected tactic served as the source state. Recovery was accepted only if replaying that tactic reproduced the recorded successor under both comparisons described in Section~\ref{sec:s-keys}. Each candidate then ran on a fresh copy of the source state to prevent interference. Each call was limited to 200,000 heartbeats even when the original declaration allowed more.
+
+To prevent self-reference, tactics normally ran in the environment preceding the theorem declaration. At 11 initial states and 12 later steps, however, the goal referred to a constant unavailable there. These cases required the environment after the declaration, with the self-reference check retained. In the 32 GitHub projects, excluding the 11 initial exceptions left 251 of 497 states with textual duplicates and 294 with structural duplicates. Of the 12 later exceptions, 11 occurred in these projects. Excluding those 11 reduced the difference in textual duplicate rates between later and first steps from 3.3 to 2.2 percentage points.
+
+\subsection{Strict success criterion and sensitivity analysis}\label{sec:s-success}
+
+Under the earlier criterion, a tactic succeeded if it raised no exception during parsing or execution. Since Lean can return goals after logging an error, the \emph{strict success criterion} also rejects logged errors. After instantiation of assigned metavariables, the proof term must contain neither \texttt{sorryAx} nor a reference to the theorem being proved. If all goals close, Lean's kernel must accept this term as a temporary declaration. The search experiments additionally require recompilation in the original file, as described in Section~\ref{sec:s-searchsetup}.
+
+Two qualifications matter here. First, the strict criterion accepts the axiom \texttt{Lean.ofReduceBool}, so a proof closed by \texttt{native\_decide} can pass the kernel check through this axiom. Second, when goals remain open, the criterion does not check that every unassigned metavariable of the partial proof is among the new goals.
+
+Self-reference was particularly common with \texttt{exact?}. In the 32 projects, 448 of its 451 apparent successes under the earlier criterion cited the theorem itself. In the run using the strict criterion, \texttt{exact?} succeeded 57 times. Although both runs used the same eligible states, the execution environment also changed. The difference therefore cannot be attributed to the criterion alone. Removing \texttt{exact?} left duplicate rates unchanged when both successors had to leave goals open. Table~\ref{tab:s-criteria} also reports rates when closed goals are included.
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}L{0.27\linewidth}L{0.16\linewidth}L{0.16\linewidth}L{0.17\linewidth}L{0.17\linewidth}@{}}
+\caption{Project means for the same 508 and 94 eligible states under both criteria. Differences in percentage points use unrounded rates (strict minus earlier). The last column counts states losing or gaining duplicates. Brackets give 95\% intervals.}\label{tab:s-criteria}\\
+\toprule
+\textbf{Measure} & \textbf{Earlier} & \textbf{Strict} & \textbf{Difference} & \textbf{Lost / gained}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Measure} & \textbf{Earlier} & \textbf{Strict} & \textbf{Difference} & \textbf{Lost / gained}\\\midrule
+\endhead
+\bottomrule\endfoot
+\multicolumn{5}{@{}l}{\emph{32-project sample}}\\
+Goals remaining, text & 49.8\% [39.5, 60.4] & 51.2\% [41.0, 61.7] & $+1.4$ [0.2, 3.1] & 0 / 7\\
+Goals remaining, structure & 58.3\% [46.5, 69.7] & 59.6\% [48.1, 70.9] & $+1.4$ [0.2, 3.1] & 0 / 7\\
+Goals remaining, short list, text & 13.2\% [7.9, 19.2] & 13.4\% [8.0, 19.3] & $+0.2$ [0.0, 1.0] & 0 / 1\\
+Any pair, text & 62.8\% [53.3, 72.1] & 61.8\% [51.8, 71.5] & $-1.0$ [$-2.5$, 0.0] & 5 / 0\\
+Any pair, structure & 69.5\% [59.4, 78.9] & 68.7\% [58.1, 78.5] & $-0.8$ [$-2.2$, 0.0] & 4 / 0\\
+\addlinespace
+\multicolumn{5}{@{}l}{\emph{4-project sample}}\\
+Goals remaining, text & 38.6\% & 42.8\% & $+4.2$ & 0 / 4\\
+Goals remaining, structure & 57.1\% & 61.3\% & $+4.2$ & 0 / 4\\
+Goals remaining, short list, text & 15.2\% & 16.3\% & $+1.0$ & 0 / 1\\
+Any pair, text & 58.6\% & 49.1\% & $-9.5$ & 9 / 0\\
+Any pair, structure & 72.7\% & 66.5\% & $-6.2$ & 6 / 0\\
+\end{longtable}\endgroup
+
+\subsection{Textual, structural, and stricter comparison}\label{sec:s-keys}
+
+By Definition~1 of the article, $s$ and $s'$ are \emph{matching states}, or \emph{duplicates}, under comparison $\kappa$ (written $s\equiv_\kappa s'$) exactly when $\kappa(s)=\kappa(s')$. In the pair and prevalence analyses, the textual and structural keys both include the goal count and omit the partial proof and tactic messages. Since each key can distinguish states that the other merges, the \emph{stricter comparison} requires both keys to match. In Section~\ref{sec:s-safety}, we test whether subsequent tactics behave consistently on matching states.
+
+
+\emph{Textual comparison.} The worker retains case tags and prints local contexts after Lean sanitizes names. The original rule normalizes line endings and whitespace, drops blank lines, and replaces numbered metavariables and selected internal placeholders with a common token. It does not normalize \texttt{\_fvar.}$N$, \texttt{?u.}$N$, or \texttt{\_proof\_}$N$. These numbers explained the discrepancies discussed in Section~\ref{sec:s-classes}. For the new states in Section~\ref{sec:s-new}, we therefore revised the rule. Within each category, it numbers distinct names in order of first occurrence and reuses the same number for repeated references.
+
+\emph{Structural comparison.} For each goal, the structural key records the metavariable kind, the number of scope arguments (\texttt{numScopeArgs}), the local instances, the ordered local declarations, and the target. A declaration contributes its kind, binder information, instance status, type, and value, if present. The key identifies free variables by position and therefore omits their display names. It also omits binder names, metadata, and case tags. The worker instantiates assigned metavariables without following delayed assignments. It numbers unassigned metavariables and universe parameters in order of first occurrence. Instance arguments are retained. This key remained unchanged for new states. To examine the role of hypothesis names, a separate comparison, \emph{structure with names}, retains accessible hypothesis names, omits bound variable names, and replaces instance terms with class names.
+
+\emph{Search keys.} Both searches hash the text after applying the original normalization rule, without adding a separate goal count. The structural key combines two 64-bit hashes. Collisions are possible for either key. If an expression exceeds depth 1,000 or traversal exceeds 200,000 nodes, the state receives no structural key and thus cannot be pruned by structural or stricter comparison. Neither traversal limit was reached in either search.
+
+\section{Statistical analysis and reproducibility}\label{sec:s-analysis}
+
+\subsection{Analysis plans and uncertainty}\label{sec:s-stats}
+
+Here, \emph{prespecified} means that the analysis was set out in a written protocol before examining the corresponding results. These protocols were not publicly preregistered. The original structural key and procedure groups were developed after earlier results became available. Although the fixed-list study prespecified these groups, its estimates under the stricter comparison were computed post hoc from recorded keys. The one-step failure classification, initial clustered intervals, and random-list controls were also post hoc. By contrast, the evaluation on new states prespecified the revised textual key, treatment of idle steps, and decision rule.
+
+For prevalence estimates, each project receives equal weight regardless of its sample size. For the 32 projects, 10,000 bootstrap replicates resampled projects and then states within projects. Differences between generation settings and between proof positions were calculated within projects before averaging. Intervals describe uncertainty within the observed sample. The four manually selected projects have point estimates only.
+
+The initial safety study prespecified Wilson intervals treating pairs as independent. Since different pairs can share a successor, Table~1 of the article instead reports post hoc bootstrap intervals (10,000 replicates), resampling projects and then source states within projects. For the second study, the protocol specified a one-sided Wilson bound on the proportion of failing source states. We report a separate analysis of clustering in Section~\ref{sec:s-new}.
+
+\subsection{Decision rules for the searches}\label{sec:s-decision}
+
+A pruning policy may save calls yet miss a proof found by full expansion. The two search experiments therefore assessed efficiency and coverage separately for the stricter comparison. Both required successful integrity checks. Full expansion also had to find at least 70 proofs of two or more steps in breadth-first search and at least 60 in best-first search.
+
+\emph{Coverage} required a one-sided 95\% Wilson upper bound of at most 5\% on the proof loss rate. As a conservative rule, the protocol counted every incomplete pair as a loss. The denominator was all 93 theorems in breadth-first search. In best-first search, it was the number of verified baseline successes plus the number of incomplete pairs.
+
+\emph{Efficiency} required a positive one-sided 95\% lower bound on the mean number of calls saved per theorem (full expansion minus pruning). This bound used the normal approximation. Only complete pairs provided comparable call counts. The analysis therefore required at least 88 complete pairs for breadth-first search and 600 for best-first search. Two-sided intervals used 20,000 bootstrap replicates over theorems, stratified by proof depth for breadth-first search. For both criteria, decisions used the one-sided 5\% level without multiplicity adjustment. Results for the other comparisons were descriptive.
+
+\subsection{Checks affecting interpretation}\label{sec:s-repro}
+
+Independent scripts recomputed outcomes from execution records. A separate implementation reproduced the earlier fixed-list results in six execution modes. After a kernel-check correction, the fixed-list tests were repeated at initial and later steps. To isolate successive tests, the one-step evaluation restored the complete Core and Meta state before each subsequent tactic. In the corrected pilot, reversing tactic order preserved all 5,434 outcomes.
+
+The later-step audit (Exp66 \texttt{fix1}) recorded \texttt{audit\_passed = false} because one of 17 checks flagged a changed timeout diagnostic. The diagnostic changed, but the tactic failed under both criteria in both runs. An independent recount reproduced the primary results. The replication guide preserves the audit result and explains the discrepancy. For the scope of independent replay in best-first search, see Section~\ref{sec:s-best}.
+
+\clearpage
+\section{Empirical evaluation of the safety condition}\label{sec:s-safety}
+
+To address \textbf{RQ2}, we empirically evaluate the safety condition in Definition~2 of the article. For each pair of successors that match under Definition~1, we apply the same next tactic to both states. A single counterexample refutes safety, but agreement across the tested pairs and tactics cannot establish it in general.
+
+\subsection{One-step evaluation and pair sampling}\label{sec:s-pairs}
+
+\emph{Generating pairs.} To generate pairs, we applied fixed-list tactics and neural proposals to the same source state. Each pair consisted of matching successors produced by two distinct tactics. These tactics could share a name if their arguments differed. Both had to meet the strict success criterion in Section~\ref{sec:s-success}, leave goals open, and change at least one key. To identify distinctions missed by either key alone, the sample included all 929 text-only and 37,191 structure-only matches. A random sample of 2,000 of the 12,137 pairs matching both keys allowed a separate test of the stricter comparison.
+
+Of these 40,120 pairs from 772 source states, six failed reconstruction. A stack overflow prevented evaluation of three more pairs at one source state. The remaining 40,111 evaluable pairs from 771 source states included 928 matching only in text, 37,186 only in structure, and 1,997 in both.
+
+\emph{Testing pairs.} To isolate the effect of the state on tactic execution, every state in a group of matching successors received the same subsequent tactics. These comprised the 23 fixed tactics and the distinct proposals from 16 BFS-Prover-V2 samples drawn at the first member of the group. Since the structural key omits hypothesis names, this set also included three probes for each accessible name \texttt{h} in the group (\texttt{exact h}, \texttt{clear h}, and \texttt{revert h}). All goals were available, with the first as the main goal. A tactic that succeeds on only one side violates clause~(i) of Definition~2. If it succeeds on both sides but produces different successor keys, it violates clause~(ii). For each comparison, a pair counted as failing once if any tactic violated either clause.
+
+Table~\ref{tab:s-groups} separates failures by group of subsequent tactics. Each column includes only pairs for which at least one tactic in that group was available. Since a pair could fail in several groups, adding the counts could double-count failures. For example, hypothesis-name probes exposed violations in 34,704 of 36,944 eligible structure-only pairs.
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}L{0.31\linewidth}L{0.19\linewidth}L{0.21\linewidth}L{0.19\linewidth}@{}}
+\caption{Pairs failing the one-step check, by group of subsequent tactics. Each cell gives the failure rate and the number of failing pairs over the number evaluated.}\label{tab:s-groups}\\
+\toprule
+\textbf{Comparison, kind of pair} & \textbf{Fixed list} & \textbf{BFS-Prover-V2 proposals} & \textbf{Name probes}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Comparison, kind of pair} & \textbf{Fixed list} & \textbf{BFS-Prover-V2 proposals} & \textbf{Name probes}\\\midrule
+\endhead
+\bottomrule\endfoot
+Text, equal only in text & 36.7\% (341/928) & 5.7\% (52/920) & 2.1\% (11/536)\\
+Structure, equal only in structure & 0.08\% (30/37,186) & 20.4\% (7,604/37,186) & 93.9\% (34,704/36,944)\\
+Text, equal under both & 0 (0/1,997) & 0.40\% (8/1,993) & 0 (0/1,744)\\
+Structure, equal under both & 0 (0/1,997) & 0.05\% (1/1,993) & 0 (0/1,744)\\
+Structure with names, all its pairs & 8.1\% (227/2,787) & 0.97\% (27/2,775) & 0 (0/2,101)\\
+\end{longtable}\endgroup
+
+Under the stricter comparison, eight of the 1,997 pairs matching both keys failed. Five failures occurred among 1,523 pairs generated by two neural proposals, one among 227 pairs generated by a neural proposal and a fixed-list tactic, and two among 247 pairs generated by two fixed-list tactics. To check reproducibility across comparisons, independent replay covered the shortest cases and a sample of up to 40 failures per comparison, match type, and tactic group. All 319 selected violations across 242 pairs recurred in fresh Lean processes.
+
+\clearpage
+\subsection{Counterexamples and the two weaker conditions}\label{sec:s-classes}
+
+Table~\ref{tab:counterexamples} illustrates the two ways a comparison can violate Definition~2. For example, \texttt{ring\_nf} succeeds on only one side, whereas \texttt{revert step} succeeds on both sides but produces different successor keys. This distinction matters because the weaker conditions in Definitions~3 and~4 of the article treat these outcomes differently.
+
+\begin{table}[!htbp]
+\caption{Counterexamples to Definition~2 of the article. Each row shows two matching states, the next tactic applied to both, and the difference in outcomes.}\label{tab:counterexamples}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}@{}}
+\toprule
+\textbf{Difference and comparison} & \textbf{Matching states} & \textbf{Next tactic} & \textbf{Outcomes} \\
+\midrule
+Instance terms\newline\emph{Textual}
+& Both print\newline\mbox{\texttt{x : }$\mathbb{N}$} $\vdash \neg$\texttt{Nat.Prime (64 + x\textasciicircum 12)} after \texttt{ring\_nf} and \texttt{rw [Nat.add\_comm]}, respectively.
+& \texttt{simp [Nat.prime\_def\_lt, add\_comm, pow\_succ]}
+& One retains \texttt{x\textasciicircum 12}. The other expands it into twelve factors. \\ \addlinespace[2pt]
+
+Instance terms\newline\emph{Textual}
+& Both print $\vdash$\,\texttt{19 / 10}\,$\le$\,\texttt{Real.exp (Real.log 524288 * (1 / 20))} after two proposals that invoke \texttt{norm\_num}.
+& \texttt{ring\_nf}
+& The tactic succeeds without a visible change in one state and reports no progress in the other. \\ \addlinespace[2pt]
+
+\texttt{let} or \texttt{have}\newline\emph{Textual}
+& Both print \texttt{step :\,}$\mathbb{N}$\texttt{\,:= 7} after \texttt{let step := 7} and \texttt{have step := 7}, respectively.
+& \texttt{revert step}
+& One goal begins with \texttt{let step := 7; \ldots} and the other with $\forall$\,\texttt{(step :\,}$\mathbb{N}$\texttt{), \ldots}. \\ \addlinespace[2pt]
+
+Unreduced application\newline\emph{Textual}
+& Both print the same goal involving \texttt{pd.findNash 0} after \texttt{aesop?} and \texttt{apply And.intro}, respectively.
+& \texttt{ext}
+& The introduced variable has type \texttt{Bool} in one state and \texttt{(fun x => Bool) 0} in the other. \\ \addlinespace[2pt]
+
+Hypothesis name\newline\emph{Structural}
+& The same hypothesis is named \texttt{this} after \texttt{by\_contra} and \texttt{h} after \texttt{by\_contra h}.
+& \texttt{simpa}
+& The tactic closes the goal with \texttt{this} but fails with \texttt{h}. \\ \addlinespace[2pt]
+
+Bound variable name\newline\emph{Structure with names}
+& A hypothesis contains $\forall$\,\texttt{n}\,$\in$\,\texttt{s, \ldots} in one state and $\forall$\,\texttt{a}\,$\in$\,\texttt{s, \ldots} in the other.
+& \texttt{aesop}
+& The tactic introduces \texttt{n} and \texttt{a} in one state and \texttt{a} and \texttt{a\_1} in the other. \\ \addlinespace[2pt]
+
+Internal numbering\newline\emph{Textual and stricter}
+& The two states match under both textual and structural comparison.
+& \texttt{replace h12 := abs\_lt.1 h12}
+& The successor states differ only in an internal name, \texttt{\_fvar.479458} versus \texttt{\_fvar.479474}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{One-sided idle steps.} Under Definition~3, a tactic may succeed on only one side if the successful step leaves the comparison key unchanged. The \texttt{ring\_nf} example meets this condition under textual comparison. When both applications succeed, however, their successor keys must still match. In all eight failing pairs under the stricter comparison, the tactic succeeded on both sides but produced successors with different internal numbering. All eight pairs, from five source states, therefore still violate Definition~3.
+
+\emph{Equivalent behavior.} Under Definition~4, related states must agree on completion and have equally long candidate lists. Candidates at the same position may differ, but they must either both fail or both succeed. If both succeed, the successors must again be related. These successors may have different keys. A one-step check therefore cannot establish the relation required by Proposition~1. Conversely, a failed check need not imply proof loss, since another candidate may reach the required class, as in Example~2 of the article.
+
+\emph{Post hoc sensitivity analysis.} For the sensitivity analysis in Table~\ref{tab:s-posthoc-fail}, we set aside both one-sided idle steps and differences confined to the numbering of \texttt{\_fvar.}$N$, \texttt{?u.}$N$, or \texttt{\_proof\_}$N$. Only the first exclusion follows from Definition~3. Ignoring numbering differences changes how the successors are compared. After both exclusions, none of the 1,997 pairs matching both keys failed. These pairs came from 516 source states in 36 projects. With zero failing states, the one-sided 95\% Wilson upper bound was 0.5\%. The two-sided 95\% Wilson intervals in the table, by contrast, refer to pairs.
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}L{0.20\linewidth}L{0.26\linewidth}L{0.16\linewidth}L{0.12\linewidth}L{0.18\linewidth}@{}}
+\caption{Failing pairs before and after setting aside one-sided idle steps and numbering differences (post hoc).}\label{tab:s-posthoc-fail}\\
+\toprule
+\textbf{Comparison} & \textbf{Kind of pair} & \textbf{Failing pairs} & \textbf{Remaining} & \textbf{Rate remaining}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Comparison} & \textbf{Kind of pair} & \textbf{Failing pairs} & \textbf{Remaining} & \textbf{Rate remaining}\\\midrule
+\endhead
+\bottomrule\endfoot
+Text & equal only in text & 353 / 928 & 54 & 5.8\% [4.5, 7.5]\\
+Text & equal under both & 8 / 1,997 & 0 & 0 [0, 0.19]\\
+Structure & equal only in structure & 34,709 / 37,186 & 34,708 & 93.3\% [93.1, 93.6]\\
+Structure & equal under both & 1 / 1,997 & 0 & 0 [0, 0.19]\\
+Structure with names & all its pairs & 234 / 2,787 & 26 & 0.93\% [0.64, 1.36]\\
+\end{longtable}\endgroup
+
+Before either exclusion, the failure rates were 38.0\% for text-only matches and 93.3\% for structure-only matches, with prespecified 95\% Wilson intervals of [35.0, 41.2] and [93.1, 93.6], respectively. Since the two rates refer to different subsets of pairs, they cannot establish which comparison is safer. With equal weights for projects and for source states within each project, the rates were 32.5\% and 84.9\%, respectively.
+
+To estimate the failure rate over \emph{all} textual matches, we must account for the subsampling of pairs matching both keys described in Section~\ref{sec:s-pairs}. A post hoc analysis therefore assigned each sampled pair of this kind a weight of $12{,}137/2{,}000$. With this weighting, the estimated failure rate fell from 3.1\% to 0.4\% after both exclusions. This reduction does not establish behavioral equivalence.
+
+\subsection{The stricter comparison on new states and subsequent steps}\label{sec:s-new}
+
+Since internal numbering explained all eight failures under the stricter comparison, we combined the revised textual key with the original structural key described in Section~\ref{sec:s-keys}. To avoid reusing these cases, we tested the revision on the new states described in Section~\ref{sec:s-newstates}. To generate pairs, we used 23 fixed tactics and distinct proposals from 64 BFS-Prover-V2 samples per source state. Each state contributed up to eight pairs matching both keys and up to four of each single-key type. As in Section~\ref{sec:s-pairs}, we then tested each pair using the fixed list, proposals from 16 samples per group, and name probes. Of 4,006 selected pairs, eight were incomplete. The remaining 3,998 pairs fell into three disjoint groups in Table~\ref{tab:s-newtest}. A pair can appear in several rows within its group because each row uses a different comparison.
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}L{0.33\linewidth}L{0.25\linewidth}rrr@{}}
+\caption{One-step failures by pair on new states. The primary analysis counts source states using the first row. The last two columns give failing pairs when one-sided idle steps are allowed and when they count as violations, respectively. Both count numbering differences that change a successor key.}\label{tab:s-newtest}\\
+\toprule
+\textbf{Kind of pair} & \textbf{Comparison} & \textbf{Pairs} & \textbf{Failing} & \textbf{Counting idle steps}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Kind of pair} & \textbf{Comparison} & \textbf{Pairs} & \textbf{Failing} & \textbf{Counting idle steps}\\\midrule
+\endhead
+\bottomrule\endfoot
+Equal under the stricter comparison, 603 states & stricter & 2,680 & 24 & 36\\
+ & revised text & 2,680 & 9 & 21\\
+ & structure & 2,680 & 15 & 36\\
+ & original text normalization & 2,680 & 39 & 51\\
+ & structure with names & 2,680 & 24 & 36\\ \addlinespace[2pt]
+Equal only in revised text, 78 states & revised text & 201 & 13 & 96\\
+ & structure with names & 90 & 7 & 57\\ \addlinespace[2pt]
+Equal only in structure, 339 states & structure & 1,117 & 966 & 966\\
+ & structure with names & 31 & 1 & 1\\
+\end{longtable}\endgroup
+
+Since the number of pairs varied across source states, the primary analysis counted each eligible state once. Of the 717 new states, four could not be evaluated and 110 had no evaluable pair matching both keys. The remaining 603 exceeded the prespecified minimum of 300. Following Definition~3, we allowed one-sided idle steps. A source state failed if any of its evaluated pairs matching both keys still failed under the stricter comparison.
+
+\clearpage
+\noindent \emph{Primary decision.} Seven of these 603 states (1.2\%) failed. The one-sided 95\% Wilson upper bound was 2.13\% (rounded to 2.1\% in Section~3.4 of the article), so the result did not meet the prespecified 1\% limit. Failures occurred at one of 360 first steps, six of 235 later steps, and none of eight unmarked steps. These seven states accounted for all 24 failing pairs out of 2,680 (0.90\%). Counting one-sided idle steps as violations would raise the number of failing states to 13.
+
+\emph{Sensitivity to clustering.} These 603 states came from 393 theorems in 31 projects. To account for dependence among states from the same theorem or project, a post hoc sensitivity analysis resampled projects and then theorems, retaining all states of each sampled theorem. The two-sided 95\% percentile interval over 10,000 replicates was [0.17\%, 2.48\%]. This analysis did not replace the prespecified decision. At the pair level, weighting projects equally and source states equally within projects gave a failure rate of 0.43\% [0.05\%, 0.97\%], compared with the pooled 24/2,680 (0.90\%).
+
+\emph{Sources of failure.} At five of the seven failing source states, 15 pairs differed in the structural numbering of auxiliary lemmas after a proposal of the form \texttt{have \ldots{} := by omega}. Revising text normalization alone could not remove differences in the structural key. At the other two source states, by contrast, nine pairs exhibited one-sided success with \texttt{aesop} and \texttt{aesop?}. The successful applications named previously unnamed type class instances. The targets remained unchanged, but the keys changed, so these steps were not idle. The reason for this asymmetry remains unclear. Independent replay reproduced all 33 violating pair--tactic combinations. Since several tactics can expose a violation on the same pair, these combinations represent 24 distinct failing pairs.
+
+\emph{Agreement beyond one step.} Under Definition~4, agreement must persist at subsequent candidate positions. To check whether agreement persisted for one more step, we selected 300 pairs from the new sample whose successors matched and still had open goals. The composed tactic could not be executed for one pair. Of the 299 evaluable pairs, three diverged at the next step.
+
+To examine whether the post hoc exclusions could conceal later disagreements, a separate follow-up revisited 300 earlier textual failures (292 idle steps and eight numbering differences). For each one-sided idle step, we retained the original state on the side where the tactic failed. Under revised textual comparison, three pairs diverged within two additional steps, all following an idle step.
+
+\clearpage
+\section{Prevalence and sources of duplicate states}\label{sec:s-frequency}
+
+To address \textbf{RQ3}, we estimate how often a source state produces successors that match under Definition~1 of the article. This requires including eligible source states without a match. We then examine whether the tactics share a procedure or refer to the same argument identifier. All estimates use the original text normalization described in Section~\ref{sec:s-keys}.
+
+\subsection{Duplicates among fixed tactics}\label{sec:s-fixed}
+
+At each source state, the first 23 tactics in a fixed ordering of 32 were selected after excluding the human-written step. If this step appeared in Table~\ref{tab:tactics}, \texttt{apply\_assumption} entered the list as the next available tactic. A pair qualified if two differently named tactics succeeded and left goals open, their successors matched, and the shared key differed from the source key. A source state with one or more qualifying pairs counted only once.
+
+The same key determines whether two successors match and whether they differ from the source. A stricter comparison can therefore identify \emph{more} states with duplicates. In the 32 projects, the stricter comparison retained all 260 states with textual duplicates and identified 43 more. At these additional states, the successors matched in both keys but differed from the source only in structure. Textual comparison therefore treated them as unchanged. The pair \texttt{ring} and \texttt{ring\_nf} occurred in 41 of the 43 cases. Only one of the 303 states had a pair from different procedure groups.
+
+
+\begin{table}[!htbp]
+\caption{The first 23 tactics in the fixed order, read down each column. Superscripts group tactics by procedure. Asterisks mark the five default omissions from the shorter list. If the human-written step is \texttt{simp}, the shorter list retains \texttt{simpa} instead.}\label{tab:tactics}
+\centering
+\footnotesize\renewcommand{\arraystretch}{1.06}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
+\toprule
+\textbf{Tactic} & \textbf{Function} & \textbf{Tactic} & \textbf{Function} \\
+\midrule
+\texttt{rfl} & closes goals true by reflexivity & \texttt{linarith} & linear arithmetic over ordered fields \\
+\texttt{assumption} & closes the goal with a hypothesis & \texttt{nlinarith} & \texttt{linarith} with products of hypotheses \\
+\texttt{trivial} & applies basic closing tactics & \texttt{ring}$^{b}$ & proves ring equalities or falls back to normalization \\
+\texttt{contradiction} & closes the goal from contradictory hypotheses & \texttt{ring\_nf}$^{b}$\,* & normalizes ring expressions \\
+\texttt{simp}$^{a}$ & rewrites with the simplifier's lemmas & \texttt{positivity} & proves $0<e$, $0\le e$, or $e\neq 0$ \\
+\texttt{simpa}$^{a}$\,* & simplifies, then closes with a hypothesis & \texttt{decide}$^{c}$ & evaluates a decidable statement \\
+\texttt{simp\_all}$^{a}$\,* & simplifies all hypotheses and the goal & \texttt{native\_decide}$^{c}$ & evaluates a decidable statement using compiled code \\
+\texttt{aesop}$^{a}$ & rule-based proof search & \texttt{constructor} & applies a constructor of the goal \\
+\texttt{aesop?}$^{a}$\,* & rule-based search with proof output & \texttt{ext} & applies extensionality lemmas \\
+\texttt{norm\_num}$^{a}$ & normalizes numerical expressions & \texttt{fun\_prop} & proves properties of functions \\
+\texttt{omega} & integer and natural linear arithmetic & \texttt{solve\_by\_elim}$^{d}$ & applies hypotheses repeatedly \\
+& & \texttt{exact?}$^{d}$\,* & searches the library, printing the proof \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+After inspecting the four formalizations, we constructed a shorter list to assess the role of related tactics. It omitted \texttt{aesop?} and \texttt{exact?} and kept the first available tactic in each of two groups, (\texttt{simp}, \texttt{simpa}, \texttt{simp\_all}) and (\texttt{ring}, \texttt{ring\_nf}). This left 18 tactics at 507 of 508 initial states in the 32 projects. At the remaining state, the human step was itself one of the three simplifier tactics, leaving 19 tactics on the shorter list. This also occurred at one of 94 initial and five of 90 later steps in the four formalizations and five of 240 later steps in the 32 projects.
+
+The broader procedure groups in Table~\ref{tab:tactics} cover the simplifier ($a$), ring normalization ($b$), decidability instances ($c$), and proof search with \texttt{solve\_by\_elim} ($d$). Each unmarked tactic forms its own group. Some tactics within a group produced identical results on this sample. For example, among the 508 states, \texttt{aesop} and \texttt{aesop?} succeeded at the same 250 states, and \texttt{ring} and \texttt{ring\_nf} at the same 159. For each of these two tactic pairs, the successor keys matched on every joint success.
+
+\clearpage
+\noindent For the 32 projects in Table~2 of the article, the 95\% intervals for the duplicate rates (in percent) with 23 tactics were [48.1, 70.9] for both the stricter and structural comparisons and [41.0, 61.7] for textual comparison. For the shorter list, the respective intervals were [7.8, 19.4], [9.5, 21.3], and [8.0, 19.3].
+
+Shorter lists offer fewer opportunities for a match. To assess the role of list composition, we used two post hoc controls. Table~\ref{tab:s-random} gives the mean and central 95\% range over 1,000 draws for each control. The first sampled 18 tactics per state, whereas the second removed five random tactics that succeeded at least once. Under the strict success criterion in the 32 projects, the textual rate was 13.4\% for the selected list and 38.6\% for random lists of 18. For the earlier criterion, Table~\ref{tab:s-random} includes all initially sampled states, whereas Table~\ref{tab:s-criteria} uses the same eligible states for both runs.
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}L{0.22\linewidth}L{0.12\linewidth}L{0.21\linewidth}L{0.24\linewidth}L{0.13\linewidth}@{}}
+\caption{States with duplicates for random lists of tactics (post hoc).}\label{tab:s-random}\\
+\toprule
+\textbf{Sample, comparison} & \textbf{23 tactics} & \textbf{Random 18 tactics} & \textbf{Five successful tactics removed} & \textbf{Short list}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Sample, comparison} & \textbf{23 tactics} & \textbf{Random 18 tactics} & \textbf{Five successful tactics removed} & \textbf{Short list}\\\midrule
+\endhead
+\bottomrule\endfoot
+\multicolumn{5}{@{}l}{\emph{Strict criterion, duplicates with goals remaining}}\\
+32 projects, text & 51.2\% & 38.6\% [36.0, 41.0] & 36.5\% [33.9, 39.2] & 13.4\%\\
+32 projects, structure & 59.6\% & 46.2\% [43.7, 48.6] & 43.9\% [41.3, 46.6] & 15.0\%\\
+4 projects, text & 42.8\% & 32.2\% [26.9, 37.3] & 26.5\% [21.5, 32.2] & 16.3\%\\
+4 projects, structure & 61.3\% & 47.4\% [41.0, 53.6] & 40.1\% [33.2, 46.4] & 20.4\%\\ \addlinespace[2pt]
+\multicolumn{5}{@{}l}{\emph{Earlier criterion, any duplicate pair}}\\
+32 projects, text & 62.7\% & 51.3\% [48.8, 53.7] & 49.5\% [46.9, 51.8] & 25.8\%\\
+32 projects, structure & 69.3\% & 57.8\% [55.5, 60.2] & 55.9\% [53.5, 58.4] & 27.5\%\\
+4 projects, text & 59.4\% & 49.9\% [44.8, 54.2] & 45.9\% [40.6, 51.0] & 31.2\%\\
+4 projects, structure & 72.9\% & 62.0\% [56.2, 66.7] & 56.8\% [51.0, 62.5] & 34.4\%\\
+\end{longtable}\endgroup
+
+\subsection{Duplicates at first and later proof steps}\label{sec:s-later}
+
+For the comparison by proof position in Table~\ref{tab:s-later}, we excluded the 23 unmarked states identified in Section~\ref{sec:s-position}. This left 487 confirmed first steps and 240 later steps in the 32 projects, and 92 first steps and 90 later steps in the four formalizations. Differences use unrounded rates. With 23 tactics, the mean textual duplicate rate in the 32-project sample was 53.1\% at step 2, 57.3\% at steps 3--5, and 50.0\% at step 6 or later. Only 29 projects contributed to the last stratum.
+
+\begingroup\footnotesize\renewcommand{\arraystretch}{1.04}\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}L{0.25\linewidth}L{0.08\linewidth}L{0.08\linewidth}L{0.16\linewidth}L{0.08\linewidth}L{0.08\linewidth}L{0.16\linewidth}@{}}
+\caption{Duplicates at first and later steps. Panel A gives project means and differences in percentage points (later minus first), with 95\% intervals for the 32-project sample. Panel B gives percentages and sample sizes (first, later). Open means that goals remain. The default list has 23 tactics.}\label{tab:s-later}\\
+\toprule
+\multicolumn{7}{@{}l}{\textbf{A. Project means and differences}}\\
+& \multicolumn{3}{c}{\textbf{32-project sample}} & \multicolumn{3}{c}{\textbf{4-project sample}}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+\textbf{Measure} & \textbf{Later} & \textbf{First} & \textbf{Difference} & \textbf{Later} & \textbf{First} & \textbf{Difference}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Measure} & \textbf{Later} & \textbf{First} & \textbf{Difference} & \textbf{Later} & \textbf{First} & \textbf{Difference}\\\midrule
+\endhead
+\bottomrule\endfoot
+Open, text & 54.7\% & 51.4\% & $+3.3$ [$-6.3$, 13.1] & 82.2\% & 42.7\% & $+39.5$\\
+Open, structure & 61.7\% & 59.6\% & $+2.0$ [$-6.7$, 10.9] & 85.5\% & 60.3\% & $+25.2$\\
+Open, stricter & 62.1\% & 59.6\% & $+2.5$ [$-6.3$, 11.4] & 85.5\% & 60.3\% & $+25.2$\\
+Open, text, short list & 18.7\% & 13.2\% & $+5.4$ [$-1.5$, 12.9] & 47.7\% & 15.5\% & $+32.3$\\
+Open, stricter, short list & 17.5\% & 12.8\% & $+4.7$ [$-2.1$, 12.0] & 39.4\% & 14.3\% & $+25.0$\\
+Any pair, text & 77.4\% & 61.5\% & $+15.9$ [6.5, 25.3] & 89.1\% & 49.2\% & $+39.9$\\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{B. Individual projects, strict criterion with goals remaining}}\\
+& \multicolumn{2}{c}{\textbf{Text}} & \multicolumn{2}{c}{\textbf{Structure}} & \multicolumn{2}{c}{\textbf{Short list, text}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+\textbf{Project} & \textbf{First} & \textbf{Later} & \textbf{First} & \textbf{Later} & \textbf{First} & \textbf{Later}\\\midrule
+FLT (23, 20) & 43.5 & 85.0 & 52.2 & 85.0 & 8.7 & 50.0\\
+Brownian Motion (24, 23) & 29.2 & 60.9 & 45.8 & 65.2 & 8.3 & 21.7\\
+Carleson (23, 24) & 43.5 & 91.7 & 52.2 & 91.7 & 13.0 & 58.3\\
+Sphere Packing (22, 23) & 54.5 & 91.3 & 90.9 & 100.0 & 31.8 & 60.9\\
+\end{longtable}\endgroup
+
+\clearpage
+\subsection{Duplicates among neural prover proposals}\label{sec:s-neural}
+
+To compare candidate sets on the same inputs, we used the 932 eligible states from the fixed-list study in all three generation settings. Comparisons by proof position included 579 confirmed first and 330 later steps, excluding 23 states without a proof-start marker. In the two sampling settings, BFS-Prover-V2-7B and ReProver each sampled up to 64 sequences per state at temperature 1.0 and top-$p$ 0.95 without top-$k$ filtering. The third setting used ReProver with 64 beams. ReProver truncated prompts to 2,300 bytes. At six later steps, the prompt exceeded the BFS-Prover-V2 context window, so this model returned no proposals. Since both models used older versions of Mathlib, renamed lemmas may explain some failures.
+
+After normalizing whitespace, we counted identical proposals only once. In contrast to the fixed-list analysis, proposals with the same tactic name but different arguments counted separately. Of $b$ distinct proposals, $k$ succeeded, left goals open, and changed the source key, producing $u$ distinct successor keys. A state has duplicates if $k>u$. Its \emph{duplicate share}, $(k-u)/k$, is the fraction of qualifying proposals repeating an earlier key. When $k=0$, the state has no duplicates but its share is undefined. Such states contribute to the prevalence estimate and are excluded from the mean duplicate share.
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lrrrr@{}}
+\caption{Neural proposals in both samples. Counts ($b$, $k$, $u$) are means over states. For rates and shares (\%), we first average within each project and then give each project equal weight. Brackets give 95\% intervals for the 32 projects. Dashes mark omitted estimates. The stricter comparison was post hoc for sampling. All comparisons were prespecified for beam search.}\label{tab:neural}\\
+\toprule
+&\multicolumn{2}{c}{\textbf{Four projects}} &\multicolumn{2}{c}{\textbf{32 projects}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\textbf{Setting and outcome} & \textbf{First (92)} & \textbf{Later (90)} & \textbf{First (487)} & \textbf{Later (240)}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Setting and outcome} & \textbf{First (4 proj.)} & \textbf{Later (4 proj.)} & \textbf{First (32 proj.)} & \textbf{Later (32 proj.)}\\\midrule
+\endhead
+\bottomrule\endfoot
+\multicolumn{5}{@{}l}{\textbf{BFS-Prover-V2, sampling}}\\*
+Distinct proposals $b$ & 39.4 & 36.5 & 38.1 & 31.2\\*
+$k$ / $u$, textual & 9.4 / 7.2 & 7.6 / 5.8 & --- & ---\\*
+$k$ / $u$, stricter & --- & --- & 14.4 / 11.7 & 10.2 / 8.1\\*
+Duplicate share, textual & 18.1 & 21.4 & 19.9 [16.4, 23.6] & 20.0 [15.7, 24.2]\\*
+Duplicate share, structural & 34.2 & 31.1 & 38.8 [34.9, 42.8] & 31.7 [26.9, 36.7]\\*
+Duplicate share, stricter & 18.1 & 19.5 & 19.0 [15.5, 22.7] & 18.6 [14.5, 22.7]\\*
+States with duplicates, textual & 59.0 & 59.0 & 70.6 [63.5, 77.5] & 57.8 [47.8, 67.6]\\*
+States with duplicates, structural & 80.5 & 62.2 & 80.5 [73.8, 86.3] & 68.7 [60.0, 76.8]\\*
+States with duplicates, stricter & 59.0 & 55.6 & 68.7 [61.6, 75.6] & 55.7 [45.9, 65.2]\\
+\addlinespace[5pt]
+\multicolumn{5}{@{}l}{\textbf{ReProver, sampling}}\\*
+Distinct proposals $b$ & 53.3 & 52.7 & 54.3 & 51.4\\*
+$k$ / $u$, textual & 5.4 / 4.6 & 7.1 / 5.2 & --- & ---\\*
+$k$ / $u$, stricter & --- & --- & 6.8 / 5.8 & 5.9 / 5.0\\*
+Duplicate share, textual & 10.8 & 16.1 & 13.4 [10.6, 16.7] & 12.5 [9.1, 16.1]\\*
+Duplicate share, structural & 24.1 & 28.1 & 27.3 [23.1, 31.6] & 21.6 [16.9, 26.4]\\*
+Duplicate share, stricter & 10.1 & 16.7 & 13.0 [10.2, 16.2] & 11.9 [8.6, 15.3]\\*
+States with duplicates, textual & 30.6 & 39.9 & 43.2 [36.4, 50.2] & 38.6 [29.6, 47.8]\\*
+States with duplicates, structural & 55.7 & 56.8 & 58.3 [51.4, 64.9] & 50.1 [40.6, 59.6]\\*
+States with duplicates, stricter & 30.6 & 42.2 & 42.8 [36.1, 49.7] & 38.1 [29.0, 47.5]\\
+\addlinespace[5pt]
+\multicolumn{5}{@{}l}{\textbf{ReProver, 64 beams}}\\*
+Distinct proposals $b$ & --- & --- & 63.8 & 63.8\\*
+$k$ / $u$, stricter & --- & --- & 18.1 / 12.5 & 16.4 / 11.2\\*
+Duplicate share, textual & --- & --- & 29.7 [26.6, 33.0] & 28.6 [24.7, 32.5]\\*
+Duplicate share, structural & --- & --- & 44.5 [40.7, 48.2] & 39.3 [34.7, 43.8]\\*
+Duplicate share, stricter & --- & --- & 28.6 [25.5, 31.9] & 27.6 [23.8, 31.3]\\*
+States with duplicates, textual & 84.9 & 84.5 & 86.6 [81.8, 91.0] & 83.2 [76.0, 89.9]\\*
+States with duplicates, structural & --- & --- & 89.0 [84.6, 93.1] & 84.4 [77.7, 90.4]\\*
+States with duplicates, stricter & --- & --- & 85.8 [81.0, 90.3] & 81.0 [73.6, 87.8]\\
+\end{longtable}\endgroup
+
+\clearpage
+\noindent\emph{Beam width.} Since candidates at a smaller width need not be a prefix of those at a larger width, ReProver ran separate beam searches at six widths with a length penalty of zero. At each state, each distinct proposal ran once. Its rank was recorded at every width that produced it. Table~\ref{tab:s-beam} reports textual comparison at first steps. At later steps, the percentages of states with duplicates, in order of increasing width, were 4.0\%, 11.6\%, 26.2\%, 44.6\%, 64.7\%, and 83.2\%. In the four projects, 64 beams yielded textual duplicates at 84.9\% of first steps and 84.5\% of later steps.
+
+\begingroup\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}L{0.20\linewidth}R{0.17\linewidth}R{0.17\linewidth}R{0.19\linewidth}R{0.17\linewidth}@{}}
+\caption{ReProver at confirmed first steps in the 32 projects under textual comparison. For results under the stricter comparison, see Table~\ref{tab:neural}.}\label{tab:s-beam}\\
+\toprule
+\textbf{Beams} & \textbf{Distinct proposals $b$} & \textbf{Qualifying proposals $k$} & \textbf{Duplicate share} & \textbf{States with duplicates}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Beams} & \textbf{Distinct proposals $b$} & \textbf{Qualifying proposals $k$} & \textbf{Duplicate share} & \textbf{States with duplicates}\\\midrule
+\endhead
+\bottomrule\endfoot
+2 & 2.0 & 0.6 & 5.1\% & 4.4\%\\
+4 & 4.0 & 1.3 & 11.1\% & 14.7\%\\
+8 & 8.0 & 2.7 & 18.0\% & 35.7\%\\
+16 & 16.0 & 5.2 & 22.0\% & 53.0\%\\
+32 & 32.0 & 9.9 & 26.1\% & 73.0\%\\
+64 & 63.8 & 18.0 & 29.7\% & 86.6\%\\
+\addlinespace
+Sampling, Exp67 & 54.3 & 6.7 & 13.4\% & 43.2\%\\
+\end{longtable}\endgroup
+
+We first compared the two models under sampling. At first steps in the 32 projects, the difference in the proportion of states with duplicates (BFS-Prover-V2 minus ReProver, both sampled) was 25.9 percentage points under the stricter comparison (95\% CI [18.1, 33.7]) and 27.4 points under textual comparison [19.4, 35.4]. We then compared sampling and beam search for ReProver. Under the stricter comparison, 64-beam search exceeded sampling by 43.0 points [35.7, 50.6] at first steps and 43.0 points [33.7, 52.3] at later steps.
+
+\subsection{Sources of duplicates among neural prover proposals}\label{sec:s-neuralsources}
+
+Most duplicates among fixed tactics arose within procedure groups. To examine whether this pattern extended to neural proposals, we conducted a post hoc analysis. At each state, we paired each proposal that repeated a successor key with the first proposal to produce that key. The prespecified grouping scheme extended the groups in Table~\ref{tab:tactics} to tactics with arguments. For example, \texttt{dsimp} and \texttt{simp\_rw} joined the simplifier group, while \texttt{rw}, \texttt{rwa}, and \texttt{nth\_rw} formed a rewriting group. Each unclassified name formed its own group.
+
+The number of cross-group pairs also depends on the mix of procedures at each state. To account for this mix, we shuffled procedure labels 1,000 times among successful proposals with open goals at each state, holding the successors fixed.
+
+To distinguish shared procedures from shared arguments, we classified each pair by tactic name, procedure group, and argument identifiers. Pairs in classes A and B share a tactic name. Their sets of argument identifiers are identical in A and differ in B. Pairs in class C use different names from one group. Pairs from different groups belong to D if they share an identifier and to E otherwise. For example, \texttt{unfold f} and \texttt{simp [f]} belong to class D because both refer to \texttt{f}. Identifiers include variables and introduced names, so overlap does not establish that the tactics used the same lemma. Table~\ref{tab:s-sources} distinguishes proportions of states from pooled proportions of pairs.
+
+\clearpage
+\begingroup\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}L{0.25\linewidth}rrrrrr@{}}
+\caption{Sources of duplicates among neural proposals under the stricter comparison in the 32 projects (post hoc). Parentheses give project means. For states with a specified pair type, the denominator is the number of states with duplicates. Pair percentages use pooled counts. Only $D/(D+E)$ uses cross-group pairs as the denominator.}\label{tab:s-sources}\\
+\toprule
+& \multicolumn{2}{c}{\textbf{BFS-Prover-V2}} & \multicolumn{2}{c}{\textbf{ReProver, sampling}} & \multicolumn{2}{c}{\textbf{ReProver, 64 beams}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+& \textbf{First} & \textbf{Later} & \textbf{First} & \textbf{Later} & \textbf{First} & \textbf{Later}\\\midrule
+\endfirsthead
+\toprule
+& \textbf{First} & \textbf{Later} & \textbf{First} & \textbf{Later} & \textbf{First} & \textbf{Later}\\\midrule
+\endhead
+\bottomrule\endfoot
+States & 487 & 240 & 487 & 240 & 487 & 240\\
+States with duplicates & 334 (68.7\%) & 136 (55.7\%) & 209 (42.8\%) & 92 (38.1\%) & 417 (85.8\%) & 195 (81.0\%)\\
+\quad with a pair from different groups & 253 (73.7\%) & 82 (62.9\%) & 131 (65.8\%) & 40 (39.6\%) & 333 (79.7\%) & 128 (64.9\%)\\
+\quad expected with shuffled groups & 293.8 & 115.0 & 177.4 & 74.6 & 402.8 & 183.9\\
+\quad with a pair of class E & 34 (9.8\%) & 18 (14.5\%) & 17 (9.9\%) & 12 (12.1\%) & 91 (21.4\%) & 52 (25.1\%)\\
+Duplicate pairs & 1,307 & 511 & 455 & 215 & 2,751 & 1,260\\
+\quad A, same tactic name and argument identifiers & 12.8\% & 15.9\% & 8.6\% & 14.4\% & 17.2\% & 18.7\%\\
+\quad B, same tactic name, different argument identifiers & 28.7\% & 46.0\% & 34.1\% & 42.8\% & 23.5\% & 38.0\%\\
+\quad C, different tactic names in one group & 8.4\% & 6.5\% & 8.4\% & 9.8\% & 8.9\% & 10.6\%\\
+\quad D, different groups, shared identifier & 46.3\% & 27.4\% & 44.4\% & 26.0\% & 44.9\% & 25.2\%\\
+\quad E, different groups, no shared identifier & 3.8\% & 4.3\% & 4.6\% & 7.0\% & 5.5\% & 7.5\%\\
+Cross-group share with a shared identifier, $D/(D+E)$ & 92.4\% & 86.4\% & 90.6\% & 78.9\% & 89.0\% & 76.9\%\\
+Expected share of all pairs in D or E after shuffling & 67.1\% & 61.1\% & 69.5\% & 64.5\% & 68.9\% & 63.7\%\\
+First proposal of each name only, states with duplicates & 155 (31.5\%) & 47 (19.3\%) & 49 (10.0\%) & 13 (5.4\%) & 254 (51.8\%) & 89 (36.8\%)\\
+\quad with a pair from different groups & 146 & 45 & 43 & 9 & 228 & 73\\
+\end{longtable}\endgroup
+
+Among first steps with duplicates, the mean percentage with a cross-group pair ranged from 65.8\% to 79.7\%. Although the tactics in these pairs belonged to different groups, most shared an argument identifier. At first steps, the proportions of cross-group pairs sharing an identifier were $605/655$, $202/223$, and $1{,}234/1{,}386$ for BFS-Prover-V2 sampling, ReProver sampling, and ReProver beam search, respectively (89--92\% after rounding). When the denominator included \emph{all} duplicate pairs at first steps, the proportion in class D was 44.4--46.3\%.
+
+The state-level estimates also depend on how broadly a procedure group is defined. Removing wrappers and grouping related introduction, case-analysis, and simplification tactics reduced the proportion of first steps with a cross-group pair among those with duplicates to 51.3\% for BFS-Prover-V2 sampling, 44.4\% for ReProver sampling, and 69.4\% for ReProver beam search.
+
+\emph{Neural proposals versus fixed tactics.} For a direct comparison with the fixed list, we also required the two sampled BFS-Prover-V2 proposals in a pair to have different tactic names. Under textual comparison, differences in the proportion of states with duplicates (BFS-Prover-V2 minus fixed list) were 6.4 percentage points (95\% CI [$-5.5$, 18.5]) at first steps and $-14.7$ points [$-26.9$, $-2.4$] at later steps. Under the stricter comparison, the differences were $-4.5$ points at first steps [$-16.9$, 8.4] and $-25.4$ points at later steps [$-38.3$, $-12.4$]. Both first-step intervals included zero. At later steps, both comparisons showed lower rates for BFS-Prover-V2.
+
+\clearpage
+\section{Effects of pruning on tactic calls and proof discovery}\label{sec:s-search}
+
+To address \textbf{RQ4}, we paired each pruning run with full expansion on the same theorem under the same budget. For each pair, we compared tactic calls and recorded which runs solved the theorem.
+
+\subsection{Common protocol}\label{sec:s-searchsetup}
+
+In a complete pair, a theorem solved only by full expansion counts as a loss and one solved only with pruning as a gain. Since gains can mask losses in the total number solved, the analysis reports them separately. Under the rules in Section~\ref{sec:s-decision}, incomplete pairs count as losses for coverage and are excluded from the comparison of tactic calls.
+
+
+Each run used a fresh process, with a theorem hash fixing the cyclic order of the policies. LeanDojo supplied the printed states and structural hashes for the search keys described in Section~\ref{sec:s-keys}. All policies checked ancestors, including the parent, under the stricter comparison. The order of the checks differed. Breadth-first search checked ancestors after selecting children and did not replace rejected children. Best-first search checked ancestors before global pruning.
+
+After a 30-second tactic timeout, the search resumed in a new session only after the initial keys had been verified and the current path replayed. Recovery time and replay calls were recorded outside the budget. Search stopped after 12 new sessions. Failed replay or a Lean process failure could leave a run incomplete.
+
+Closing all goals was only the first check. We replaced the human proof in the original file with the candidate proof. The theorem counted as solved only if the file recompiled without \texttt{sorry} and \texttt{\#print axioms} showed no dependency on \texttt{sorryAx}.
+
+\subsection{Breadth-first search and representative selection}\label{sec:s-bfs}
+
+Each run was limited to 768 tactic calls, 32 expansions, a depth of six, and 240 seconds. The 21 generic tactics were \texttt{rfl}, \texttt{assumption}, \texttt{solve\_by\_elim}, \texttt{trivial}, \texttt{contradiction}, \texttt{simp}, \texttt{simp only}, \texttt{simp\_all}, \texttt{simpa}, \texttt{aesop} with at most 32 rule applications, \texttt{norm\_num}, \texttt{omega}, \texttt{linarith}, \texttt{nlinarith}, \texttt{ring}, \texttt{positivity}, \texttt{constructor}, \texttt{intro}, \texttt{intro h}, \texttt{ext}, and \texttt{fun\_prop}. In addition to these generic tactics, all policies received the human-written steps except \texttt{sorry} and \texttt{admit}. A hash of the theorem fixed the initial order for all policies. If both keys matched those of a state on the human proof path, the next human step moved to fourth place. Within each theorem, states matching on both keys therefore received identical ordered candidate lists, as required for Theorem~1 of the article. Matching on just one key did not guarantee this order. These results assume access to human proof steps.
+
+Pruning kept the first occurrence of each key among siblings or globally, except in the textual variant below. All 651 runs finished and all 90 distinct proofs recompiled. Table~\ref{tab:s-bfs} supplements Table~4 of the article. Pruning counts exclude ancestor rejections. For a single-key comparison, the fifth column counts discarded nodes that differed from the retained node under the unused key.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Breadth-first search on 93 theorems. Mean savings are calls per theorem relative to full expansion. A dash indicates an inapplicable comparison.}\label{tab:s-bfs}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+\textbf{Scope} & \textbf{Key} & \textbf{Expansions} & \textbf{Pruned} & \shortstack[r]{\textbf{Other key}\\\textbf{differs}} & \shortstack[r]{\textbf{Mean}\\\textbf{saving}}\\\midrule
+Full expansion & --- & 765 & --- & --- & ---\\
+At each node & Textual & 716 & 661 & 54 & 13.5\\
+ & Textual variant & 711 & 663 & 59 & 14.8\\
+ & Stricter & 718 & 628 & --- & 12.9\\
+ & Structural & 625 & 749 & 267 & 38.7\\
+Global & Textual & 661 & 1,291 & 104 & 28.5\\
+ & Stricter & 684 & 1,287 & --- & 22.3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\noindent\emph{Savings and proof discovery.} Full expansion solved 85 of 93 theorems, all in at least two steps. Under the stricter comparison, both pruning policies solved all 85. Sibling pruning solved two additional theorems and saved 6.9\% of calls. Global pruning solved four additional theorems and saved 11.9\%. The one-sided 95\% lower bounds on mean savings were 5.8 and 12.8 calls per theorem, respectively. With no losses in 93 pairs per policy, both one-sided 95\% Wilson upper bounds on proof loss were 2.8\%. Both policies therefore met the efficiency and coverage criteria in Section~\ref{sec:s-decision}.
+
+\emph{Preservation of the first proof.} Solving a theorem need not reproduce the same tactic sequence. A wall-clock timeout can violate the determinism assumption underlying Theorem~1. The prespecified sequence check therefore excluded two baseline successes involving timeouts and restarts. For the remaining 83, both policies returned the baseline's first proof without extra calls or expansions. These exclusions applied only to the sequence check, so all 93 theorems entered the efficiency and coverage analyses.
+
+\emph{Prior use of theorems.} In the two subsets defined in Section~\ref{sec:s-newstates}, full expansion solved 59 of the 64 previously searched theorems and 26 of the other 29. Under the stricter comparison, sibling and global pruning gained two and three theorems in the first subset, saving 9.0 and 16.3 calls per theorem. In the second, only global pruning gained a theorem. The corresponding savings were 21.6 and 35.7 calls per theorem.
+
+\emph{Representative selection.} To vary the representative while keeping the text key fixed, the textual variant retained the earliest sibling that differed structurally from the first child in its group, or the first child if none differed. Both variants of textual sibling pruning solved the same 87 theorems. Changing the representative reduced calls on three theorems and increased them on one.
+
+The assumptions of Corollary~1 of the article include safety as defined in Definition~2, identical ordered candidate lists for matching states, and a fixed order of sibling groups. The extension in Appendix~A.3 uses the same key for pruning and ancestor checks. Here the ancestor check was finer. A post hoc analysis identified 38 groups with a different representative across 17 theorems. Candidate order changed in 15 groups and the relative order of retained siblings changed in 12. In 26 groups, only one representative passed the ancestor check. Since these changes overlapped, the experiment could not isolate the effect of the finer check. The counterexample in Section~\ref{sec:s-fine} isolates it by holding both orders fixed.
+
+\subsection{Best-first search driven by ReProver}\label{sec:s-best}
+
+Even with a fixed candidate order, expansion order matters. For each theorem and text key, all policies shared the ordered proposals from ReProver's 64-beam search. No human proof steps were supplied. Best-first search expanded the node with the highest cumulative log-probability. Global pruning, however, kept the earlier node's priority even if a later duplicate ranked higher. This could delay expansion. The first-proof guarantee in Theorem~1 of the article applies only to breadth-first search. Each run allowed 1,024 calls, 256 expansions, and 600 seconds in Lean, excluding generation.
+
+Tables~\ref{tab:s-best} and~\ref{tab:s-stops} cover all 1,920 runs. One script found by all policies left a goal open on recompilation. As a result, 241 of 242 apparent proofs passed verification for full expansion, 246 of 247 for textual pruning, and 245 of 246 for stricter pruning. These verified counts appear in Table~5 of the article. Wall-clock times depend on run order because the first policy requesting a list incurred generation time. The independent audit replayed 1,899 runs and used recorded counts for the other 21.
+
+\clearpage
+\begingroup\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}L{0.5\linewidth}rrr@{}}
+\caption{Best-first execution diagnostics over 640 theorems. Times are in seconds. Differences between discarded and retained nodes refer to global pruning.}\label{tab:s-best}\\
+\toprule
+& \textbf{Full expansion} & \textbf{Global, text} & \textbf{Global, stricter}\\\midrule
+\endfirsthead
+\toprule
+& \textbf{Full expansion} & \textbf{Global, text} & \textbf{Global, stricter}\\\midrule
+\endhead
+\bottomrule\endfoot
+Theorems solved with two or more steps & 78 & 83 & 82\\
+Expansions & 6,969 & 6,946 & 6,954\\
+\multicolumn{4}{@{}l}{\emph{Among discarded successors}}\\
+\quad with a different structural key from the retained node & & 5,455 & \\
+\quad with different raw text from the retained node & & 22 & 31\\
+\midrule
+Successors rejected as equal to an ancestor & 5,626 & 5,704 & 5,707\\
+Tactic timeouts & 212 & 214 & 215\\
+New sessions & 205 & 210 & 210\\
+Proposal files generated & 1,675 & 2,941 & 2,375\\
+Proposal files reused & 5,294 & 4,005 & 4,579\\
+Time in Lean & 61,928 & 61,575 & 61,514\\
+Proposal generation time & 1,554 & 2,601 & 2,236\\
+Wall-clock time & 68,311 & 69,072 & 68,668\\
+\end{longtable}\endgroup
+
+\begingroup\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}L{0.5\linewidth}rrr@{}}
+\caption{Stopping reasons for all 640 theorems per policy, before recompilation.}\label{tab:s-stops}\\
+\toprule
+& \textbf{Full expansion} & \textbf{Global, text} & \textbf{Global, stricter}\\\midrule
+\endfirsthead
+\toprule
+& \textbf{Full expansion} & \textbf{Global, text} & \textbf{Global, stricter}\\\midrule
+\endhead
+\bottomrule\endfoot
+Apparent proof found & 242 & 247 & 246\\
+Limit of 1,024 tactic calls & 379 & 375 & 375\\
+No open node left & 3 & 3 & 3\\
+Limit of 600 seconds in Lean & 2 & 2 & 2\\
+Limit of 12 sessions & 6 & 4 & 5\\
+Initial state not reproduced & 6 & 6 & 6\\
+Lean failed during a tactic & 1 & 2 & 2\\
+Path not reproduced after a timeout & 1 & 1 & 1\\
+\end{longtable}\endgroup
+
+\emph{Efficiency.} Full expansion found 78 proofs of at least two steps, exceeding the minimum of 60 in Section~\ref{sec:s-decision}. Of the 640 pairs for the stricter comparison, 631 were complete and therefore eligible for comparing calls. Across these pairs, stricter global pruning reduced calls from 416,203 to 414,175, saving 2,028 calls (0.49\%), or 3.2 per theorem (two-sided 95\% bootstrap interval [0.4, 6.4]). The positive one-sided 95\% lower bound of 0.7 calls met the efficiency criterion.
+
+\emph{Coverage.} Among complete pairs, stricter pruning gained five theorems and textual pruning gained six. Despite these gains, both policies missed \thm{Filter.EventuallyLE.mul_le_mul'}, solved by full expansion in 649 calls. The cause of this loss remains unknown.
+
+Of the nine incomplete pairs under stricter pruning, six had different initial structural keys despite matching text. In a seventh, all policies encountered the same Lean failure before their paths diverged. Of the last two pairs, one involved a Lean process failure during a tactic and the other an unsuccessful replay. The baseline outcome was unavailable for eight pairs. In the remaining pair, full expansion exhausted its budget of 1,024 calls without finding a proof.
+
+Under the prespecified rule, all nine incomplete pairs counted as losses in addition to the one observed loss. With 241 verified baseline successes, the resulting rate was $(1+9)/(241+9)=4.0\%$. The one-sided 95\% Wilson upper bound was 6.6\%, above the 5\% limit. Thus, stricter pruning met the efficiency criterion but did not meet the coverage criterion.
+
+Two sensitivity analyses were post hoc because they were specified after 187 of 640 theorems had been attempted. Excluding the seven pairs in which all policies stopped before their paths diverged gave $3/243$ with an upper bound of 3.0\%. Restricting the analysis to the 241 verified baseline successes gave $1/241$ with an upper bound of 1.8\%. The prespecified decision still uses all nine incomplete pairs.
+
+\clearpage
+\subsection{Potential and observed savings}\label{sec:s-savings}
+
+\emph{Potential savings.} Of $b$ distinct proposals, suppose $k$ qualify and produce $u$ distinct keys, as defined in Section~\ref{sec:s-neural}. Sibling pruning can discard $k-u$ children. If full expansion tried $b$ tactics at each discarded child and all other calls stayed the same, pruning would save $b(k-u)$ calls at the next level. Across 487 first steps in the 32 projects, mean potential savings for BFS-Prover-V2 were 111 calls under the stricter comparison, 116 under textual comparison, and 289 under structural comparison. Under the stricter comparison, ReProver averaged 48 calls saved with sampling and 361 with beam search.
+
+\emph{Observed savings.} In practice, discarding a child saves calls directly only if full expansion would have expanded it. The saving depends on the calls in its subtree. Of 3,272 nonterminal children in breadth-first full expansion, 700 matched an earlier sibling in text and 655 in both keys. In best-first search, stricter pruning discarded 34,632 successors, about 38\% of nonterminal successors passing the ancestor check. Across 640 theorems, it created 56,312 nodes versus 93,753 for full expansion (40\% fewer). However, the baseline expanded only 6,969 of its 93,753 nodes (7.4\%). This left few opportunities to save calls. Exactly which discarded nodes the baseline would have expanded is unknown. With global pruning and the stricter comparison, the observed savings were 11.9\% across 93 breadth-first pairs and 0.49\% across 631 complete best-first pairs. Since the samples, candidate generation, and budgets also differed, this difference cannot be attributed to expansion order alone.
+
+
+\section{Replication materials}\label{sec:s-archives}
+
+\emph{Software and hardware.} The safety and prevalence studies used Lean v4.27.0 on Ubuntu 22.04.5 with an NVIDIA GeForce RTX 3090 Ti. By contrast, the search experiments used LeanDojo 4.20.0, Lean v4.10.0-rc1, and Mathlib commit \texttt{29dcec07} on a second server with two RTX 4090 GPUs. The best-first generator used one GPU with PyTorch 2.6.0 and Transformers 4.57.6. The replication guide lists the exact model revisions, environments, and runtimes.
+
+\emph{Finding a result.} Open \file{REVIEWER_GUIDE.md} at the root of the GitHub repository or in \file{Replication_Guide_v1.23.0.zip} on Zenodo. Look up a theorem, figure, or table number to find the corresponding Lean proof, result file, and archive path. For example, for Table~\ref{tab:s-newtest}, open \file{review/Exp73.json} and select \file{cells} for pairs or \file{primary} for source states.
+
+\emph{Data and code.} The dataset series has DOI \href{https://doi.org/10.5281/zenodo.22110050}{10.5281/zenodo.22110050}. Earlier records are in version 1.22.5 (\href{https://doi.org/10.5281/zenodo.23463036}{10.5281/zenodo.23463036}). For the files prepared for version 1.23.0, see \file{README_v1.23.0.md}. The guide links the studies in Table~\ref{tab:samples} to audit records, field definitions, analysis scripts, and reference outputs. Model weights are excluded.
+
+\emph{Formal verification (\textbf{RQ1}).} With Lean~4.27.0 and Lake, run \texttt{sh verify.sh} in \mbox{\file{formalization/}} to check all ten modules. The proofs in Appendix~A track creation order in the full tree. The Lean proofs establish the same guarantees by comparing queues and tracking the remaining budget at each expansion.
+
+\begin{itemize}
+\item \emph{First proof and budget (Appendices~A.1 and~A.2).} The file \file{Theorem1.lean} verifies Theorem~1 for sibling and global pruning. The file \file{Weaker.lean} proves a common search guarantee and applies it to one-sided idle steps in Theorem~2 and equivalent behavior in Proposition~1. The file \file{SuccessorClasses.lean} verifies Theorem~3 using equality of the sets of other classes reachable in one step. It also verifies Example~2.
+\item \emph{Representative choice and ancestor checks (Appendix~A.3).} The file \file{Corollary.lean} verifies Corollary~1, including runs that exhaust a budget. The files \file{Ancestor.lean} and \file{AncestorChoice.lean} extend the first-proof and representative results to the ancestor checks specified in the article. The files \file{AncestorChecks.lean} and \file{RepresentativeExamples.lean} verify the counterexamples in Sections~\ref{sec:s-fine} and~\ref{sec:s-weak}, respectively.
+\end{itemize}
+
+These proofs establish guarantees for the abstract model. They do not verify the search implementation or establish safety for the experimental comparisons. We checked the proofs found by the searches separately, as described in Section~\ref{sec:s-searchsetup}.
+
+\clearpage
+\section{Counterexamples and an alternative proof argument}\label{sec:s-examples}
+
+Under the assumptions of Corollary~1 of the article, changing a sibling representative preserves the call count. The first example uses a finer ancestor check. The other two omit ancestor checks and relax different assumptions on tactic behavior.
+
+At the root (depth zero), candidates $t_0,t_1,t_2$ produce $a,b,c$, respectively. Only $a$ and $b$ share a key. With group order fixed, the queue is $(a,c)$ or $(b,c)$. The sole candidate $t_0$ at $c$ and $d$ gives $c\to d\to g$. Only $g$ is complete. The limits are depth four and eight expansions.
+
+\subsection{A finer ancestor check}\label{sec:s-fine}
+
+The ancestor check uses state identity, so it distinguishes $a$ and $b$ despite $\kappa(a)=\kappa(b)$. At every nonroot state, the sole candidate is $t_0$. Every tactic maps $a,b$ to $a$, $c$ to $d$, and $d,g$ to $g$. Thus $\kappa$ is safe under Definition~2 and matching states have identical candidate lists.
+
+Keeping $a$ costs three calls at the root and one each at $a$, $c$, and $d$, since the check rejects the self-loop at $a$. By contrast, $a$ is not an ancestor of $b$, so keeping $b$ permits the step from $b$ to $a$. After expanding $c$, the queue is $(a,d)$. Expanding $a$ uses the sixth call, so reaching $g$ from $d$ requires a seventh. With a budget of six calls, only the search that keeps $a$ succeeds.
+
+\subsection{Changing representatives without ancestor checks}\label{sec:s-weak}
+
+Even without ancestor checks, each relaxation in Section~2.4 of the article permits different call counts for different representatives. The examples below satisfy one relaxation each.
+
+\emph{One-sided idle steps.} At $a$ and $b$ the sole candidate is $t_0$. Every tactic fails at $a$ and returns $b$ at $b$. This one-sided success preserves the key, as permitted by Definition~3, but violates Definition~4 at the first position. Keeping $a$ leads to $g$ in six calls. Keeping $b$ adds an idle child, so the queue after expanding $c$ is $(b,d)$. Expanding $b$ again consumes the sixth call, and the proof requires a seventh.
+
+\emph{Equivalent behavior.} Now the list $(t_0,t_1)$ produces $(x,x)$ at $a$ and $(x,y)$ at $b$. The sole candidate $t_0$ fails at both $x$ and $y$. Hence the relation with classes $\{a,b\}$, $\{x,y\}$, and singletons elsewhere satisfies Definition~4. Since $\kappa(x)\ne\kappa(y)$, the two successes of $t_1$ violate Definition~3.
+
+Since sibling pruning groups children by key, keeping $a$ leaves one copy of $x$, whereas keeping $b$ leaves both $x$ and $y$. After expanding $c$, the queues are $(x,d)$ and $(x,y,d)$, respectively. The first search reaches $g$ on call eight. The second spends that call at $y$ and needs a ninth call to finish.
+
+\subsection{Relation to shortest proofs}\label{sec:s-distance}
+
+The following argument applies when breadth-first search retains the first occurrence of each key. It is separate from the Lean proofs described in Section~\ref{sec:s-archives}.
+
+Let $d(s)$ be the minimum number of successful candidate steps from $s$ to completion, or $\infty$ if no proof exists. Under the assumptions of Theorem~3, states in the same class have equal $d$. From any state in the initial class of a proof, one can match each class change in one step and skip steps within a class. Agreement on completion ensures that the new path also completes the proof. Reversing the roles of the states gives equality. Since $\beta=\pi\circ\kappa$, matching states are in the same class.
+
+In fact, equal $d$ for matching states suffices. In the unrestricted breadth-first tree of Appendix~A.1, suppose a node on the first proof path matches an earlier node. The earlier node can finish in no more steps than remain on that path. A shallower node would give a shorter proof. At equal depth, the earlier prefix would give a shorter proof or an equally short one appearing earlier. Either case contradicts the choice of the first proof.
+
+Thus neither policy discards a node on the first proof path. The pruned search expands a subsequence of the original nodes and stops at the same candidate, so the budget argument in Appendix~A.1 applies. Computing $d$ may itself require proof search, which motivates the local conditions in Section~2 of the article.
+\end{document}

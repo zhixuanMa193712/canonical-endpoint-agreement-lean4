@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Test stand-in for `lake env lean --run WORKER REQUEST` (fake pipeline only): answers with fakesem."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import fakesem  # noqa: E402
+
+if len(sys.argv) >= 5 and sys.argv[1:4] == ["env", "lean", "--run"]:
+    fakesem.handle(sys.argv[-1])
+else:
+    sys.stderr.write(f"unsupported: lake {' '.join(sys.argv[1:])}\n")
+    sys.exit(2)

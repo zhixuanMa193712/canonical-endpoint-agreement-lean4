@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.23.0
+
+- Added a reviewer guide linking Figure 1, Tables 1–5, Tables S1–S15 and the formal results to their files. The compact result summaries include archive paths and SHA-256 digests.
+
+- Added the source packages for Exp65–74, one version per study, and the archive index in RESULTS.json.
+- Added offline post hoc analyses and reference outputs, Online Resource 1 and the current Figure 1.
+- Added ten Lean 4.27.0 modules covering Theorems 1–3, Corollary 1, Proposition 1, compatible ancestor checks and counterexamples. The proofs are conditional on the abstract search assumptions.
+- Preserved the archived Exp66 fix1 audit exception documented in README.md. No earlier experiment archive has been rewritten.
+
 ## 1.22.5 — 2026-10-17
 
 Synchronizes the supplementary documentation and the figures with the manuscript

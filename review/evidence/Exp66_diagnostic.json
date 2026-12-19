@@ -1,0 +1,55 @@
+{
+  "audit_file_sha256": "3b6a4c263826024bed744ef1ed4d83cb0b4b9f788f2c45004b00f6ec031f8466",
+  "audit_reproduced_byte_for_byte": true,
+  "exit_code": 2,
+  "checks": {
+    "code_locks": true,
+    "content_store": true,
+    "exp65_results_hash": true,
+    "exp65_start_arm_is_fix1": true,
+    "fix1_only_expected_differences": false,
+    "fix1_protocol": true,
+    "frame_files": true,
+    "measurement_worker_is_exp65": true,
+    "one_root_per_theorem": true,
+    "panels_follow_library": true,
+    "pool_frozen": true,
+    "primary_counts_and_differences_match": true,
+    "protocol_seal": true,
+    "qualification_executed_no_candidate": true,
+    "row_seals": true,
+    "selection_rederived": true,
+    "strict_rule_rederived": true
+  },
+  "unexpected": [
+    {
+      "differences": [
+        "candidate aesop?: /lenient/diagnostic/bytes",
+        "candidate aesop?: /lenient/diagnostic/sha256"
+      ],
+      "root_id": "strict_frame:67ec60342f5a68f10d74"
+    }
+  ],
+  "records": [
+    {
+      "root": "intermediate_roots",
+      "strict_success": false,
+      "lenient_executable": false,
+      "diagnostic": {
+        "bytes": 300,
+        "sha256": "09a86c92b27a9f77c2afed8e445dcbb3a584e38adf57a48a64e9ac7fab400fd9"
+      },
+      "message": "Tactic `simp` failed with a nested error:\n(deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command."
+    },
+    {
+      "root": "intermediate_roots_fix1",
+      "strict_success": false,
+      "lenient_executable": false,
+      "diagnostic": {
+        "bytes": 303,
+        "sha256": "aa810bf5b71ddc8006bba8e2e62a213e9bcb75b04512982bde785ba362efe91d"
+      },
+      "message": "Tactic `simp` failed with a nested error:\n(deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command."
+    }
+  ]
+}

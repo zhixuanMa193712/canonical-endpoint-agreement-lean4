@@ -1,0 +1,33 @@
+name = "firstProof"
+version = "1.0.0"
+defaultTargets = ["Theorem1", "Checks", "Weaker", "Corollary", "ExtraChecks", "Ancestor", "AncestorChoice", "AncestorChecks", "SuccessorClasses", "RepresentativeExamples"]
+
+[[lean_lib]]
+name = "Theorem1"
+
+[[lean_lib]]
+name = "Checks"
+
+[[lean_lib]]
+name = "Weaker"
+
+[[lean_lib]]
+name = "Corollary"
+
+[[lean_lib]]
+name = "ExtraChecks"
+
+[[lean_lib]]
+name = "Ancestor"
+
+[[lean_lib]]
+name = "AncestorChoice"
+
+[[lean_lib]]
+name = "AncestorChecks"
+
+[[lean_lib]]
+name = "SuccessorClasses"
+
+[[lean_lib]]
+name = "RepresentativeExamples"

@@ -1,0 +1,9 @@
+experiment,server,lean_processes,elapsed_time_and_scope
+Exp65 fix1,A,12,26 min
+Exp66 fix1,A,12,21 min
+Exp67,A,12,1.6 h
+Exp69 fix1,A,12,4.3 h
+Exp73,A,12,6.1 h
+Exp74 fix1,A,12,1.5 h
+Exp71,B,1,"6.3 h, 679 searches"
+Exp72 fix1,B,1,"58.0 h, 1,944 searches (1.8 h of generation)"

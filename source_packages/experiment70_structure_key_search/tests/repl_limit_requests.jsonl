@@ -1,0 +1,6 @@
+{"sid": 0, "cmd": "exp70_test_deep 990"}
+{"sid": 0, "cmd": "exp70_test_deep 3000"}
+{"sid": 0, "cmd": "exp70_test_wide 2000"}
+{"sid": 0, "cmd": "exp70_test_wide 60000"}
+{"sid": 0, "cmd": "intro hp"}
+{"sid": 5, "cmd": "exact hp"}

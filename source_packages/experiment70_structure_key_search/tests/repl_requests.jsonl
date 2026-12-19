@@ -1,0 +1,18 @@
+{"sid": 0, "cmd": "intro hp"}
+{"sid": 0, "cmd": "intro x"}
+{"sid": 0, "cmd": "intro"}
+{"sid": 0, "cmd": "exact hq"}
+{"sid": 1, "cmd": "constructor"}
+{"sid": 1, "cmd": "refine ⟨?_, ?_⟩"}
+{"sid": 1, "cmd": "exact ⟨hp, hq, rfl⟩"}
+{"sid": 4, "cmd": "exact hp"}
+{"sid": 7, "cmd": "constructor"}
+{"sid": 8, "cmd": "exact hq"}
+{"sid": 9, "cmd": "sorry"}
+{"sid": 9, "cmd": "have k : Nat := 7"}
+{"sid": 9, "cmd": "let k : Nat := 7"}
+{"sid": 9, "cmd": "rfl"}
+{"sid": 9, "cmd": "decide"}
+{"sid": 0, "cmd": "this is not a tactic"}
+{"sid": 9, "cmd": "show 2 + 2 = 4"}
+{"sid": 9, "cmd": "skip"}

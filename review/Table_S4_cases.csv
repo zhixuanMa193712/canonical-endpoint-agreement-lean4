@@ -1,0 +1,8 @@
+Table S4 row,pair_id,comparison,next tactic,root_id,confirmed,source member
+1,2e1cb60c2aa73f4d1ecd,text,"simp [Nat.prime_def_lt, add_comm, pow_succ]",exp65:strict_frame:732f63be248c6830229c,True,artifacts/v69/key_continuation_fix1/analysis/formal/confirmation.jsonl
+2,5ad42f3a7a4d17b4b8aa,text,ring_nf,exp66:strict_frame:4122df3d70fcf8945869,True,artifacts/v69/key_continuation_fix1/analysis/formal/confirmation.jsonl
+3,8bf88f4925bf123ca659,text,revert step,exp66:strict_frame:081ffabc1d76afb2b04d,True,artifacts/v69/key_continuation_fix1/analysis/formal/confirmation.jsonl
+4,3adaef9df1a8865f3d94,text,ext,exp65:strict_frame:5507bc47d833b7c0dd49,True,artifacts/v69/key_continuation_fix1/analysis/formal/confirmation.jsonl
+5,8fbcd3808567954434c2,struct,simpa,exp65:strict_frame:6dad11e893d8c5d7962e,True,artifacts/v69/key_continuation_fix1/analysis/formal/confirmation.jsonl
+6,63a06fc391fd2103682e,named,aesop,exp65:strict_frame:5fd94586b51eb8d2e8ca,True,artifacts/v69/key_continuation_fix1/analysis/formal/confirmation.jsonl
+7,827b1d3f62dd137e3d68,text,replace h12 := abs_lt.1 h12,exp65:strict_frame:d91d31807f41f4bcb331,True,artifacts/v69/key_continuation_fix1/analysis/formal/confirmation.jsonl

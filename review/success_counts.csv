@@ -1,0 +1,26 @@
+tactic,four_earlier_n96,four_strict_n96,thirtytwo_earlier_n512,thirtytwo_strict_n512
+rfl,4,4,37,37
+assumption,0,0,0,0
+trivial,8,8,54,54
+contradiction,0,0,0,0
+simp,31,24,137,124
+simpa,12,2,28,14
+simp_all,41,31,205,190
+aesop,49,42,255,252
+aesop?,49,42,255,252
+norm_num,88,88,278,278
+omega,0,0,3,3
+linarith,0,0,1,1
+nlinarith,0,0,1,1
+ring,41,41,161,161
+ring_nf,41,41,161,161
+positivity,0,0,1,1
+decide,0,0,17,17
+native_decide,1,1,26,26
+constructor,22,22,165,165
+ext,20,20,45,45
+fun_prop,2,0,0,0
+solve_by_elim,7,7,52,52
+exact?,93,11,451,57
+apply_assumption,5,5,24,24
+Human-written step,96,96,512,509

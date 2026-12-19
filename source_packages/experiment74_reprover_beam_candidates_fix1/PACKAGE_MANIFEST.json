@@ -1,0 +1,128 @@
+{
+  "package": "experiment74_reprover_beam_candidates_fix1",
+  "protocol_version": "experiment74-reprover-beam-candidates-v1",
+  "revision": "fix1",
+  "predecessor_package_sha256": "17b2d610bbfdf439f9a909f93fef804d5229f34a06f46fe96dd10b25149ac339",
+  "files": [
+    {
+      "path": "Experiment65StrictWorker.lean",
+      "bytes": 33231,
+      "sha256": "0412ad1a87c8cf5a3ef5fd7936e866fab3a82b089e1ecdb7b0baf65592e67c76"
+    },
+    {
+      "path": "README_SERVER.md",
+      "bytes": 9738,
+      "sha256": "475cf9ec8a948cccc65fa59783f76f603c53060f3e7abe86d5af9a8e14d2ca16"
+    },
+    {
+      "path": "analyze_exp74.py",
+      "bytes": 20715,
+      "sha256": "3d56850ecd650e0b4be9dd744614f7dfb65a189f7a8cf9ac1475b32d52168f09"
+    },
+    {
+      "path": "audit_exp74.py",
+      "bytes": 9199,
+      "sha256": "420695a5507add1bdc6e4c283bf862b913f4b0620e01a87a0712e5993455dfac"
+    },
+    {
+      "path": "build_exp74_candidates.py",
+      "bytes": 4369,
+      "sha256": "a5beaf6f3ea59ddbbf8a66d8f0ef70aa865ad0ac42ae3c7d947cd7def8832a15"
+    },
+    {
+      "path": "build_exp74_inputs.py",
+      "bytes": 3768,
+      "sha256": "913a532154d60387fbcf64d2647c2d1b7f238fc5cf35bb990ea937a293c64fa2"
+    },
+    {
+      "path": "experiment74_fix1.py",
+      "bytes": 5576,
+      "sha256": "5700bd3d23f4d5692b61454902293393eb5c53aa060bf9ca0e8523eebdb1b5de"
+    },
+    {
+      "path": "experiment74_protocol.py",
+      "bytes": 19755,
+      "sha256": "e8d2a8f0ab2f0d9ef5cf7f1e6dcf47bdad13b8c539a23ce2b92b13885813c1f1"
+    },
+    {
+      "path": "experiment74_worker.py",
+      "bytes": 14376,
+      "sha256": "a1f753a22e6e202579bacbfa1ea25dfabe908ba4fdee6da9c90fd7779050a795"
+    },
+    {
+      "path": "export_exp74.py",
+      "bytes": 3171,
+      "sha256": "4bc7b49c3226894094b522fc2db8bde28528b5b6070b5000b8513a4466032e84"
+    },
+    {
+      "path": "freeze_exp74.py",
+      "bytes": 7363,
+      "sha256": "f9621355a441e0359848bab2de2f51428c8cefc46aac3e411f1587914cd8015a"
+    },
+    {
+      "path": "freeze_exp74_generation.py",
+      "bytes": 3088,
+      "sha256": "bad3aa1d6bc3620d37fc55be56e8c7d6bae528ac7eb12bd4191174d7808a5127"
+    },
+    {
+      "path": "generate_exp74.py",
+      "bytes": 9072,
+      "sha256": "9ab317e9c0b15bee8c209a401fccc6efeda8af296868580a4b541e7b8546401a"
+    },
+    {
+      "path": "make_fix1_root_exp74.py",
+      "bytes": 4530,
+      "sha256": "6df1d60c148e930f67f89c18084daafb225a2070720b29a802e8d82e367be1d1"
+    },
+    {
+      "path": "preflight_exp74.py",
+      "bytes": 10568,
+      "sha256": "4db5487cf58b721f85d195678fef72cfaf975360f12a7e526c95b1fa5999c2b3"
+    },
+    {
+      "path": "run_exp74.py",
+      "bytes": 10114,
+      "sha256": "615974a2bda172ad95e20c6fddcdf0bbbfa76b9c0d8b3471e85f68f4ca1ebef2"
+    },
+    {
+      "path": "run_exp74_server_safe.sh",
+      "bytes": 985,
+      "sha256": "36c53dc63954f9f1ae877b3dfc5f09255e003e81c7c1a8f6deda3760c24a3905"
+    },
+    {
+      "path": "tests/KernelCases.lean",
+      "bytes": 2024,
+      "sha256": "707ac7bc0c28f298bdbda05fca19c59f09510f61783c0003f0c483ff0589f2fb"
+    },
+    {
+      "path": "tests/StrictCases.lean",
+      "bytes": 1091,
+      "sha256": "972a0a90caf00dbb0d98f34e5ea3bcaf94af9847eca796b5bbbfa316d767c320"
+    },
+    {
+      "path": "tests/kernel_cases_expected.json",
+      "bytes": 5932,
+      "sha256": "f6cc6fc869736e6745ae5c857e2904a380a497a365c71dc6255d1db4868b2b22"
+    },
+    {
+      "path": "tests/lean-toolchain",
+      "bytes": 25,
+      "sha256": "d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb"
+    },
+    {
+      "path": "tests/strict_cases_expected.json",
+      "bytes": 3837,
+      "sha256": "4ea2387e3380b46c387fcee78f8306fa8ccab722f180225084e7aed76b1bad3b"
+    },
+    {
+      "path": "tests/test_exp74_static.py",
+      "bytes": 22042,
+      "sha256": "2100000b8791f8824cb7a1a0cfd1addba032fdefe9985d1414adb226e6a69724"
+    },
+    {
+      "path": "verify_exp74_checkouts.py",
+      "bytes": 6400,
+      "sha256": "dbb03540b18a9e6588a4ab6a9ce73c4221069cc5c883d170411e7e3ae707e6ee"
+    }
+  ]
+}

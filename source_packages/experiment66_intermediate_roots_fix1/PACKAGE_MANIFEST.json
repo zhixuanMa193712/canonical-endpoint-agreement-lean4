@@ -1,0 +1,137 @@
+{
+  "package": "experiment66_intermediate_roots_fix1",
+  "protocol_version": "experiment66-intermediate-roots-v1",
+  "revision": "2026-11-06 correction fix1: measurement program version 2, new root intermediate_roots_fix1, start arm from the Exp65 fix1 export",
+  "files": [
+    {
+      "path": "Experiment65StrictWorker.lean",
+      "bytes": 33231,
+      "sha256": "0412ad1a87c8cf5a3ef5fd7936e866fab3a82b089e1ecdb7b0baf65592e67c76"
+    },
+    {
+      "path": "Experiment66EnumerateWorker.lean",
+      "bytes": 13111,
+      "sha256": "3605e7185047ccfdf730b04db41bbf77cc1ba358fb52d264d55d338b83012cc7"
+    },
+    {
+      "path": "README_SERVER.md",
+      "bytes": 6987,
+      "sha256": "075036e3e499df1561ccf4e85687bcfb863d5b12fe470a4e67ace458b951bb0e"
+    },
+    {
+      "path": "analyze_exp66.py",
+      "bytes": 17029,
+      "sha256": "54bbf70b4709f3d29fa9511ee39b39770d9a5b7bdb6ce63ce3c894bbd22662e1"
+    },
+    {
+      "path": "audit_exp66.py",
+      "bytes": 16170,
+      "sha256": "713e2398f421aab89a5efcbb3047d929d244c3db83cc2540091fe73fcb801648"
+    },
+    {
+      "path": "build_exp66_pool.py",
+      "bytes": 10120,
+      "sha256": "00d693e660109afe5df93373c893426bdce6ec1da9a48b46d835a3a79325c105"
+    },
+    {
+      "path": "compare_fix1.py",
+      "bytes": 9661,
+      "sha256": "753f4391d86b2fd89f2aac8bccd812c7fd484956fdfaf0fb7560e8014886e886"
+    },
+    {
+      "path": "enumerate_exp66.py",
+      "bytes": 10509,
+      "sha256": "db8b36b2a482837a1ad5dbda5c436d45ea8b3e2416506ab6b7ced2e24b329a7b"
+    },
+    {
+      "path": "experiment66_protocol.py",
+      "bytes": 19417,
+      "sha256": "c506fa9d4bc00755207a84d6d063e39e212e8da9fab46d0f57b9bb076b2d2662"
+    },
+    {
+      "path": "experiment66_worker.py",
+      "bytes": 14397,
+      "sha256": "28dd08778d70b981bb0ca460ae3c7c358313a6103120042594dc9d47d7d95cf0"
+    },
+    {
+      "path": "export_exp66.py",
+      "bytes": 2997,
+      "sha256": "f8468407cc4277c1381580ae30866f9b8c1252db72d7390f0ddb5859c932ff3a"
+    },
+    {
+      "path": "freeze_exp66.py",
+      "bytes": 12191,
+      "sha256": "5dfe537758c4b98496e1deaa8efd1e9f476249f0cb131861a95b19efce8019f5"
+    },
+    {
+      "path": "make_fix1_root.py",
+      "bytes": 4485,
+      "sha256": "72d003283d8081dfe273ae0cf84d7a03cc0b57460d96c945300b2cf4f8dee6a6"
+    },
+    {
+      "path": "preflight_exp66.py",
+      "bytes": 13863,
+      "sha256": "6fa5bc0c0b66b605542b2a441775f4a221ab73a7231c7cfe10f5ae597be1ac61"
+    },
+    {
+      "path": "qualify_exp66.py",
+      "bytes": 13606,
+      "sha256": "2bb3e152e890c055d3763c8e771d3565b170b644ff02fad99d831cb5e0a5b5c0"
+    },
+    {
+      "path": "run_exp66.py",
+      "bytes": 10020,
+      "sha256": "4e7620edf795f24678d7546d005d680f300bb70d013d3119b69c82d9c7e61882"
+    },
+    {
+      "path": "run_exp66_server_safe.sh",
+      "bytes": 989,
+      "sha256": "e6c61ef60cd47f4ceda6902661b1b7f3fa2bb425316e2ae9778c64f4806c426b"
+    },
+    {
+      "path": "tests/IntermediateCases.lean",
+      "bytes": 995,
+      "sha256": "24b726be0d53ca966ef31f442c8e29ec4dc2de8ee8023a00443c6833315861de"
+    },
+    {
+      "path": "tests/KernelCases.lean",
+      "bytes": 2024,
+      "sha256": "707ac7bc0c28f298bdbda05fca19c59f09510f61783c0003f0c483ff0589f2fb"
+    },
+    {
+      "path": "tests/StrictCases.lean",
+      "bytes": 1091,
+      "sha256": "972a0a90caf00dbb0d98f34e5ea3bcaf94af9847eca796b5bbbfa316d767c320"
+    },
+    {
+      "path": "tests/intermediate_cases_expected.json",
+      "bytes": 20800,
+      "sha256": "ceadee17343ebbc59f095a76707a37a9f8a2a4e3bb2b41e220c275a5841c8ae9"
+    },
+    {
+      "path": "tests/kernel_cases_expected.json",
+      "bytes": 5932,
+      "sha256": "f6cc6fc869736e6745ae5c857e2904a380a497a365c71dc6255d1db4868b2b22"
+    },
+    {
+      "path": "tests/lean-toolchain",
+      "bytes": 25,
+      "sha256": "d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb"
+    },
+    {
+      "path": "tests/strict_cases_expected.json",
+      "bytes": 3837,
+      "sha256": "4ea2387e3380b46c387fcee78f8306fa8ccab722f180225084e7aed76b1bad3b"
+    },
+    {
+      "path": "tests/test_exp66_static.py",
+      "bytes": 8198,
+      "sha256": "be4e8ff9209b880e748e4a0db3e94dd828a5285d18066f8693af6247b2fba265"
+    },
+    {
+      "path": "verify_exp66_checkouts.py",
+      "bytes": 6400,
+      "sha256": "e3185714dce99a14df0abe7ea1186d7356138a73db5b70b856a62dc4f5f6e205"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+import Lean4Repl
+import Exp70Repl
+
+open Lean Meta Elab Tactic
+
+/-- Test only: replace the goal by `t = t`, where `t` is nested `n` deep. -/
+elab "exp70_test_deep " n:num : tactic => do
+  let mut e := mkConst ``Nat.zero
+  for _ in [0:n.getNat] do
+    e := mkApp (mkConst ``Nat.succ) e
+  let goal ← mkFreshExprSyntheticOpaqueMVar (mkApp3 (mkConst ``Eq [levelOne]) (mkConst ``Nat) e e)
+  replaceMainGoal [goal.mvarId!]
+
+/-- Test only: replace the goal by `t = t`, where `t` is a balanced sum of `n` different numerals. -/
+elab "exp70_test_wide " n:num : tactic => do
+  let mut layer : Array Expr := (Array.range n.getNat).map mkNatLit
+  while layer.size > 1 do
+    let mut next : Array Expr := #[]
+    let mut i := 0
+    while i + 1 < layer.size do
+      next := next.push (mkApp2 (mkConst ``Nat.add) layer[i]! layer[i+1]!)
+      i := i + 2
+    if i < layer.size then next := next.push layer[i]!
+    layer := next
+  let e := layer[0]!
+  let goal ← mkFreshExprSyntheticOpaqueMVar (mkApp3 (mkConst ``Eq [levelOne]) (mkConst ``Nat) e e)
+  replaceMainGoal [goal.mvarId!]
+
+set_option maxHeartbeats 0 in
+theorem exp70_limits (p : Prop) : p → p := by
+  REPL_TACTIC
+  sorry

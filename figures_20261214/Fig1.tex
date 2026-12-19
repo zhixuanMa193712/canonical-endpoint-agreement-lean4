@@ -1,0 +1,54 @@
+\documentclass{article}
+\usepackage{amssymb,xcolor,graphicx}
+\usepackage[paperwidth=139mm,paperheight=91mm,margin=4mm]{geometry}
+\pagestyle{empty}
+\begin{document}
+\noindent
+% Exp67, exp65:strict_frame:78a37a6161188714f480. No external figure file.
+\begingroup
+\setlength{\unitlength}{1mm}
+\definecolor{figink}{gray}{0}
+\definecolor{figlight}{gray}{1}
+\newcommand{\fgcode}{\ttfamily\fontsize{8}{9.5}\selectfont\frenchspacing}
+\newcommand{\fglabel}{\rmfamily\fontsize{8}{9.5}\selectfont}
+\newcommand{\fgstate}[3]{\put(#1,#2){\makebox(0,0)[l]{\fcolorbox{figink}{figlight}{\fgcode\shortstack[l]{#3}}}}}
+\newcommand{\fgtac}[2]{\put(3,#1){\makebox(0,0)[l]{\fgcode #2}}}
+\newcommand{\fgline}[3]{\put(#1,#2){\line(1,0){#3}}}
+\newcommand{\fgjoin}[1]{\put(38,#1){\makebox(5,0)[r]{\resizebox{5mm}{1.55mm}{$\rightarrow$}}}}
+\setlength{\fboxsep}{3pt}
+\color{figink}
+\begin{picture}(119,76)
+\put(0,73.5){\makebox(0,0)[l]{\fglabel\bfseries Proof state before the human-written step}}
+\fgstate{0}{66.5}{q : $\mathbb{N}$\\$\vdash$ nextDigit q = 2 $\leftrightarrow$ $\neg$Odd q}
+\put(48,69){\makebox(0,0)[l]{\fglabel aint26-lean-solutions}}
+\put(48,64.8){\makebox(0,0)[l]{\fgcode AINT26.Problem67.nextDigit\_eq\_two\_iff}}
+\put(1,2.5){\line(0,1){59.5}}
+\put(1,57.4){\line(1,0){1.4}}
+\fgtac{57.4}{simp [nextDigit]}
+\multiput(29,57.4)(1.25,0){7}{\line(1,0){0.7}}\fgjoin{57.4}
+\fgstate{44}{57.4}{no goals}
+\put(64,57.4){\makebox(0,0)[l]{\fglabel Human-written step used for replay}}
+\put(3,50.8){\makebox(0,0)[l]{\fglabel\bfseries Candidate tactics}}
+\put(44,50.8){\makebox(0,0)[l]{\fglabel\bfseries Successor states and other outcomes}}
+\fgline{1}{46}{1.4}\fgline{1}{42}{1.4}\fgline{1}{38}{1.4}
+\fgtac{46}{unfold nextDigit}
+\fgtac{42}{dsimp only [nextDigit]}
+\fgtac{38}{dsimp [nextDigit]}
+\fgline{29}{46}{9}\fgline{37}{42}{1}\fgline{30}{38}{8}
+\put(38,38){\line(0,1){8}}\fgjoin{42}
+\fgstate{44}{42}{q : $\mathbb{N}$\\$\vdash$ (if Odd q then 1 else 2) = 2 $\leftrightarrow$ $\neg$Odd q}
+\fgline{1}{31}{1.4}\fgline{1}{27}{1.4}\fgline{1}{23}{1.4}
+\fgtac{31}{cases' q with q}
+\fgtac{27}{cases' q with q q}
+\fgtac{23}{cases' q with q hyp}
+\fgline{27}{31}{11}\fgline{30}{27}{8}\fgline{33}{23}{5}
+\put(38,23){\line(0,1){8}}\fgjoin{27}
+\fgstate{44}{27}{case zero\\$\vdash$ nextDigit 0 = 2 $\leftrightarrow$ $\neg$Odd 0\\[1mm]case succ\\q : $\mathbb{N}$\\$\vdash$ nextDigit (q + 1) = 2 $\leftrightarrow$ $\neg$Odd (q + 1)}
+\newcommand{\fgrest}[3]{\fgline{1}{#1}{1.4}\put(3,#1){\makebox(0,0)[l]{\fglabel #2 other tactics}}\put(25,#1){\line(1,0){13}}\put(38,#1){\makebox(5,0)[r]{\resizebox{5mm}{1.55mm}{$\rightarrow$}}}\put(44,#1){\makebox(0,0)[l]{\fglabel #3}}}
+\fgrest{14.5}{15}{15 other distinct successor states}
+\fgrest{8.5}{9}{All goals closed}
+\fgrest{2.5}{24}{Tactic failed}
+\end{picture}
+\endgroup
+
+\end{document}

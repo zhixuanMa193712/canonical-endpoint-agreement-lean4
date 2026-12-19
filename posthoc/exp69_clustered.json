@@ -1,0 +1,248 @@
+{
+ "label": "post hoc",
+ "seed": 690171,
+ "replicates": 10000,
+ "cells": {
+  "text|text_only": {
+   "all_failures": {
+    "pairs": 928,
+    "states": 157,
+    "projects": 34,
+    "failing": 353,
+    "failing_states": 72,
+    "failing_projects": 21,
+    "share": 0.38038793103448276,
+    "cluster_95": [
+     0.2093987560469938,
+     0.6175637393767706
+    ],
+    "equal_weight_share": 0.3246883466488534
+   },
+   "remaining": {
+    "pairs": 928,
+    "states": 157,
+    "projects": 34,
+    "failing": 54,
+    "failing_states": 20,
+    "failing_projects": 12,
+    "share": 0.05818965517241379,
+    "cluster_95": [
+     0.015274463007159905,
+     0.1717325227963526
+    ],
+    "equal_weight_share": 0.12372198879551821
+   }
+  },
+  "text|both": {
+   "all_failures": {
+    "pairs": 1997,
+    "states": 516,
+    "projects": 36,
+    "failing": 8,
+    "failing_states": 5,
+    "failing_projects": 5,
+    "share": 0.00400600901352028,
+    "cluster_95": [
+     0.0,
+     0.011043622308117063
+    ],
+    "equal_weight_share": 0.007423023221634332
+   },
+   "remaining": {
+    "pairs": 1997,
+    "states": 516,
+    "projects": 36,
+    "failing": 0,
+    "failing_states": 0,
+    "failing_projects": 0,
+    "share": 0.0,
+    "cluster_95": [
+     0.0,
+     0.0
+    ],
+    "equal_weight_share": 0.0
+   }
+  },
+  "struct|struct_only": {
+   "all_failures": {
+    "pairs": 37186,
+    "states": 583,
+    "projects": 36,
+    "failing": 34709,
+    "failing_states": 532,
+    "failing_projects": 36,
+    "share": 0.9333889098047652,
+    "cluster_95": [
+     0.8574772155040958,
+     0.9758144283845442
+    ],
+    "equal_weight_share": 0.84940007077375
+   },
+   "remaining": {
+    "pairs": 37186,
+    "states": 583,
+    "projects": 36,
+    "failing": 34708,
+    "failing_states": 531,
+    "failing_projects": 36,
+    "share": 0.9333620179637498,
+    "cluster_95": [
+     0.8574417532536615,
+     0.9758019939812066
+    ],
+    "equal_weight_share": 0.8468748182484975
+   }
+  },
+  "struct|both": {
+   "all_failures": {
+    "pairs": 1997,
+    "states": 516,
+    "projects": 36,
+    "failing": 1,
+    "failing_states": 1,
+    "failing_projects": 1,
+    "share": 0.000500751126690035,
+    "cluster_95": [
+     0.0,
+     0.0025252525252525255
+    ],
+    "equal_weight_share": 0.0008680555555555555
+   },
+   "remaining": {
+    "pairs": 1997,
+    "states": 516,
+    "projects": 36,
+    "failing": 0,
+    "failing_states": 0,
+    "failing_projects": 0,
+    "share": 0.0,
+    "cluster_95": [
+     0.0,
+     0.0
+    ],
+    "equal_weight_share": 0.0
+   }
+  },
+  "named|text_only": {
+   "all_failures": {
+    "pairs": 623,
+    "states": 67,
+    "projects": 21,
+    "failing": 230,
+    "failing_states": 37,
+    "failing_projects": 17,
+    "share": 0.36918138041733545,
+    "cluster_95": [
+     0.18507890961262555,
+     0.7182320441988951
+    ],
+    "equal_weight_share": 0.5081769919469024
+   },
+   "remaining": {
+    "pairs": 623,
+    "states": 67,
+    "projects": 21,
+    "failing": 24,
+    "failing_states": 7,
+    "failing_projects": 5,
+    "share": 0.038523274478330656,
+    "cluster_95": [
+     0.0026019080659150044,
+     0.2
+    ],
+    "equal_weight_share": 0.12078373015873016
+   }
+  },
+  "named|struct_only": {
+   "all_failures": {
+    "pairs": 167,
+    "states": 66,
+    "projects": 32,
+    "failing": 3,
+    "failing_states": 3,
+    "failing_projects": 3,
+    "share": 0.017964071856287425,
+    "cluster_95": [
+     0.0,
+     0.05154639175257732
+    ],
+    "equal_weight_share": 0.017361111111111112
+   },
+   "remaining": {
+    "pairs": 167,
+    "states": 66,
+    "projects": 32,
+    "failing": 2,
+    "failing_states": 2,
+    "failing_projects": 2,
+    "share": 0.011976047904191617,
+    "cluster_95": [
+     0.0,
+     0.040229885057471264
+    ],
+    "equal_weight_share": 0.006944444444444444
+   }
+  },
+  "named|both": {
+   "all_failures": {
+    "pairs": 1997,
+    "states": 516,
+    "projects": 36,
+    "failing": 1,
+    "failing_states": 1,
+    "failing_projects": 1,
+    "share": 0.000500751126690035,
+    "cluster_95": [
+     0.0,
+     0.0025252525252525255
+    ],
+    "equal_weight_share": 0.0008680555555555555
+   },
+   "remaining": {
+    "pairs": 1997,
+    "states": 516,
+    "projects": 36,
+    "failing": 0,
+    "failing_states": 0,
+    "failing_projects": 0,
+    "share": 0.0,
+    "cluster_95": [
+     0.0,
+     0.0
+    ],
+    "equal_weight_share": 0.0
+   }
+  }
+ },
+ "instances": {
+  "named|both|result_differs_numbering_only": 1,
+  "named|struct_only|result_differs_other": 4,
+  "named|struct_only|success_differs_stutter": 1,
+  "named|text_only|result_differs_other": 20,
+  "named|text_only|success_differs_progress": 30,
+  "named|text_only|success_differs_stutter": 472,
+  "struct|both|result_differs_numbering_only": 1,
+  "struct|struct_only|result_differs_other": 9892,
+  "struct|struct_only|success_differs_progress": 212364,
+  "struct|struct_only|success_differs_stutter": 841,
+  "text|both|result_differs_numbering_only": 11,
+  "text|text_only|result_differs_numbering_only": 2,
+  "text|text_only|result_differs_other": 43,
+  "text|text_only|success_differs_progress": 70,
+  "text|text_only|success_differs_stutter": 795
+ },
+ "weighted_by_population": {
+  "text": {
+   "failing": 0.03074021671619561,
+   "remaining": 0.0041331802525832375
+  },
+  "struct": {
+   "failing": 0.7038314298891923,
+   "remaining": 0.7036879346349573
+  },
+  "named": {
+   "failing": 0.018494439268557046,
+   "remaining": 0.0020112941904540885
+  }
+ }
+}

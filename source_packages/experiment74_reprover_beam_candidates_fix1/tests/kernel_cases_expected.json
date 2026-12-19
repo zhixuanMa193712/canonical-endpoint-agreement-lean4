@@ -1,0 +1,250 @@
+{
+ "source": "KernelCases.lean",
+ "program": "measurement program version 2 (correction fix1); version 1 fails the cases let_in_context, have_with_type, data_goal, data_goal_with_let and universe_in_header",
+ "cases": [
+  {
+   "name": "let_in_context",
+   "anchor": "theorem kc_let (a : Nat) : a + 0 = a := by\n  let b := a\n  have hb : b = a := rfl\n  ",
+   "tactic_text": "omega",
+   "decl": "kc_let",
+   "root": {
+    "authored_strict_success": true
+   },
+   "candidates": [
+    {
+     "tactic": "omega",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "simp",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "exact Nat.add_zero a",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    }
+   ]
+  },
+  {
+   "name": "have_with_type",
+   "anchor": "theorem kc_have (a : Nat) : a + 0 = a := by\n  have h : a = a := rfl\n  ",
+   "tactic_text": "omega",
+   "decl": "kc_have",
+   "root": {
+    "authored_strict_success": true
+   },
+   "candidates": [
+    {
+     "tactic": "omega",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "simp",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    }
+   ]
+  },
+  {
+   "name": "control_intro",
+   "anchor": "  intro n hn\n  ",
+   "tactic_text": "exact hp",
+   "decl": "kc_intro",
+   "root": {
+    "authored_strict_success": true
+   },
+   "candidates": [
+    {
+     "tactic": "exact hp",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "assumption",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "simp",
+     "lenient_executable": false,
+     "strict_success": false,
+     "strict_failure_reason": "lenient_failure"
+    }
+   ]
+  },
+  {
+   "name": "data_goal",
+   "anchor": "theorem kc_dec (n : Nat) : n = n := by\n  have key : Decidable (n = n) := by\n    ",
+   "tactic_text": "exact instDecidableEqNat n n",
+   "decl": "kc_dec",
+   "root": {
+    "authored_strict_success": true
+   },
+   "candidates": [
+    {
+     "tactic": "infer_instance",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "exact Classical.propDecidable _",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    }
+   ]
+  },
+  {
+   "name": "data_goal_with_let",
+   "anchor": "  have key : Decidable (m = n) := by\n    ",
+   "tactic_text": "exact instDecidableEqNat m n",
+   "decl": "kc_dec_let",
+   "root": {
+    "authored_strict_success": true
+   },
+   "candidates": [
+    {
+     "tactic": "infer_instance",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "exact Classical.propDecidable _",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    }
+   ]
+  },
+  {
+   "name": "universe_in_header",
+   "anchor": "(⟨i, by ",
+   "tactic_text": "omega",
+   "decl": "kc_univ_header",
+   "root": {
+    "authored_strict_success": true
+   },
+   "candidates": [
+    {
+     "tactic": "omega",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "exact Nat.lt_add_right _ h",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    }
+   ]
+  },
+  {
+   "name": "ill_typed",
+   "anchor": "theorem kc_bad (a : Nat) : a = a + 1 := by\n  ",
+   "tactic_text": "kc_bad_close",
+   "decl": "kc_bad",
+   "root": {
+    "authored_strict_success": false,
+    "authored_strict_failure_reason": "kernel"
+   },
+   "candidates": [
+    {
+     "tactic": "kc_bad_close",
+     "lenient_executable": true,
+     "strict_success": false,
+     "strict_failure_reason": "kernel",
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "omega",
+     "lenient_executable": false,
+     "strict_success": false,
+     "strict_failure_reason": "lenient_failure"
+    }
+   ]
+  },
+  {
+   "name": "ill_typed_with_let",
+   "anchor": "theorem kc_bad_let (a : Nat) : a = a + 1 := by\n  let b := a\n  ",
+   "tactic_text": "kc_bad_close",
+   "decl": "kc_bad_let",
+   "root": {
+    "authored_strict_success": false,
+    "authored_strict_failure_reason": "kernel"
+   },
+   "candidates": [
+    {
+     "tactic": "kc_bad_close",
+     "lenient_executable": true,
+     "strict_success": false,
+     "strict_failure_reason": "kernel",
+     "strict_goal_count": 0
+    }
+   ]
+  },
+  {
+   "name": "ill_typed_data_goal",
+   "anchor": "theorem kc_bad_data (n : Nat) : n = n := by\n  have key : Decidable (n = n) := by\n    ",
+   "tactic_text": "kc_bad_close",
+   "decl": "kc_bad_data",
+   "root": {
+    "authored_strict_success": false,
+    "authored_strict_failure_reason": "kernel"
+   },
+   "candidates": [
+    {
+     "tactic": "kc_bad_close",
+     "lenient_executable": true,
+     "strict_success": false,
+     "strict_failure_reason": "kernel",
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "infer_instance",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    }
+   ]
+  },
+  {
+   "name": "universe_only_in_proof",
+   "anchor": "theorem kc_univ_proof (n : Nat) : True := by\n  ",
+   "tactic_text": "kc_univ_close",
+   "decl": "kc_univ_proof",
+   "root": {
+    "authored_strict_success": false,
+    "authored_strict_failure_reason": "kernel"
+   },
+   "candidates": [
+    {
+     "tactic": "kc_univ_close",
+     "lenient_executable": true,
+     "strict_success": false,
+     "strict_failure_reason": "kernel",
+     "strict_goal_count": 0
+    },
+    {
+     "tactic": "trivial",
+     "lenient_executable": true,
+     "strict_success": true,
+     "strict_goal_count": 0
+    }
+   ]
+  }
+ ]
+}

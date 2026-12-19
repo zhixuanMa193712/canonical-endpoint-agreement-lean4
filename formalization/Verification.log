@@ -1,0 +1,189 @@
+Lean (version 4.27.0, arm64-apple-darwin24.6.0, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+ℹ [2/21] Built Theorem1 (2.7s)
+info: Theorem1.lean:723:0: 'FirstProof.theorem1_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Theorem1.lean:725:0: 'FirstProof.replay_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Theorem1.lean:726:0: 'FirstProof.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Theorem1.lean:727:0: 'FirstProof.finds_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Theorem1.lean:728:0: 'FirstProof.theorem1_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Theorem1.lean:730:0: 'FirstProof.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Theorem1.lean:731:0: 'FirstProof.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Theorem1.lean:732:0: 'FirstProof.theorem1_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/21] Built Checks (483ms)
+info: Checks.lean:85:0: some { last := { state := (5, false), script := [0, 3, 5, 6], positions := [1, 1, 1, 1] },
+  expansions := 8,
+  calls := 18 }
+info: Checks.lean:86:0: some { last := { state := (5, false), script := [0, 3, 5, 6], positions := [1, 1, 1, 1] },
+  expansions := 6,
+  calls := 14 }
+info: Checks.lean:87:0: some { last := { state := (5, false), script := [0, 3, 5, 6], positions := [1, 1, 1, 1] },
+  expansions := 5,
+  calls := 12 }
+ℹ [6/21] Built Corollary (550ms)
+info: Corollary.lean:230:0: 'FirstProof.Representatives.corollary1' depends on axioms: [propext, Quot.sound]
+info: Corollary.lean:231:0: 'FirstProof.Representatives.corollary1_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/21] Built Weaker (720ms)
+info: Weaker.lean:352:0: 'FirstProof.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weaker.lean:353:0: 'FirstProof.proposition1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weaker.lean:354:0: 'FirstProof.finer' depends on axioms: [propext]
+info: Weaker.lean:385:0: 'FirstProof.theorem2_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weaker.lean:386:0: 'FirstProof.proposition1_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [10/21] Built ExtraChecks (408ms)
+ℹ [12/21] Built SuccessorClasses (446ms)
+info: SuccessorClasses.lean:73:0: 'FirstProof.SuccessorClasses.theorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SuccessorClasses.lean:74:0: 'FirstProof.SuccessorClasses.theorem3_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SuccessorClasses.lean:126:0: 'FirstProof.SuccessorClasses.transfer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SuccessorClasses.lean:127:0: 'FirstProof.SuccessorClasses.local_idle_transfer' does not depend on any axioms
+info: SuccessorClasses.lean:128:0: 'FirstProof.SuccessorClasses.separation' depends on axioms: [propext]
+info: SuccessorClasses.lean:129:0: 'FirstProof.SuccessorClasses.tinyWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/21] Built RepresentativeExamples (479ms)
+info: RepresentativeExamples.lean:98:0: 'FirstProof.RepresentativeExamples.idleNotPositional' depends on axioms: [propext]
+info: RepresentativeExamples.lean:99:0: 'FirstProof.RepresentativeExamples.positionalNotIdle' depends on axioms: [propext]
+info: RepresentativeExamples.lean:100:0: 'FirstProof.RepresentativeExamples.idleExample' depends on axioms: [propext]
+info: RepresentativeExamples.lean:101:0: 'FirstProof.RepresentativeExamples.behaviorExample' depends on axioms: [propext]
+info: RepresentativeExamples.lean:102:0: { retained := [FirstProof.RepresentativeExamples.St.root,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.c,
+               FirstProof.RepresentativeExamples.St.d,
+               FirstProof.RepresentativeExamples.St.goal],
+  stop := FirstProof.Representatives.Stop.proof (FirstProof.RepresentativeExamples.St.goal),
+  expansions := 4,
+  calls := 6 }
+info: RepresentativeExamples.lean:103:0: { retained := [FirstProof.RepresentativeExamples.St.root,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.c,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.d,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.goal],
+  stop := FirstProof.Representatives.Stop.proof (FirstProof.RepresentativeExamples.St.goal),
+  expansions := 5,
+  calls := 7 }
+info: RepresentativeExamples.lean:104:0: { retained := [FirstProof.RepresentativeExamples.St.root,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.c,
+               FirstProof.RepresentativeExamples.St.x,
+               FirstProof.RepresentativeExamples.St.d,
+               FirstProof.RepresentativeExamples.St.goal],
+  stop := FirstProof.Representatives.Stop.proof (FirstProof.RepresentativeExamples.St.goal),
+  expansions := 5,
+  calls := 8 }
+info: RepresentativeExamples.lean:105:0: { retained := [FirstProof.RepresentativeExamples.St.root,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.c,
+               FirstProof.RepresentativeExamples.St.x,
+               FirstProof.RepresentativeExamples.St.y,
+               FirstProof.RepresentativeExamples.St.d,
+               FirstProof.RepresentativeExamples.St.goal],
+  stop := FirstProof.Representatives.Stop.proof (FirstProof.RepresentativeExamples.St.goal),
+  expansions := 6,
+  calls := 9 }
+ℹ [16/21] Built Ancestor (823ms)
+info: Ancestor.lean:576:0: 'FirstProof.Ancestor.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ancestor.lean:577:0: 'FirstProof.Ancestor.finds_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ancestor.lean:578:0: 'FirstProof.Ancestor.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ancestor.lean:579:0: 'FirstProof.Ancestor.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ancestor.lean:580:0: 'FirstProof.Ancestor.proposition1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ancestor.lean:581:0: 'FirstProof.Ancestor.same_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ancestor.lean:582:0: 'FirstProof.Ancestor.ancestor_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ancestor.lean:583:0: 'FirstProof.Ancestor.global_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ancestor.lean:584:0: 'FirstProof.Ancestor.replay_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18/21] Built AncestorChoice (402ms)
+info: AncestorChoice.lean:184:0: 'FirstProof.Ancestor.Choice.corollary1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AncestorChoice.lean:185:0: 'FirstProof.Ancestor.Choice.corollary1_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/21] Built AncestorChecks (292ms)
+info: AncestorChecks.lean:112:0: 'FirstProof.Ancestor.Tests.finer_counterexample' depends on axioms: [propext]
+Build completed successfully (21 jobs).
+Checking Theorem1.lean
+'FirstProof.theorem1_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.replay_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.finds_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.theorem1_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.theorem1_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Corollary.lean
+'FirstProof.Representatives.corollary1' depends on axioms: [propext, Quot.sound]
+'FirstProof.Representatives.corollary1_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Weaker.lean
+'FirstProof.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.proposition1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.finer' depends on axioms: [propext]
+'FirstProof.theorem2_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.proposition1_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Checks.lean
+some { last := { state := (5, false), script := [0, 3, 5, 6], positions := [1, 1, 1, 1] },
+  expansions := 8,
+  calls := 18 }
+some { last := { state := (5, false), script := [0, 3, 5, 6], positions := [1, 1, 1, 1] },
+  expansions := 6,
+  calls := 14 }
+some { last := { state := (5, false), script := [0, 3, 5, 6], positions := [1, 1, 1, 1] },
+  expansions := 5,
+  calls := 12 }
+Checking ExtraChecks.lean
+Checking Ancestor.lean
+'FirstProof.Ancestor.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.finds_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.proposition1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.same_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.ancestor_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.global_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.replay_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AncestorChoice.lean
+'FirstProof.Ancestor.Choice.corollary1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.Ancestor.Choice.corollary1_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AncestorChecks.lean
+'FirstProof.Ancestor.Tests.finer_counterexample' depends on axioms: [propext]
+Checking SuccessorClasses.lean
+'FirstProof.SuccessorClasses.theorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.SuccessorClasses.theorem3_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.SuccessorClasses.transfer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstProof.SuccessorClasses.local_idle_transfer' does not depend on any axioms
+'FirstProof.SuccessorClasses.separation' depends on axioms: [propext]
+'FirstProof.SuccessorClasses.tinyWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RepresentativeExamples.lean
+'FirstProof.RepresentativeExamples.idleNotPositional' depends on axioms: [propext]
+'FirstProof.RepresentativeExamples.positionalNotIdle' depends on axioms: [propext]
+'FirstProof.RepresentativeExamples.idleExample' depends on axioms: [propext]
+'FirstProof.RepresentativeExamples.behaviorExample' depends on axioms: [propext]
+{ retained := [FirstProof.RepresentativeExamples.St.root,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.c,
+               FirstProof.RepresentativeExamples.St.d,
+               FirstProof.RepresentativeExamples.St.goal],
+  stop := FirstProof.Representatives.Stop.proof (FirstProof.RepresentativeExamples.St.goal),
+  expansions := 4,
+  calls := 6 }
+{ retained := [FirstProof.RepresentativeExamples.St.root,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.c,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.d,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.goal],
+  stop := FirstProof.Representatives.Stop.proof (FirstProof.RepresentativeExamples.St.goal),
+  expansions := 5,
+  calls := 7 }
+{ retained := [FirstProof.RepresentativeExamples.St.root,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.c,
+               FirstProof.RepresentativeExamples.St.x,
+               FirstProof.RepresentativeExamples.St.d,
+               FirstProof.RepresentativeExamples.St.goal],
+  stop := FirstProof.Representatives.Stop.proof (FirstProof.RepresentativeExamples.St.goal),
+  expansions := 5,
+  calls := 8 }
+{ retained := [FirstProof.RepresentativeExamples.St.root,
+               FirstProof.RepresentativeExamples.St.a,
+               FirstProof.RepresentativeExamples.St.c,
+               FirstProof.RepresentativeExamples.St.x,
+               FirstProof.RepresentativeExamples.St.y,
+               FirstProof.RepresentativeExamples.St.d,
+               FirstProof.RepresentativeExamples.St.goal],
+  stop := FirstProof.Representatives.Stop.proof (FirstProof.RepresentativeExamples.St.goal),
+  expansions := 6,
+  calls := 9 }
+All ten Lean modules passed.

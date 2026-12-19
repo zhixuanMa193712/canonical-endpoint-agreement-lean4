@@ -1,0 +1,82 @@
+{
+  "source": "StrictCases.lean",
+  "cases": [
+    {
+      "name": "self_reference_root",
+      "anchor": "@[simp] theorem myf_eq (n : Nat) : myf n = n := by\n  ",
+      "tactic_text": "rfl",
+      "decl": "myf_eq",
+      "root": {"envBeforeAvailable": true, "declInEnvBefore": false, "declInCommandEnv": true,
+               "theoremStart": true, "authored_strict_success": true},
+      "candidates": [
+        {"tactic": "simp", "lenient_executable": true, "audit_self_reference": true,
+         "strict_success": false, "strict_failure_reason": "strict_exception"},
+        {"tactic": "exact?", "lenient_executable": true, "audit_self_reference": true,
+         "audit_has_messages": true},
+        {"tactic": "rfl", "lenient_executable": true, "audit_self_reference": false,
+         "strict_success": true},
+        {"tactic": "sorry", "lenient_executable": true, "strict_success": false,
+         "strict_failure_reason": "sorry"},
+        {"tactic": "exact nonexistent_lemma", "lenient_executable": true,
+         "audit_error_messages_positive": true, "strict_success": false,
+         "strict_failure_reason": "strict_exception"},
+        {"tactic": "simp [does_not_exist]", "lenient_executable": true,
+         "audit_error_messages_positive": true, "strict_success": false,
+         "strict_failure_reason": "strict_exception"},
+        {"tactic": "exp65_bad_close", "lenient_executable": true, "strict_success": false,
+         "strict_failure_reason": "kernel"},
+        {"tactic": "exp65_dangling", "lenient_executable": true, "strict_success": false,
+         "strict_failure_reason": "kernel"},
+        {"tactic": "exact myf_eq n", "lenient_executable": true, "strict_success": false,
+         "strict_failure_reason": "recursive_self_use"},
+        {"tactic": "decide", "lenient_executable": false, "strict_success": false,
+         "strict_failure_reason": "lenient_failure"}
+      ]
+    },
+    {
+      "name": "nonterminal_root",
+      "anchor": "theorem two_steps (a b : Nat) (h : a = b) : b = a := by\n  ",
+      "tactic_text": "subst h",
+      "decl": "two_steps",
+      "root": {"envBeforeAvailable": true, "theoremStart": true, "authored_strict_success": true},
+      "candidates": [
+        {"tactic": "subst h", "lenient_executable": true, "strict_success": true, "strict_goal_count": 1},
+        {"tactic": "omega", "lenient_executable": true, "strict_success": true, "strict_goal_count": 0},
+        {"tactic": "intro x", "lenient_executable": false, "strict_success": false}
+      ]
+    },
+    {
+      "name": "second_step_root",
+      "anchor": "  subst h\n  ",
+      "tactic_text": "rfl",
+      "decl": "two_steps",
+      "root": {"theoremStart": false, "authored_strict_success": true},
+      "candidates": [
+        {"tactic": "rfl", "lenient_executable": true, "strict_success": true}
+      ]
+    },
+    {
+      "name": "command_constant_root",
+      "anchor": "theorem match_stmt (n : Nat) : (match n with | 0 => 1 | _ + 1 => 2) > 0 := by\n  ",
+      "tactic_text": "cases n <;> decide",
+      "decl": "match_stmt",
+      "root": {"envBeforeAvailable": false, "envMode": "command_env_fallback",
+               "authored_strict_success": false},
+      "candidates": [
+        {"tactic": "cases n <;> simp", "lenient_executable": true, "strict_success": true}
+      ]
+    },
+    {
+      "name": "generated_constant_root",
+      "anchor": "theorem small_decide : 2 + 2 = 4 := by\n  ",
+      "tactic_text": "decide",
+      "decl": "small_decide",
+      "root": {"envBeforeAvailable": true, "theoremStart": true, "authored_strict_success": true},
+      "candidates": [
+        {"tactic": "native_decide", "lenient_executable": true, "strict_success": true,
+         "strict_new_constants_nonempty": true},
+        {"tactic": "decide", "lenient_executable": true, "strict_success": true}
+      ]
+    }
+  ]
+}

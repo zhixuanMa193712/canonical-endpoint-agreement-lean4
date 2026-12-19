@@ -1,0 +1,117 @@
+{
+  "package": "experiment68_search_policies",
+  "protocol_version": "experiment68-search-policies-v1",
+  "revision": "1",
+  "files": [
+    {
+      "path": "README_SERVER.md",
+      "bytes": 7589,
+      "sha256": "6409924c072a6b78c26d3d35a7d91b60b2cc30673aa6bc88dd7508a5f7c77e6e"
+    },
+    {
+      "path": "analyze_exp68.py",
+      "bytes": 31941,
+      "sha256": "b9b019bb147916483af3240f7dfde4fe246753031e6ffb582e26b07aac0dfde6"
+    },
+    {
+      "path": "audit_exp68.py",
+      "bytes": 15349,
+      "sha256": "ddd7720e13f12adfbb6433738fd3782961ad0707e7807ea59630425138b774d4"
+    },
+    {
+      "path": "build_exp68_targets.py",
+      "bytes": 9760,
+      "sha256": "b3bbd7c2fabf28b78d28644b602cc57590213a5785317cfc830c531b71904dc7"
+    },
+    {
+      "path": "experiment68_dojo.py",
+      "bytes": 3941,
+      "sha256": "79669f6f8f2f2fe1bd5e04fc90f6f23b9018f00d6155cbebddc1035bd00def3c"
+    },
+    {
+      "path": "experiment68_policy_worker.py",
+      "bytes": 13030,
+      "sha256": "e3316ee9d1e38c835fd9191539207e661759e17f23d0f10e411f6bd5e0775123"
+    },
+    {
+      "path": "experiment68_protocol.py",
+      "bytes": 14789,
+      "sha256": "ee9c934e33c64088686c86687411915dce6f75b46a9a1d3f0891ba82dc7e7d77"
+    },
+    {
+      "path": "experiment68_qualification_worker.py",
+      "bytes": 6240,
+      "sha256": "0649a4960298b09587edc761b177b1b21af0426de326ff0d724195a144952c08"
+    },
+    {
+      "path": "experiment68_source.py",
+      "bytes": 5499,
+      "sha256": "53b9e5d71460a99fc230fb2b7350b9ca4e8d06440f5b4fa999ed7e383025e7da"
+    },
+    {
+      "path": "export_exp68.py",
+      "bytes": 3444,
+      "sha256": "1ec4c94fc13c13e7d72afddd87d3a809cf3336b4b15dc852b761e8d241486b79"
+    },
+    {
+      "path": "freeze_exp68.py",
+      "bytes": 11543,
+      "sha256": "96325557bfcbbc733abf9224ec5eb92869ad61a53ab2956146be5123ce2725a9"
+    },
+    {
+      "path": "recompile_exp68.py",
+      "bytes": 8522,
+      "sha256": "13de27d1a38a8bcd5c327b90d8944e5bd26b0570ba1b4855abf60c3d57742227"
+    },
+    {
+      "path": "requalify_exp68.py",
+      "bytes": 7827,
+      "sha256": "2411afe85a269a5efb80ed79cc74243702727ac1aae8fd1d82c1cbc7fa1c3522"
+    },
+    {
+      "path": "run_exp68.py",
+      "bytes": 7693,
+      "sha256": "1853f2efd3cad1d781b0914d56cb70517f6ff1aa5d9faeec512de9565f83a8c3"
+    },
+    {
+      "path": "run_exp68_server_safe.sh",
+      "bytes": 1470,
+      "sha256": "2606c245424461938942d267992f65d30228d0499b8bfacbc6ac4201fcf86f9b"
+    },
+    {
+      "path": "tests/fake_pipeline/bin/lake",
+      "bytes": 1482,
+      "sha256": "0e3c417afac5021ad09f5edca98440b61a0af3ebe22bd3ea592e4b12ba6742d6"
+    },
+    {
+      "path": "tests/fake_pipeline/harness.py",
+      "bytes": 15047,
+      "sha256": "bbb6e4ad889a3159fe939914843eca6c49e830e56b69e102807670d39b324a83"
+    },
+    {
+      "path": "tests/fake_pipeline/lib/fakesem.py",
+      "bytes": 1838,
+      "sha256": "7ba9d0489053d75ab69be13e10a94aa2b7fe980acd3f3ad344be3e35cf1ac761"
+    },
+    {
+      "path": "tests/fake_pipeline/lib/lean_dojo/__init__.py",
+      "bytes": 573,
+      "sha256": "fecec7ea286c51dd543c7920c6a75dfcaf85b04eca3f99cc2e2a33f57e492093"
+    },
+    {
+      "path": "tests/fake_pipeline/lib/lean_dojo/interaction/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/fake_pipeline/lib/lean_dojo/interaction/dojo.py",
+      "bytes": 1174,
+      "sha256": "54df5c4cedc73931eda35b75c73403e8564270a2becbeda7ffca2fcbf6481579"
+    },
+    {
+      "path": "tests/test_exp68_static.py",
+      "bytes": 10818,
+      "sha256": "8d559c0bff1b94b5e02c78b1044c9787995c103c78581349615afa09a9e9da86"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "exp71": {
+    "global_both": {
+      "baseline_solutions_retained": 85,
+      "baseline_solved": 85,
+      "eligible": 83,
+      "excluded": 2,
+      "same_sequence_no_more_calls_or_expansions": 83
+    },
+    "input_sha256": "dac1f65eb22c5d0aabc3cc68d02a5d0d7577f802cea3d1e2f6b0c4242deb303c",
+    "representatives": {
+      "ancestor_outcome": 26,
+      "candidate_order": 15,
+      "changed": 38,
+      "relative_order": 12,
+      "runs": 93,
+      "theorems_with_change": 17
+    },
+    "sibling_both": {
+      "baseline_solutions_retained": 85,
+      "baseline_solved": 85,
+      "eligible": 83,
+      "excluded": 2,
+      "same_sequence_no_more_calls_or_expansions": 83
+    }
+  },
+  "exp72": {
+    "both": {
+      "all_baseline_calls": 417799,
+      "all_policy_calls": 415470,
+      "all_runs": 640,
+      "complete": 631,
+      "coverage_losses": 10,
+      "coverage_n": 250,
+      "gains": 5,
+      "incomplete": 9,
+      "observed_losses": 1,
+      "paired_baseline_calls": 416203,
+      "paired_policy_calls": 414175,
+      "saving": 2028,
+      "saving_fraction": 0.0048726222540443
+    },
+    "input_sha256": "31f035cfdd45f904c1086afe12e5a8cd4629b7770f1ac2e58d61cc29fd163381",
+    "text": {
+      "all_baseline_calls": 417799,
+      "all_policy_calls": 414727,
+      "all_runs": 640,
+      "complete": 631,
+      "coverage_losses": 10,
+      "coverage_n": 250,
+      "gains": 6,
+      "incomplete": 9,
+      "observed_losses": 1,
+      "paired_baseline_calls": 416203,
+      "paired_policy_calls": 413432,
+      "saving": 2771,
+      "saving_fraction": 0.006657808809643371
+    }
+  }
+}

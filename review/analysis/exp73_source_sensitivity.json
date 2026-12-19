@@ -1,0 +1,45 @@
+{
+  "affected_projects": 6,
+  "failed_pairs": 24,
+  "failed_states": 7,
+  "failed_states_by_position": {
+    "middle": 6,
+    "start": 1
+  },
+  "failed_theorems": 7,
+  "input_sha256": {
+    "artifacts/v73/strict_key_new_states/analysis/formal/pairs.jsonl": "080bb859e302163575dac5e43438193380dada56d2d8802322846f5cc9e4b72a",
+    "artifacts/v73/strict_key_new_states/frame/formal/roots.jsonl": "e858e8f5678c013decd39e0dd4d7b43a4fdae8c6f832a6aa776b90b78bf5ecbc"
+  },
+  "matching_complete_pairs": 2680,
+  "non_idle_violations": {
+    "result_differs": 15,
+    "success_differs": 18
+  },
+  "post_hoc": {
+    "interval_type": "two-sided percentile, inclusive linear interpolation",
+    "pooled_source_rate_95_percent_interval": [
+      0.0016862696668767496,
+      0.024752858412776264
+    ],
+    "replicates": 10000,
+    "seed": 730215
+  },
+  "prespecified": {
+    "passed": false,
+    "rate": 0.011608623548922056,
+    "wilson_upper_one_sided_95": 0.0212741421331076
+  },
+  "projects": 31,
+  "states": 603,
+  "states_by_position": {
+    "middle": 235,
+    "other": 8,
+    "start": 360
+  },
+  "states_per_theorem": {
+    "1": 183,
+    "2": 210
+  },
+  "theorems": 393
+}

@@ -7,7 +7,7 @@ contributions in figures_20261008/ and reproduce_figures.py under the same grant
 and exclusions. Repository revision 1.22.5 (2026-10-16) adds
 figures_20261016/make_figures_journal.py and figures_20261016/Fig1.tex on the
 same terms, and the analysis scripts in review_analyses_20261017/ (the eleven
-.py files listed in SOFTWARE_FILES.json) on the same terms. The original licensing date is unchanged.
+.py files listed in SOFTWARE_FILES.json) on the same terms. Revision 1.23.0 extends the same scope to original contributions in source_packages/ for Exp65–74, corrected_inputs.py, posthoc/, figures_20261214/, formalization/ and the reviewer navigation in REVIEWER_GUIDE.html. Upstream code quoted by experiment patches remains subject to its upstream terms. The original licensing date is unchanged.
 
 Copyright 2026 Zhixuan Ma (马梽轩) and Zhengwei Shen (沈政伟).
 

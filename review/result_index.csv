@@ -1,0 +1,99 @@
+Topic,Article,Online Resource 1,PDF page,Result,Open these files,Field or check,Zenodo archives,Source paths in code snapshot
+Overview,Figure 1 · §1,S5.3,11,Worked Lean example,"figures_20261214/Fig1.pdf
+figures_20261214/Fig1.tex
+review/records.csv",Search for 78a37a6161188714f480. The two execution files contain 32 and 22 distinct proposals for the same state.,experiment67_model_candidates_results.zip,source_packages/experiment67_model_candidates/analyze_exp67.py
+RQ1,Definition 1 and Definition 2 · §§2.1–2.2,S7,17,State keys and safety,formalization/Theorem1.lean,"Model.key defines the key. Laws separates completion, candidate order and safety for listed tactics.",,
+RQ1,Theorem 1 · §2.3 · A.2,S7,17,The first proof within budget,formalization/Theorem1.lean,"Find theorem1_paper and theorem1_limits. The returned proof records the tactic sequence, expansions and calls.",,
+RQ1,Corollary 1 · §2.3 · A.3,"S7, S8.1",18,Choice of a sibling representative,"formalization/Corollary.lean
+formalization/AncestorChoice.lean",Find corollary1 and corollary1_search. The second file covers ancestor checks with the same key.,,
+RQ1,Definition 3 · Theorem 2 · §2.4 · A.2,"S7, S8.2",18,One-sided idle steps,formalization/Weaker.lean,Find IdleSafe and theorem2.,,
+RQ1,Definition 4 · Proposition 1 · §2.4 · A.2,"S7, S8.2",18,Equivalent behavior,formalization/Weaker.lean,"Find Beh, SoundKey and proposition1. The relation compares candidates by position.",,
+RQ1,Theorem 3 · Example 2 · §2.5 · A.1,S7,17,Classes reachable in one step,formalization/SuccessorClasses.lean,"Find transfer_iff, theorem3 and theorem3_limits. For Example 2, see separation and tinyWin.",,
+RQ1,Appendix A.3,S8.1,18,Finer ancestor checks,"formalization/Ancestor.lean
+formalization/AncestorChecks.lean",Find conclusion for the guarantee and finer_counterexample for the six-call budget.,,
+RQ1,§2.4 · Appendix A.3,S8.2,18,Two counterexamples without ancestor checks,formalization/RepresentativeExamples.lean,Find idleExample and behaviorExample. Changing representatives can require one more call.,,
+RQ1,§2.5 · Appendix A.1,S8.3,18,Alternative shortest-proof argument,docs/online_resource_1/Online_Resource_1_Draft.pdf,See the written argument on page 18. The Lean development uses a different proof.,,
+Methods,"§§3.1, 4.1–4.3, 5.1–5.3",S1.1–S1.2 · Table S1,1,Samples and units of analysis,"review/EXPERIMENTS.md
+review/project_selection.csv
+review/archive_index.csv",Look up the study ID and project. Distinguish 932 eligible states from the 579 first and 330 later steps with a confirmed position.,"experiment65_strict_reexecution_fix1_results.zip
+experiment66_intermediate_roots_fix1_results.zip
+experiment67_model_candidates_results.zip
+experiment69_key_continuation_fix1_results.zip
+experiment71_fixed_list_search_results.zip
+experiment72_reprover_best_first_r4_fix1_results.zip
+experiment73_strict_key_new_states_results.zip
+experiment74_reprover_beam_candidates_fix1_results.zip","source_packages/experiment65_strict_reexecution_fix1/analyze_exp65.py
+source_packages/experiment66_intermediate_roots_fix1/analyze_exp66.py
+source_packages/experiment67_model_candidates/analyze_exp67.py
+source_packages/experiment69_key_continuation_fix1/analyze_exp69.py
+source_packages/experiment71_fixed_list_search/analyze_exp71.py
+source_packages/experiment72_reprover_best_first_r4_fix1/analyze_exp72.py
+source_packages/experiment73_strict_key_new_states/analyze_exp73.py
+source_packages/experiment74_reprover_beam_candidates_fix1/analyze_exp74.py"
+Methods,§3.1,S2.1–S2.2 · Table S2,3,Recovery and the strict success criterion,"review/Exp65.json
+review/EXPERIMENTS.md",Use cells and paired_changes under strict_frame or case_series. Compare the earlier and strict criteria on the same eligible states.,experiment65_strict_reexecution_fix1_results.zip,source_packages/experiment65_strict_reexecution_fix1/analyze_exp65.py
+Methods,"§§3.1, 3.4, 5.1",S2.3,3,"Text, structure and the stricter comparison","review/DATA_DICTIONARY.md
+review/EXPERIMENTS.md","Use the original normalization for the prevalence and search studies. For the revised comparison, see endpoint_keys in experiment73_protocol.py.","experiment65_strict_reexecution_fix1_results.zip
+experiment73_strict_key_new_states_results.zip","source_packages/experiment65_strict_reexecution_fix1/analyze_exp65.py
+source_packages/experiment73_strict_key_new_states/analyze_exp73.py"
+Methods,"§§3.2, 3.4, 4, 5",S3.1–S3.2,4,Uncertainty and decision rules,"review/CHANGELOG.md
+review/Exp71.json
+review/Exp72.json",Use decisions for efficiency and verified coverage. The two searches use different loss denominators.,"experiment71_fixed_list_search_results.zip
+experiment72_reprover_best_first_r4_fix1_results.zip","source_packages/experiment71_fixed_list_search/analyze_exp71.py
+source_packages/experiment72_reprover_best_first_r4_fix1/analyze_exp72.py"
+Methods,"§§3.1, 4.2, 5.3",S3.3,4,Audit qualifications,"review/AUDIT.md
+review/evidence/Exp66_diagnostic.json",Exp66 fix1 retains audit_passed = false for one changed timeout diagnostic. The Exp72 audit relied on recorded counts for 21 runs.,"experiment66_intermediate_roots_fix1_results.zip
+experiment72_reprover_best_first_r4_fix1_results.zip","source_packages/experiment66_intermediate_roots_fix1/analyze_exp66.py
+source_packages/experiment72_reprover_best_first_r4_fix1/analyze_exp72.py"
+Methods,Appendix A · Data and code availability,S7,17,Replication and toolchains,"formalization/README.md
+formalization/verify.sh
+formalization/Verification.log
+review/REPRODUCTION.md
+review/runtime.csv",Use Lean 4.27.0 and run sh verify.sh from formalization/. The replication instructions give the input archives for each offline check.,,
+RQ2,Table 1 · §3.2,S4.1 · Table S3,5,One-step failures on the initial sample,"review/Exp69.json
+posthoc/exp69_clustered.json","Use cells with group = any for Table 1. Use programs, model and names separately for S3. Clustered intervals are under all_failures → cluster_95 in the second file.",experiment69_key_continuation_fix1_results.zip,source_packages/experiment69_key_continuation_fix1/analyze_exp69.py
+RQ2,§3.3,S4.2 · Table S4,6,Seven counterexamples,"review/Table_S4_cases.csv
+review/Exp69.json","Match the table row, pair_id and next tactic in the CSV to confirmation.jsonl. The examples field contains selected proof states.",experiment69_key_continuation_fix1_results.zip,source_packages/experiment69_key_continuation_fix1/analyze_exp69.py
+RQ2,§3.3,S4.2 · Table S5,7,Idle steps and numbering differences,posthoc/exp69_posthoc_classification.json,Compare failing_pairs and remaining_pairs in pairs. Only the idle-step exclusion follows from Definition 3.,experiment69_key_continuation_fix1_results.zip,source_packages/experiment69_key_continuation_fix1/analyze_exp69.py
+RQ2,§3.4,S4.3 · Table S6,7,Revised key on new states,"review/Exp73.json
+review/analysis/exp73_source_sensitivity.json","For 7/603 states and the 2.1% bound, open primary. For 24/2,680 pairs, filter cells by class = strict, comparison = strict and group = any. The sensitivity analysis is separate.",experiment73_strict_key_new_states_results.zip,source_packages/experiment73_strict_key_new_states/analyze_exp73.py
+RQ2,§3.4,S4.3,8,Agreement beyond one step,review/Exp73_followups.json,Use studies for the additional step on new states (3/299). The earlier textual failures are under push_diverged_within_two_steps.,experiment73_strict_key_new_states_results.zip,source_packages/experiment73_strict_key_new_states/analyze_exp73.py
+RQ3,Table 2 · §4.1,S5.1 · Table S7,9,Fixed tactics and the shorter list,"review/Exp65.json
+posthoc/posthoc_stricter_frequency_results.json
+docs/online_resource_1/Online_Resource_1_Draft.pdf","Table S7 lists the 23 tactics. For the stricter rate in 32 projects, open exp65 → strict_frame → cells → full|both|head in the second file. The count is 303/508 and the project mean is 59.6%.",experiment65_strict_reexecution_fix1_results.zip,source_packages/experiment65_strict_reexecution_fix1/analyze_exp65.py
+RQ3,§4.1,S5.1 · Table S8,10,Random-list controls,posthoc/random_lists_posthoc_out.json,Use strict_frame for 32 projects and case_series for four. Compare the selected short list with 18 random tactics under textual comparison.,experiment65_strict_reexecution_fix1_results.zip,source_packages/experiment65_strict_reexecution_fix1/analyze_exp65.py
+RQ3,§4.2,S5.2 · Table S9,10,First and later steps,"review/Exp66.json
+posthoc/posthoc_stricter_frequency_results.json",Compare start and middle under exp66. The comparison by position excludes the 23 unmarked states.,"experiment65_strict_reexecution_fix1_results.zip
+experiment66_intermediate_roots_fix1_results.zip","source_packages/experiment65_strict_reexecution_fix1/analyze_exp65.py
+source_packages/experiment66_intermediate_roots_fix1/analyze_exp66.py"
+RQ3,Table 3 · §4.3,S5.3 · Table S10,11,Sampling and beam search,"posthoc/posthoc_stricter_frequency_results.json
+review/Exp67.json
+review/Exp74.json","For sampling, use exp67 → strict_frame → summaries. For 64 beams, select source = 64, criterion = strict and representation = both in Exp74. Compare project means for prevalence and duplicate share separately.","experiment67_model_candidates_results.zip
+experiment74_reprover_beam_candidates_fix1_results.zip","source_packages/experiment67_model_candidates/analyze_exp67.py
+source_packages/experiment74_reprover_beam_candidates_fix1/analyze_exp74.py"
+RQ3,§4.3,S5.3 · Table S11,12,ReProver beam widths,"review/Exp74.json
+review/Exp67.json",Open strict_frame → width_curve → start|text. The last row of S11 uses ReProver sampling from Exp67.,"experiment74_reprover_beam_candidates_fix1_results.zip
+experiment67_model_candidates_results.zip","source_packages/experiment74_reprover_beam_candidates_fix1/analyze_exp74.py
+source_packages/experiment67_model_candidates/analyze_exp67.py"
+RQ3,§4.3,S5.4 · Table S12,13,Shared procedures and identifiers,"review/analysis/table_s17.json
+posthoc/posthoc_neural_procedure_results.json","The historical filename table_s17 refers to current Table S12. D_over_cross_group_pct uses D/(D+E). For all classes, see results → strict_frame → prespecified → both.","experiment67_model_candidates_results.zip
+experiment74_reprover_beam_candidates_fix1_results.zip","source_packages/experiment67_model_candidates/analyze_exp67.py
+source_packages/experiment74_reprover_beam_candidates_fix1/analyze_exp74.py"
+RQ4,Table 4 · §§5.1–5.2,S6.1–S6.2 · Table S13,14,Breadth-first search,"review/Exp71.csv
+review/Exp71.json
+review/analysis/search_checks.json",Compare full with sibling_both and global_both. Both retained all 85 baseline successes. The sequence check covered 83 cases. See representatives for the textual variant.,experiment71_fixed_list_search_results.zip,source_packages/experiment71_fixed_list_search/analyze_exp71.py
+RQ4,Table 5 · §5.3,S6.3 · Table S14,16,Best-first search and proof loss,"review/analysis/search_checks.json
+review/Exp72.json
+review/Exp72.csv",For 0.49% savings use exp72 → both and 631 complete pairs. For the 6.6% upper bound use decisions → both → verified → coverage. The CSV covers all 640 theorems.,experiment72_reprover_best_first_r4_fix1_results.zip,source_packages/experiment72_reprover_best_first_r4_fix1/analyze_exp72.py
+RQ4,§5.3,S6.3 · Table S15,16,Stopping reasons before recompilation,"review/Exp72.json
+review/AUDIT.md",Open policy_metrics → stops for each policy. The audit lists the nine incomplete pairs. Only one loss was observed among complete pairs.,experiment72_reprover_best_first_r4_fix1_results.zip,source_packages/experiment72_reprover_best_first_r4_fix1/analyze_exp72.py
+RQ4,"§§4.3, 5.1, 5.3",S6.4,17,Potential and observed savings,"posthoc/posthoc_stricter_frequency_results.json
+review/Exp74.json
+review/Exp71.json
+review/Exp72.json",Use saved_calls_mean for the hypothetical next level. Use decisions → policy → efficiency → relative_saving_over_complete_pairs for measured savings.,"experiment67_model_candidates_results.zip
+experiment74_reprover_beam_candidates_fix1_results.zip
+experiment71_fixed_list_search_results.zip
+experiment72_reprover_best_first_r4_fix1_results.zip","source_packages/experiment67_model_candidates/analyze_exp67.py
+source_packages/experiment74_reprover_beam_candidates_fix1/analyze_exp74.py
+source_packages/experiment71_fixed_list_search/analyze_exp71.py
+source_packages/experiment72_reprover_best_first_r4_fix1/analyze_exp72.py"

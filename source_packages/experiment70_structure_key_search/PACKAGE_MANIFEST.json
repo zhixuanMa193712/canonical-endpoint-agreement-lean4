@@ -1,0 +1,147 @@
+{
+  "package": "experiment70_structure_key_search",
+  "protocol_version": "experiment70-structure-key-search-v1",
+  "revision": "1",
+  "files": [
+    {
+      "path": "README_SERVER.md",
+      "bytes": 11490,
+      "sha256": "1f62391f8a7900c1392e33d0ae84dde2fee30c354cd4e4db9dd4700df602120c"
+    },
+    {
+      "path": "analyze_exp70.py",
+      "bytes": 38781,
+      "sha256": "f335d5dcc69ffccbb434ee575efb2c91410f96b9dc7529d9bed4b4b04a907b70"
+    },
+    {
+      "path": "audit_exp70.py",
+      "bytes": 32312,
+      "sha256": "efca5b0bfc9de9150cdd51a6715c7298feb8b7b04eeae9c9979d2518c2846151"
+    },
+    {
+      "path": "build_exp70_frame.py",
+      "bytes": 4909,
+      "sha256": "77737f8264128c21f47f5c54e73196ac2a59d98a09b94bffdf62ceae27f209f0"
+    },
+    {
+      "path": "build_exp70_repl.py",
+      "bytes": 18306,
+      "sha256": "c09709f1e5b74f66f3fcd85ebc878f9c8e34d1c16bc5d0795a4162ca1702dd53"
+    },
+    {
+      "path": "experiment70_dojo.py",
+      "bytes": 7690,
+      "sha256": "bc295e0d45f36888438765012a84284b51c5af788b2d2ed34c81b980cec082c7"
+    },
+    {
+      "path": "experiment70_policy_worker.py",
+      "bytes": 15199,
+      "sha256": "9b40b54b970f39c0dc7644198fbf9d6a6c50bc93d2f9e9cbcfe0dc48cf8019b6"
+    },
+    {
+      "path": "experiment70_protocol.py",
+      "bytes": 15634,
+      "sha256": "5d5cb479e78f4dba3fad6ed535a1ae9771f496fcb0f27d9f1e3c3b5b5fe80abe"
+    },
+    {
+      "path": "experiment70_repl_patch.py",
+      "bytes": 5656,
+      "sha256": "3c950d40890d9bb7c2477e5d8abc0d8ebf54afdd64c9b7ddc25884190c76d2f6"
+    },
+    {
+      "path": "experiment70_source.py",
+      "bytes": 5499,
+      "sha256": "53b9e5d71460a99fc230fb2b7350b9ca4e8d06440f5b4fa999ed7e383025e7da"
+    },
+    {
+      "path": "export_exp70.py",
+      "bytes": 3486,
+      "sha256": "4001b588f2bcfe3e80d76844d06e94d3ff76f1a8f12e7884acd798df65512375"
+    },
+    {
+      "path": "freeze_exp70.py",
+      "bytes": 13423,
+      "sha256": "3e2afc2a625c1e6fb9cd7bd4b38253d93581370d77b59801683e4ecd33306dd9"
+    },
+    {
+      "path": "lean/Exp70Structure.lean",
+      "bytes": 10529,
+      "sha256": "013af83a53231f5c318ff7952a1320df5452700e5d39be62c45373c7e3dda2d7"
+    },
+    {
+      "path": "recompile_exp70.py",
+      "bytes": 8522,
+      "sha256": "2a55858b578953c1bb51cf78edae6abb0b116acd87eb7e51acb200a3153107cb"
+    },
+    {
+      "path": "run_exp70.py",
+      "bytes": 8058,
+      "sha256": "624d24f47f5471891940093bd35b0a3f62df2adfd1cf6a1973f47f0a0152b9ca"
+    },
+    {
+      "path": "run_exp70_server_safe.sh",
+      "bytes": 1475,
+      "sha256": "611529e90d21e661f828dd76bf7059d22a0b20185ab3db779f5966709bfcb48e"
+    },
+    {
+      "path": "tests/ReplLimits.lean.template",
+      "bytes": 1169,
+      "sha256": "2e263950d535f3d1da3b4b234fd7b603765dfe689832f954e54282f123ab09ee"
+    },
+    {
+      "path": "tests/ReplToy.lean.template",
+      "bytes": 171,
+      "sha256": "e828d6ba33ef740dec42967929cba77f39cbf367ddec7c632e7a7e759b9ce26c"
+    },
+    {
+      "path": "tests/StructureCases.lean",
+      "bytes": 12667,
+      "sha256": "e4cf63197709a1bf2ef7af3cb8625a23405a7db4b6522ee506ab0770090b7494"
+    },
+    {
+      "path": "tests/fake_pipeline/bin/lake",
+      "bytes": 1485,
+      "sha256": "de95e35d20a3ef347c7441d5191167b4c2caa19013124e76a36093965f9c3312"
+    },
+    {
+      "path": "tests/fake_pipeline/harness.py",
+      "bytes": 23740,
+      "sha256": "4ddda4fcd4a68171a17fce5198f5c0964cfc0202a1ab22ff7c6adf4b44383437"
+    },
+    {
+      "path": "tests/fake_pipeline/lib/fakesem.py",
+      "bytes": 2923,
+      "sha256": "217bcbfce7fc4ea240f7c01f026b48d535e84abb49cd57f3781ceb1d0b3974a9"
+    },
+    {
+      "path": "tests/fake_pipeline/lib/lean_dojo/__init__.py",
+      "bytes": 573,
+      "sha256": "fecec7ea286c51dd543c7920c6a75dfcaf85b04eca3f99cc2e2a33f57e492093"
+    },
+    {
+      "path": "tests/fake_pipeline/lib/lean_dojo/interaction/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/fake_pipeline/lib/lean_dojo/interaction/dojo.py",
+      "bytes": 3884,
+      "sha256": "be77a827a69457f47d831b096443806da1c6978d227c31924d5fa038d7b75863"
+    },
+    {
+      "path": "tests/repl_limit_requests.jsonl",
+      "bytes": 228,
+      "sha256": "77c9ed80601786f2bd59ea632a40606f74a65aa743543d3ecb45685d3e8e8ac2"
+    },
+    {
+      "path": "tests/repl_requests.jsonl",
+      "bytes": 589,
+      "sha256": "6b59303ccd3e93edf8935b3461d2b02f2a47bfb7208f052acbc36a213c788029"
+    },
+    {
+      "path": "tests/test_exp70_static.py",
+      "bytes": 19489,
+      "sha256": "9893c568fd586793635448a4a9be03f8eb40e54e9aeb957d6e0d29b01b7d80b1"
+    }
+  ]
+}
